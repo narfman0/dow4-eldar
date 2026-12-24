@@ -1,0 +1,74 @@
+{
+  "ids": {
+    "_infiltrat": [
+      "ranger"
+    ],
+    "_intercessor": [
+      "dire_avengers"
+    ],
+    "_infernus": [
+      "dire_avengers"
+    ],
+    "_asintercessor": [
+      "banshee"
+    ],
+    "_asintjumppack": [
+      "swooping_hawks"
+    ],
+    "_bladeguard": [
+      "striking_scorpions",
+      "scorpion"
+    ],
+    "_eliminator": [
+      "dark_reaper"
+    ],
+    "_eradic": [
+      "fire_dragon"
+    ],
+    "_terminator": [
+      "wraithguard"
+    ],
+    "_outrider": [
+      "vyper"
+    ],
+    "_dreadnoughtrdm": [
+      "wraithlord",
+      "wraithlord_2"
+    ],
+    "_invictor": [
+      "tanks"
+    ],
+    "_gladiator_reaper": [
+      "falcon"
+    ],
+    "_gladiator_valiant": [
+      "fire_prism"
+    ],
+    "_repulsorexec": [
+      "tanks"
+    ],
+    "_primarch": [
+      "autarch"
+    ],
+    "_chflibruniq": [
+      "farseer"
+    ],
+    "_phoboscptuniq": [
+      "autarch"
+    ],
+    "_chaplainuniq": [
+      "warlock"
+    ],
+    "_termcptuniq": [
+      "avatar"
+    ]
+  },
+  "default": [
+    "dire_avengers",
+    "ranger"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}
