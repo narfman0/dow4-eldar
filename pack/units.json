@@ -1,0 +1,8 @@
+{
+  "units": [
+    { "id": "unit_eld_farseer", "donor": "unit_spm_chflibruniq_default" },
+    { "id": "unit_eld_autarch", "donor": "unit_spm_phoboscptuniq_default" },
+    { "id": "unit_eld_warlock", "donor": "unit_spm_chaplainuniq_default" },
+    { "id": "unit_eld_avatar", "donor": "unit_spm_termcptuniq_default" }
+  ]
+}

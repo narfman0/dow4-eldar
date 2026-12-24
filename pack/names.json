@@ -1,0 +1,48 @@
+{
+  "names": {
+    "unit_eld_farseer_name": "Farseer",
+    "unit_eld_autarch_name": "Autarch",
+    "unit_eld_warlock_name": "Warlock",
+    "unit_eld_avatar_name": "Avatar of Khaine"
+  },
+  "prefixes": {
+    "unit_eld_infiltrat": "Rangers",
+    "unit_eld_intercessor": "Guardian Defenders",
+    "unit_eld_infernus": "Storm Guardians",
+    "unit_eld_asintercessor": "Howling Banshees",
+    "unit_eld_asintjumppack": "Swooping Hawks",
+    "unit_eld_bladeguard": "Striking Scorpions",
+    "unit_eld_eliminator": "Dark Reapers",
+    "unit_eld_eradic": "Fire Dragons",
+    "unit_eld_terminator": "Wraithguard",
+    "unit_eld_outrider": "Jetbike Squadron",
+    "unit_eld_dreadnoughtrdm": "Wraithlord",
+    "unit_eld_invictor": "War Walker",
+    "unit_eld_gladiator_reaper": "Falcon",
+    "unit_eld_gladiator_valiant": "Fire Prism",
+    "unit_eld_repulsorexec": "Wave Serpent",
+    "unit_eld_primarch": "Phoenix Lord",
+    "unit_eld_chflibruniq": "Farseer",
+    "unit_eld_phoboscptuniq": "Autarch",
+    "unit_eld_chaplainuniq": "Warlock",
+    "unit_eld_termcptuniq": "Avatar of Khaine",
+    "bdg_eld_hq": "Webway Assembly",
+    "bdg_eld_production1": "Aspect Portal",
+    "bdg_eld_production2": "Support Portal",
+    "bdg_eld_production3": "Wraithbone Foundry",
+    "bdg_eld_researchcenter": "Soul Shrine",
+    "bdg_eld_redeployment": "Webway Gate",
+    "bdg_eld_droppod": "Webway Portal",
+    "bdg_eld_listeningpost": "Listening Shrine",
+    "bdg_eld_powergenerator": "Plasma Generator",
+    "bdg_eld_powernode": "Power Node",
+    "bdg_eld_turretsmall": "Shuriken Platform",
+    "bdg_eld_turretlarge": "Brightlance Platform"
+  },
+  "words": [
+    ["Space Marines", "Eldar"],
+    ["Space Marine", "Eldar"],
+    ["Drop Pod", "Webway Portal"],
+    ["Chapter", "Craftworld"]
+  ]
+}
