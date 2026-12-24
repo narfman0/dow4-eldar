@@ -40,9 +40,129 @@
     "bdg_eld_turretlarge": "Brightlance Platform"
   },
   "words": [
-    ["Space Marines", "Eldar"],
-    ["Space Marine", "Eldar"],
-    ["Drop Pod", "Webway Portal"],
-    ["Chapter", "Craftworld"]
+    [
+      "Invictor Tactical Warsuit Squad",
+      "War Walker"
+    ],
+    [
+      "Redemptor Dreadnought Squad",
+      "Wraithlord"
+    ],
+    [
+      "Assault Intercessor Squad",
+      "Howling Banshees"
+    ],
+    [
+      "Invictor Tactical Warsuit",
+      "War Walker"
+    ],
+    [
+      "Bladeguard Veteran Squad",
+      "Striking Scorpions"
+    ],
+    [
+      "Redemptor Dreadnought",
+      "Wraithlord"
+    ],
+    [
+      "Assault Intercessor",
+      "Howling Banshees"
+    ],
+    [
+      "Bladeguard Veteran",
+      "Striking Scorpions"
+    ],
+    [
+      "Infiltrator Squad",
+      "Rangers"
+    ],
+    [
+      "Intercessor Squad",
+      "Guardian Defenders"
+    ],
+    [
+      "Thunderhawk Relay",
+      "Webway Gate"
+    ],
+    [
+      "Hammerfall Bunker",
+      "Brightlance Platform"
+    ],
+    [
+      "Eliminator Squad",
+      "Dark Reapers"
+    ],
+    [
+      "Eradicator Squad",
+      "Fire Dragons"
+    ],
+    [
+      "Terminator Squad",
+      "Wraithguard"
+    ],
+    [
+      "Tarantula Turret",
+      "Shuriken Platform"
+    ],
+    [
+      "Chapel Barracks",
+      "Aspect Portal"
+    ],
+    [
+      "Space Marines",
+      "Eldar"
+    ],
+    [
+      "Auspex Shrine",
+      "Listening Shrine"
+    ],
+    [
+      "Space Marine",
+      "Eldar"
+    ],
+    [
+      "Chapter Keep",
+      "Webway Assembly"
+    ],
+    [
+      "Infiltrator",
+      "Rangers"
+    ],
+    [
+      "Intercessor",
+      "Guardian Defenders"
+    ],
+    [
+      "Eliminator",
+      "Dark Reapers"
+    ],
+    [
+      "Eradicator",
+      "Fire Dragons"
+    ],
+    [
+      "Terminator",
+      "Wraithguard"
+    ],
+    [
+      "Strategium",
+      "Soul Shrine"
+    ],
+    [
+      "Drop Pod",
+      "Webway Portal"
+    ],
+    [
+      "Chapter",
+      "Craftworld"
+    ],
+    [
+      "Armoury",
+      "Support Portal"
+    ],
+    [
+      "Sanctum",
+      "Wraithbone Foundry"
+    ]
   ]
 }

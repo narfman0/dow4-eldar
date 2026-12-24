@@ -3,3 +3,4 @@ src/
 *.glb
 *.tyrm
 __pycache__/
+pack/art.tsv
