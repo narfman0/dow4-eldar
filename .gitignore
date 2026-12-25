@@ -4,3 +4,4 @@ src/
 *.tyrm
 __pycache__/
 pack/art.tsv
+pack/art/

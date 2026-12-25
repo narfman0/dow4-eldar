@@ -224,49 +224,52 @@
         "die_3"
       ],
       "height": 1.7,
-      "melee": []
+      "melee": [],
+      "lift": -0.5
     },
     "wraithlord": {
       "source": "wraithlord",
       "idle": [
-        "idle_1"
+        "fb_idle_stand_01",
+        "fb_idle_stand_02"
       ],
       "move": [
-        "run_1"
+        "fb_run"
       ],
       "melee": [
-        "melee_1",
-        "melee_2",
-        "melee_3"
+        "fb_melee_attack_01",
+        "fb_melee_attack_02",
+        "fb_melee_attack_03"
       ],
       "fire": [
-        "fire"
+        "fb_fire_stand"
       ],
       "die": [
-        "die_1"
+        "fb_die_normal_f"
       ],
-      "height": 5.5
+      "height": 6.5
     },
-    "wraithlord_starcannon": {
-      "source": "wraithlord_starcannon",
+    "wraithlord_dcannon": {
+      "source": "wraithlord_dcannon",
       "idle": [
-        "idle_1"
+        "fb_idle_stand_01",
+        "fb_idle_stand_02"
       ],
       "move": [
-        "run_1"
+        "fb_run"
       ],
       "melee": [
-        "melee_1",
-        "melee_2",
-        "melee_3"
+        "fb_melee_attack_01",
+        "fb_melee_attack_02",
+        "fb_melee_attack_03"
       ],
       "fire": [
-        "fire"
+        "fb_fire_stand"
       ],
       "die": [
-        "die_1"
+        "fb_die_normal_f"
       ],
-      "height": 5.5
+      "height": 6.5
     },
     "war_walker": {
       "source": "war_walker",
@@ -320,11 +323,11 @@
       "die": [
         "death_1"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
       "height": 3.0,
       "lift": -1.0,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "fire_prism": {
       "source": "fire_prism",
@@ -337,11 +340,11 @@
       "die": [
         "DEATH_1"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
       "height": 3.0,
       "lift": -1.0,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "wave_serpent": {
       "source": "wave_serpent",
@@ -354,11 +357,11 @@
       "die": [
         "death_1"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
       "height": 3.0,
       "lift": -0.95,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "wave_serpent_lance": {
       "source": "wave_serpent_lance",
@@ -371,11 +374,11 @@
       "die": [
         "death_1"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
       "height": 3.0,
       "lift": -0.95,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "phoenix_lord": {
       "source": "phoenix_lord",
@@ -395,7 +398,7 @@
         "die",
         "die_2"
       ],
-      "fit": 1.1,
+      "fit": 0.85,
       "fire": []
     },
     "farseer": {
@@ -487,7 +490,8 @@
       "source": "bld_hq",
       "idle": [
         "idle_1"
-      ]
+      ],
+      "fit": 1.4
     },
     "bld_aspect_portal": {
       "source": "bld_aspect_portal",
@@ -499,7 +503,8 @@
       "source": "bld_aspect_portal_2",
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 11.1
     },
     "bld_support_portal": {
       "source": "bld_support_portal",
@@ -537,7 +542,7 @@
       "idle": [
         "IDLE_1"
       ],
-      "fit": 1.2
+      "fit": 0.7
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
@@ -579,7 +584,7 @@
     "bld_platform_heavy": {
       "source": "bld_platform_heavy",
       "idle": [],
-      "fit": 0.75
+      "fit": 0.5
     }
   },
   "units": {
@@ -589,9 +594,6 @@
     "spm_intercessor*": "guardian",
     "mod_spm_intercessor*": "guardian",
     "eld_intercessor*": "guardian",
-    "spm_infernus*": "storm_guardian",
-    "mod_spm_infernus*": "storm_guardian",
-    "eld_infernus*": "storm_guardian",
     "spm_intercessor_pyreblaster*": "storm_guardian",
     "mod_spm_intercessor_pyreblaster*": "storm_guardian",
     "eld_intercessor_pyreblaster*": "storm_guardian",
@@ -619,9 +621,9 @@
     "spm_dreadnoughtrdm*": "wraithlord",
     "mod_spm_dreadnoughtrdm*": "wraithlord",
     "eld_dreadnoughtrdm*": "wraithlord",
-    "spm_dreadnoughtrdm_plasmainci*": "wraithlord_starcannon",
-    "mod_spm_dreadnoughtrdm_plasmainci*": "wraithlord_starcannon",
-    "eld_dreadnoughtrdm_plasmainci*": "wraithlord_starcannon",
+    "spm_dreadnoughtrdm_plasmainci*": "wraithlord_dcannon",
+    "mod_spm_dreadnoughtrdm_plasmainci*": "wraithlord_dcannon",
+    "eld_dreadnoughtrdm_plasmainci*": "wraithlord_dcannon",
     "spm_invictor*": "war_walker",
     "mod_spm_invictor*": "war_walker",
     "eld_invictor*": "war_walker",

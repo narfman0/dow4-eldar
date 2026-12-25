@@ -63,7 +63,6 @@
     "storm_guardian": {
       "source": "guardian_storm",
       "donor": [
-        "infernus",
         "intercessor_pyreblaster"
       ],
       "args": "--show helmet,guardian_l_shoulder_pad,guardian_r_shoulder_pad,guardian_backpack,guardian_body,guardian_arms,weapon_fusion_gun --clips idle_fusiongun,run_1,run_2,melee_1,melee_2,melee_3,idle_tracking_fusiongun,die,die_2",
@@ -89,7 +88,7 @@
           "die_2"
         ]
       },
-      "note": "fusion gun shown: the source uses the same mesh and poses for its flamer, and the donor squad fires flamers"
+      "note": "fusion gun shown: the source uses the same mesh and poses for its flamer, and the donor squad fires flamers; the squad's puppets are the donor's intercessor_pyreblaster models (no donor model is called infernus)"
     },
     "banshee": {
       "source": "banshee_codex",
@@ -150,7 +149,7 @@
           "DIE_2"
         ]
       },
-      "note": "needs a look: wings01 and object05-08 taken to be the folded wings"
+      "note": "wings01 and object05-08 are the wings: seen spread in the game"
     },
     "scorpion": {
       "source": "striking_scorpion",
@@ -263,7 +262,8 @@
         "die": [
           "death_1"
         ]
-      }
+      },
+      "note": "not seen in the game yet (never drawn in the showcase run)"
     },
     "jetbike": {
       "source": "eldar_jetbike",
@@ -288,72 +288,138 @@
           "die_1",
           "die_2",
           "die_3"
-        ]
+        ],
+        "lift": -0.5
       },
-      "note": "needs a look: hull clips move the bike and leave the rider in the bind pose (crew clips do the reverse)"
+      "note": "hull clips move the bike, the rider keeps the bind pose (seated, looks right in the game); lift -0.5: the source hovers 1.6 m up at this size"
     },
     "wraithlord": {
-      "source": "wraithlord",
+      "source": "wraithlord_d2",
       "donor": [
         "dreadnoughtrdm"
       ],
-      "args": "--show wraithlord_body,wraithlord_brightlance --clips idle_1,run_1,melee_1,melee_2,melee_3,fire,die_1 --alpha ignore",
+      "show": [
+        "wraithlord_body_01",
+        "wraithlord_ponteage_back_01",
+        "wraithlord_head_01",
+        "wraithlord_shoulder_l_01",
+        "wraithlord_shoulder_r_01",
+        "wraithlord_pelvis_part_left_01",
+        "wraithlord_pelvis_part_right_01",
+        "weapon_base_01",
+        "wraithlord_braightlance_01"
+      ],
+      "clips": [
+        "fb_idle_stand_01",
+        "fb_idle_stand_02",
+        "fb_run",
+        "fb_melee_attack_01",
+        "fb_melee_attack_02",
+        "fb_melee_attack_03",
+        "fb_fire_stand",
+        "fb_die_normal_f"
+      ],
       "mapping": {
-        "height": 5.5,
+        "height": 6.5,
         "idle": [
-          "idle_1"
+          "fb_idle_stand_01",
+          "fb_idle_stand_02"
         ],
         "move": [
-          "run_1"
+          "fb_run"
         ],
         "melee": [
-          "melee_1",
-          "melee_2",
-          "melee_3"
+          "fb_melee_attack_01",
+          "fb_melee_attack_02",
+          "fb_melee_attack_03"
         ],
         "fire": [
-          "fire"
+          "fb_fire_stand"
         ],
         "die": [
-          "die_1"
+          "fb_die_normal_f"
         ]
       },
-      "note": "needs a look: --alpha ignore is a try at the black torso bake"
+      "note": "needs a look: never converted. Source changed from wraithlord to wraithlord_d2 because the base model's torso texture (wraithlord_body_unit) comes out all black in every bake mode tried; part and clip names are from whm_info, height 6.5 counts the head crest (body top at about 5.3)"
     },
-    "wraithlord_starcannon": {
-      "source": "wraithlord",
+    "wraithlord_dcannon": {
+      "source": "wraithlord_d2",
       "donor": [
         "dreadnoughtrdm_plasmainci"
       ],
-      "args": "--show wraithlord_body,eldar_wraithlord_starcannon --clips idle_1,run_1,melee_1,melee_2,melee_3,fire,die_1 --alpha ignore",
+      "show": [
+        "wraithlord_body_01",
+        "wraithlord_ponteage_back_01",
+        "wraithlord_head_01",
+        "wraithlord_shoulder_l_01",
+        "wraithlord_shoulder_r_01",
+        "wraithlord_pelvis_part_left_01",
+        "wraithlord_pelvis_part_right_01",
+        "weapon_base_01",
+        "d_cannon_01"
+      ],
+      "clips": [
+        "fb_idle_stand_01",
+        "fb_idle_stand_02",
+        "fb_run",
+        "fb_melee_attack_01",
+        "fb_melee_attack_02",
+        "fb_melee_attack_03",
+        "fb_fire_stand",
+        "fb_die_normal_f"
+      ],
       "mapping": {
-        "height": 5.5,
+        "height": 6.5,
         "idle": [
-          "idle_1"
+          "fb_idle_stand_01",
+          "fb_idle_stand_02"
         ],
         "move": [
-          "run_1"
+          "fb_run"
         ],
         "melee": [
-          "melee_1",
-          "melee_2",
-          "melee_3"
+          "fb_melee_attack_01",
+          "fb_melee_attack_02",
+          "fb_melee_attack_03"
         ],
         "fire": [
-          "fire"
+          "fb_fire_stand"
         ],
         "die": [
-          "die_1"
+          "fb_die_normal_f"
         ]
       },
-      "note": "needs a look: same model as wraithlord with the other shoulder weapon"
+      "note": "needs a look: never converted. Same model as wraithlord with the other shoulder weapon (this source has no starcannon)"
     },
     "war_walker": {
       "source": "war_walker",
       "donor": [
         "invictor"
       ],
-      "args": "--show guardian_t,arms,head,hand_r,hand_r01,chassis,fins,left_leg,right_leg,weapon_mount_left,weapon_mount_right,pivot_left,pivot_right,shuriken_cannon_left,shuriken_cannon_right --clips idle_walker_1,idle_walker_2,idle_walker_3,walk_cycle,fire_l_shuri_cannon,fire_r_shuri_cannon,death_1",
+      "show": [
+        "guardian_t",
+        "arms",
+        "head",
+        "hand_r",
+        "hand_r01",
+        "chassis",
+        "fins",
+        "left_leg",
+        "right_leg",
+        "weapon_mount_left",
+        "weapon_mount_right",
+        "shuriken_cannon_left",
+        "shuriken_cannon_right"
+      ],
+      "clips": [
+        "idle_walker_1",
+        "idle_walker_2",
+        "idle_walker_3",
+        "walk_cycle",
+        "fire_l_shuri_cannon",
+        "fire_r_shuri_cannon",
+        "death_1"
+      ],
       "mapping": {
         "height": 5.0,
         "idle": [
@@ -372,14 +438,38 @@
         "die": [
           "death_1"
         ]
-      }
+      },
+      "note": "pivot_left and pivot_right left out: their three materials have no texture in the source and bake black (small sockets inside the gun mounts); not seen in the game yet (walked off before its picture)"
     },
     "war_walker_lance": {
       "source": "war_walker",
       "donor": [
         "invictor_twinautocannon"
       ],
-      "args": "--show guardian_t,arms,head,hand_r,hand_r01,chassis,fins,left_leg,right_leg,weapon_mount_left,weapon_mount_right,pivot_left,pivot_right,bright_lance_left,bright_lance_right --clips idle_walker_1,idle_walker_2,idle_walker_3,walk_cycle,fire_l_bright_lance,fire_r_bright_lance,death_1",
+      "show": [
+        "guardian_t",
+        "arms",
+        "head",
+        "hand_r",
+        "hand_r01",
+        "chassis",
+        "fins",
+        "left_leg",
+        "right_leg",
+        "weapon_mount_left",
+        "weapon_mount_right",
+        "bright_lance_left",
+        "bright_lance_right"
+      ],
+      "clips": [
+        "idle_walker_1",
+        "idle_walker_2",
+        "idle_walker_3",
+        "walk_cycle",
+        "fire_l_bright_lance",
+        "fire_r_bright_lance",
+        "death_1"
+      ],
       "mapping": {
         "height": 5.0,
         "idle": [
@@ -399,7 +489,7 @@
           "death_1"
         ]
       },
-      "note": "needs a look: same model as war_walker with bright lances"
+      "note": "pivot_left and pivot_right left out: their three materials have no texture in the source and bake black (small sockets inside the gun mounts); not seen in the game yet (walked off before its picture)"
     },
     "falcon": {
       "source": "falcon_codex",
@@ -424,7 +514,7 @@
           "death_1"
         ]
       },
-      "note": "needs a look: pulse laser and scatter laser sit on opposite sides of the turret by their bounds"
+      "note": "pulse laser and scatter laser both shown; the game photo of it was blocked by scenery, judged from the sheet"
     },
     "fire_prism": {
       "source": "fire_prism_codex",
@@ -469,7 +559,7 @@
           "death_1"
         ]
       },
-      "note": "needs a look: turret was hidden in the first build"
+      "note": "turret and twin starcannon present (sheet, card, game photo)"
     },
     "wave_serpent_lance": {
       "source": "wave_serpent",
@@ -492,7 +582,7 @@
           "death_1"
         ]
       },
-      "note": "needs a look: same model as wave_serpent with bright lances"
+      "note": "same model as wave_serpent with bright lances; not seen in the game yet"
     },
     "phoenix_lord": {
       "source": "banshee_exarch_codex",
@@ -501,7 +591,7 @@
       ],
       "args": "--show banshee_exarch_body,howling_banshee_helmet,exarch_crown,shoulder_pad,chest_gem,pelvic_gems,front_cloth,executioner --clips idle_executioner_1,idle_executioner_2,run_executioner,melee_executioner_1,melee_executioner_2,melee_executioner_3,die,die_2",
       "mapping": {
-        "fit": 1.1,
+        "fit": 0.85,
         "idle": [
           "idle_executioner_1",
           "idle_executioner_2"
@@ -520,7 +610,7 @@
           "die_2"
         ]
       },
-      "note": "needs a look: never converted; loadout and clips from the probe names; sized to the donor (fit) because its bind-pose box is not known"
+      "note": "fit 0.85 of the primarch donor (about 3.7 m): at 1.1 it stood 4.8 m, 1.45 times the scale of every other Eldar on foot; its bind-pose box counts the raised glaive"
     },
     "farseer": {
       "source": "farseer",
@@ -549,7 +639,7 @@
           "die_1"
         ]
       },
-      "note": "needs a look: base robes with staff and pistol; the ornate tgd_ set is left out"
+      "note": "base robes with staff and pistol; the ornate tgd_ set is left out"
     },
     "autarch": {
       "source": "autarch",
@@ -579,7 +669,7 @@
           "die_2"
         ]
       },
-      "note": "needs a look: 17 of 56 meshes kept (body, head, banner pack, power sword, fusion gun)"
+      "note": "17 of 56 meshes kept (body, head, banner pack, power sword, fusion gun)"
     },
     "warlock": {
       "source": "warlock",
@@ -641,10 +731,12 @@
       "building": true,
       "args": "--show webway_assembly,webway_assembly_flag --clips idle_1 --alpha ignore",
       "mapping": {
+        "fit": 1.4,
         "idle": [
           "idle_1"
         ]
-      }
+      },
+      "note": "fit 1.4: at the donor's height the spire covered 5 x 20 m of the donor's 27 x 34 m plot"
     },
     "bld_aspect_portal": {
       "source": "aspect_portal",
@@ -667,10 +759,12 @@
       "building": true,
       "args": "--show advanced_warp_generators_mesh,gem_a,gem_b,gem_c,gem_d --clips idle_1 --alpha ignore",
       "mapping": {
+        "height": 11.1,
         "idle": [
           "idle_1"
         ]
-      }
+      },
+      "note": "height 11.1 = the size of the first tier: the donor's second tier measures 16.4 m, which drew the same portal half as large again"
     },
     "bld_support_portal": {
       "source": "support_portal",
@@ -712,7 +806,7 @@
         "fit": 0.5,
         "idle": []
       },
-      "note": "needs a look: base plate is 14 x 27 units against 9 tall, so drawn at half the donor height to stay on the plot"
+      "note": "base plate is 14 x 27 units against 9 tall, so drawn at half the donor height; the converter's black-bake warning is for a material only the hidden webstone meshes use"
     },
     "bld_soul_shrine": {
       "source": "soul_shrine",
@@ -748,12 +842,12 @@
       "building": true,
       "args": "--show eldar_webway_gate --clips IDLE_1 --alpha ignore",
       "mapping": {
-        "fit": 1.2,
+        "fit": 0.7,
         "idle": [
           "IDLE_1"
         ]
       },
-      "note": "needs a look: a small webway gate drawn over the drop pod; never tried on a falling structure"
+      "note": "a small webway gate over the drop pod; fit 0.7 (about 8.8 m): at 1.2 the gate stood 15 m"
     },
     "bld_listening_post": {
       "source": "listening_post",
@@ -818,7 +912,7 @@
           "IDLE_1"
         ]
       },
-      "note": "needs a look: never converted"
+      "note": "looks right in the game"
     },
     "bld_platform": {
       "source": "grav_platform_shuriken",
@@ -830,7 +924,7 @@
       "mapping": {
         "idle": []
       },
-      "note": "needs a look: never converted; --hide none = show both meshes (the hull mesh name has a space, so no --show list)"
+      "note": "--hide none = show both meshes (the hull mesh name has a space); looks right in the game"
     },
     "bld_platform_lance": {
       "source": "grav_platform_brightlance",
@@ -842,7 +936,7 @@
       "mapping": {
         "idle": []
       },
-      "note": "needs a look: never converted"
+      "note": "not seen in the game yet (the showcase had no place for it)"
     },
     "bld_platform_heavy": {
       "source": "grav_platform_brightlance",
@@ -852,10 +946,10 @@
       "building": true,
       "args": "--hide none --clips none",
       "mapping": {
-        "fit": 0.75,
+        "fit": 0.5,
         "idle": []
       },
-      "note": "needs a look: never converted; the brightlance platform again, drawn at 0.75 of the bunker height"
+      "note": "the brightlance platform again on the large turret; fit 0.5 (about 3.7 m tall, 8 m long): at 0.75 it was 5.5 m tall and over 12 m long. --hide none = show both meshes"
     }
   }
 }

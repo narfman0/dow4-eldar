@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Eldar** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** Tables drafted for 23 unit and 17 building models (one loadout each, clips, names, numbers, voices). The art built so far comes from older tables: every model has to be rebuilt, 5 of them from source models that were never converted, and none of the new tables has been seen in the game.
+**Status:** All 40 models (23 units, 17 buildings) are built; each was checked on its render sheet row or unit picture, and 30 of them on a photo from one in-game showcase run (10 were not caught: 5 walked off, 5 were never drawn). After that review 4 models wait for a rebuild (both Wraithlords move to another source model that was never converted, because the first one's torso bakes black; both War Walkers lose two black parts) and the size or hover height of 6 models was changed; none of those changes has been seen in the game. Voices are built (692 lines) but not checked by ear.
 
 ## Commanders
 
@@ -46,7 +46,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Webway Assembly | `bdg_spm_hq*` |
 | Aspect Portal | `bdg_spm_production1*` |
 | Support Portal | `bdg_spm_production2*` |
-| Wraithbone Foundry | `bdg_spm_production3*` |
+| Vaul Portal | `bdg_spm_production3*` |
 | Soul Shrine | `bdg_spm_researchcenter*` |
 | Webway Gate | `bdg_spm_redeployment*` |
 | Webway Portal | `bdg_spm_droppod*` |

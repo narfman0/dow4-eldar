@@ -29,7 +29,7 @@
     "bdg_eld_hq": "Webway Assembly",
     "bdg_eld_production1": "Aspect Portal",
     "bdg_eld_production2": "Support Portal",
-    "bdg_eld_production3": "Wraithbone Foundry",
+    "bdg_eld_production3": "Vaul Portal",
     "bdg_eld_researchcenter": "Soul Shrine",
     "bdg_eld_redeployment": "Webway Gate",
     "bdg_eld_droppod": "Webway Portal",
@@ -93,8 +93,8 @@
     "upg_eld_terminator_assaultcannon": "Heavy Wraithcannon",
     "upg_eld_terminator_hvyflamer": "D-Scythes",
     "upg_eld_dreadnoughtrdm_onsgatling": "Bright Lance",
-    "upg_eld_dreadnoughtrdm_plasmainci": "Starcannon",
-    "upg_eld_dreadnoughtrdm_plasmainci_abi": "Starcannon Overcharge",
+    "upg_eld_dreadnoughtrdm_plasmainci": "D-Cannon",
+    "upg_eld_dreadnoughtrdm_plasmainci_abi": "D-Cannon Overcharge",
     "upg_eld_dreadnoughtrdm_fragstormgrenadelauncher": "Wraithlord Flamers",
     "upg_eld_dreadnoughtrdm_icarusrocketpod": "Missile Launcher",
     "upg_eld_invictor_incendium": "Twin Shuriken Cannons",
@@ -117,7 +117,7 @@
     "upg_eld_powergenerator3": "Plasma Output III",
     "upg_eld_production1_upgrade1": "Greater Aspect Portal",
     "upg_eld_production2_upgrade1": "Greater Support Portal",
-    "upg_eld_production3_upgrade1": "Greater Wraithbone Foundry",
+    "upg_eld_production3_upgrade1": "Greater Vaul Portal",
     "upg_eld_turretsmall_twinlastalon": "Bright Lance",
     "upg_eld_turretlarge_heavyflamer": "Dragon's Breath Flamer",
     "upg_eld_chflibruniq_smite_ability": "Mind War",
@@ -327,7 +327,7 @@
     ],
     [
       "Sanctum",
-      "Wraithbone Foundry"
+      "Vaul Portal"
     ]
   ]
 }
