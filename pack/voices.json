@@ -6,6 +6,9 @@
     "_intercessor": [
       "dire_avengers"
     ],
+    "_intercessor_pyreblaster": [
+      "dire_avengers"
+    ],
     "_infernus": [
       "dire_avengers"
     ],
@@ -13,6 +16,9 @@
       "banshee"
     ],
     "_asintjumppack": [
+      "swooping_hawks"
+    ],
+    "_asint_jumppack": [
       "swooping_hawks"
     ],
     "_bladeguard": [
@@ -36,31 +42,55 @@
       "wraithlord_2"
     ],
     "_invictor": [
+      "vyper",
+      "tanks"
+    ],
+    "_gladiator": [
+      "falcon",
       "tanks"
     ],
     "_gladiator_reaper": [
-      "falcon"
-    ],
-    "_gladiator_valiant": [
-      "fire_prism"
-    ],
-    "_repulsorexec": [
+      "falcon",
       "tanks"
     ],
+    "_gladiator_valiant": [
+      "fire_prism",
+      "tanks"
+    ],
+    "_repulsorexec": [
+      "tanks",
+      "falcon"
+    ],
     "_primarch": [
+      "banshee",
       "autarch"
     ],
     "_chflibruniq": [
       "farseer"
     ],
+    "_farseer": [
+      "farseer"
+    ],
     "_phoboscptuniq": [
+      "autarch"
+    ],
+    "_autarch": [
       "autarch"
     ],
     "_chaplainuniq": [
       "warlock"
     ],
+    "_warlock": [
+      "warlock"
+    ],
     "_termcptuniq": [
       "avatar"
+    ],
+    "_avatar": [
+      "avatar"
+    ],
+    "_asint_": [
+      "banshee"
     ]
   },
   "default": [

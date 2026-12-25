@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Eldar** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Tables drafted for 23 unit and 17 building models (one loadout each, clips, names, numbers, voices). The art built so far comes from older tables: every model has to be rebuilt, 5 of them from source models that were never converted, and none of the new tables has been seen in the game.
 
 ## Commanders
 

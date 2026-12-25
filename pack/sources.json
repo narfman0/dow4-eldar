@@ -2,33 +2,860 @@
   "race": "eldar",
   "teamcolour": "eldar_race/ulthwe.teamcolour",
   "models": {
-    "ranger": { "source": "ranger", "donor": ["infiltrat"] },
-    "guardian": { "source": "guardian_defender", "donor": ["intercessor"] },
-    "storm_guardian": { "source": "guardian_storm", "donor": ["infernus"] },
-    "banshee": { "source": "banshee_codex", "donor": ["asintercessor"] },
-    "swooping_hawk": { "source": "swooping_hawk_codex", "donor": ["asintjumppack"] },
-    "scorpion": { "source": "striking_scorpion", "donor": ["bladeguard"] },
-    "dark_reaper": { "source": "dark_reaper_codex", "donor": ["eliminator"] },
-    "fire_dragon": { "source": "fire_dragon", "donor": ["eradic"] },
-    "wraithguard": { "source": "wraith_guard_rt2", "donor": ["terminator"] },
-    "jetbike": { "source": "eldar_jetbike", "donor": ["outrider"] },
-    "wraithlord": { "source": "wraithlord", "donor": ["dreadnoughtrdm"] },
-    "war_walker": { "source": "war_walker", "donor": ["invictor"] },
-    "falcon": { "source": "falcon_codex", "donor": ["gladiator_reaper"] },
-    "fire_prism": { "source": "fire_prism_codex", "donor": ["gladiator_valiant"] },
-    "wave_serpent": { "source": "wave_serpent", "donor": ["repulsorexec"] },
-    "farseer": { "source": "farseer", "donor": ["chflibruniq"] },
-    "autarch": { "source": "autarch", "donor": ["phoboscptuniq"] },
-    "warlock": { "source": "warlock", "donor": ["chaplainuniq"] },
-    "avatar": { "source": "avatar_codex", "donor": ["termcptuniq"] },
-    "bld_hq": { "source": "webway_assembly", "donor": ["hq"], "building": true },
-    "bld_aspect_portal": { "source": "aspect_portal", "donor": ["production1"], "building": true },
-    "bld_support_portal": { "source": "support_portal", "donor": ["production2"], "building": true },
-    "bld_vaul_portal": { "source": "vaul_portal", "donor": ["production3"], "building": true },
-    "bld_soul_shrine": { "source": "soul_shrine", "donor": ["researchcenter"], "building": true },
-    "bld_webway_gate": { "source": "webway_gate", "donor": ["redeployment"], "building": true },
-    "bld_listening_post": { "source": "listening_post", "donor": ["listeningpost"], "building": true },
-    "bld_generator": { "source": "warp_generator", "donor": ["powergenerator"], "building": true },
-    "bld_platform": { "source": "support_platform", "donor": ["turretsmall", "turretlarge"], "building": true }
+    "ranger": {
+      "source": "ranger",
+      "donor": [
+        "infiltrat"
+      ],
+      "args": "--show ranger_torso,ranger_arm_r,ranger_arm_l,ranger_l_shoulder_pad,ranger_r_shoulder_pad,eldar_long_rifle --clips idle_1,run_2,MELEE_1,MELEE_2,MELEE_3,fire,fire_2,DIE",
+      "mapping": {
+        "height": 1.8,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [
+          "run_2"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "fire",
+          "fire_2"
+        ],
+        "die": [
+          "DIE"
+        ]
+      }
+    },
+    "guardian": {
+      "source": "guardian_defender",
+      "donor": [
+        "intercessor"
+      ],
+      "args": "--show helmet,guardian_l_shoulder_pad,guardian_r_shoulder_pad,guardian_backpack,guardian_body,guardian_arms,shuriken_catapult --clips idle_1,idle_2,run_1,run_2,melee_1,melee_2,melee_3,fire,die,die_2",
+      "mapping": {
+        "height": 1.95,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "run_1",
+          "run_2"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      }
+    },
+    "storm_guardian": {
+      "source": "guardian_storm",
+      "donor": [
+        "infernus",
+        "intercessor_pyreblaster"
+      ],
+      "args": "--show helmet,guardian_l_shoulder_pad,guardian_r_shoulder_pad,guardian_backpack,guardian_body,guardian_arms,weapon_fusion_gun --clips idle_fusiongun,run_1,run_2,melee_1,melee_2,melee_3,idle_tracking_fusiongun,die,die_2",
+      "mapping": {
+        "height": 1.95,
+        "idle": [
+          "idle_fusiongun"
+        ],
+        "move": [
+          "run_1",
+          "run_2"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "idle_tracking_fusiongun"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      },
+      "note": "fusion gun shown: the source uses the same mesh and poses for its flamer, and the donor squad fires flamers"
+    },
+    "banshee": {
+      "source": "banshee_codex",
+      "donor": [
+        "asintercessor"
+      ],
+      "args": "--show banshee_body,howling_banshee_helmet,shoulder_pad,chest_gem,pelvic_gems,front_cloth,holster,power_sword,weapon_shuriken_pistol --clips idle_1,idle_2,run,melee_1,melee_2,melee_3,idle_firing,die,die_2",
+      "mapping": {
+        "height": 2.65,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "run"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      }
+    },
+    "swooping_hawk": {
+      "source": "swooping_hawk_codex",
+      "donor": [
+        "asintjumppack"
+      ],
+      "args": "--show body,head,lasblaster,wings01,object05,object06,object07,object08 --clips idle_1,idle_2,idle_3,run_1,run_2,MELEE_1,MELEE_2,MELEE_3,idle_firing,DIE,DIE_2",
+      "mapping": {
+        "height": 2.45,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "run_1",
+          "run_2"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "DIE",
+          "DIE_2"
+        ]
+      },
+      "note": "needs a look: wings01 and object05-08 taken to be the folded wings"
+    },
+    "scorpion": {
+      "source": "striking_scorpion",
+      "donor": [
+        "bladeguard"
+      ],
+      "args": "--show striking_scorpion_body,head,pad_l,pad_r,holster,grenade,chainsword,chainsword_blade,shuriken_pistol --clips idle_1,idle_2,run_1,run_2,melee_1,melee_2,melee_3,fire,die,die_2",
+      "mapping": {
+        "height": 2.3,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "run_1",
+          "run_2"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      }
+    },
+    "dark_reaper": {
+      "source": "dark_reaper_codex",
+      "donor": [
+        "eliminator"
+      ],
+      "args": "--show dark_reaper_torso,dark_reaper_gun --clips IDLE_1,RUN_1,MELEE_1,MELEE_2,MELEE_3,FIRE,DIE",
+      "mapping": {
+        "height": 2.0,
+        "idle": [
+          "IDLE_1"
+        ],
+        "move": [
+          "RUN_1"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "FIRE"
+        ],
+        "die": [
+          "DIE"
+        ]
+      }
+    },
+    "fire_dragon": {
+      "source": "fire_dragon",
+      "donor": [
+        "eradic"
+      ],
+      "args": "--show fire_dragon_body,eldar_fusion_gun --clips idle_1,run_1,run_2,melee_1,melee_2,melee_3,fire,die,die_2",
+      "mapping": {
+        "height": 2.15,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [
+          "run_1",
+          "run_2"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      }
+    },
+    "wraithguard": {
+      "source": "wraith_guard_rt2",
+      "donor": [
+        "terminator"
+      ],
+      "args": "--show wraithguard_lower_torso,wraithguard_upper_torso,wraithguard_head,wraithguard_arm_left,wraithguard_arm_right,wraithguard_arm_l01,wraithguard_arm_l03,wraithguard_fin_1,sash,wraithguard_powercable,wraithguard_wraithcannon --clips idle_1,idle_2,move_1,melee_1,melee_2,idle_firing,death_1",
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "move_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "death_1"
+        ]
+      }
+    },
+    "jetbike": {
+      "source": "eldar_jetbike",
+      "donor": [
+        "outrider"
+      ],
+      "args": "--hide gun2 --clips idle_hull,move_hull,fire,fire2,die_1,die_2,die_3",
+      "mapping": {
+        "height": 1.7,
+        "idle": [
+          "idle_hull"
+        ],
+        "move": [
+          "move_hull"
+        ],
+        "melee": [],
+        "fire": [
+          "fire",
+          "fire2"
+        ],
+        "die": [
+          "die_1",
+          "die_2",
+          "die_3"
+        ]
+      },
+      "note": "needs a look: hull clips move the bike and leave the rider in the bind pose (crew clips do the reverse)"
+    },
+    "wraithlord": {
+      "source": "wraithlord",
+      "donor": [
+        "dreadnoughtrdm"
+      ],
+      "args": "--show wraithlord_body,wraithlord_brightlance --clips idle_1,run_1,melee_1,melee_2,melee_3,fire,die_1 --alpha ignore",
+      "mapping": {
+        "height": 5.5,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die_1"
+        ]
+      },
+      "note": "needs a look: --alpha ignore is a try at the black torso bake"
+    },
+    "wraithlord_starcannon": {
+      "source": "wraithlord",
+      "donor": [
+        "dreadnoughtrdm_plasmainci"
+      ],
+      "args": "--show wraithlord_body,eldar_wraithlord_starcannon --clips idle_1,run_1,melee_1,melee_2,melee_3,fire,die_1 --alpha ignore",
+      "mapping": {
+        "height": 5.5,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die_1"
+        ]
+      },
+      "note": "needs a look: same model as wraithlord with the other shoulder weapon"
+    },
+    "war_walker": {
+      "source": "war_walker",
+      "donor": [
+        "invictor"
+      ],
+      "args": "--show guardian_t,arms,head,hand_r,hand_r01,chassis,fins,left_leg,right_leg,weapon_mount_left,weapon_mount_right,pivot_left,pivot_right,shuriken_cannon_left,shuriken_cannon_right --clips idle_walker_1,idle_walker_2,idle_walker_3,walk_cycle,fire_l_shuri_cannon,fire_r_shuri_cannon,death_1",
+      "mapping": {
+        "height": 5.0,
+        "idle": [
+          "idle_walker_1",
+          "idle_walker_2",
+          "idle_walker_3"
+        ],
+        "move": [
+          "walk_cycle"
+        ],
+        "melee": [],
+        "fire": [
+          "fire_l_shuri_cannon",
+          "fire_r_shuri_cannon"
+        ],
+        "die": [
+          "death_1"
+        ]
+      }
+    },
+    "war_walker_lance": {
+      "source": "war_walker",
+      "donor": [
+        "invictor_twinautocannon"
+      ],
+      "args": "--show guardian_t,arms,head,hand_r,hand_r01,chassis,fins,left_leg,right_leg,weapon_mount_left,weapon_mount_right,pivot_left,pivot_right,bright_lance_left,bright_lance_right --clips idle_walker_1,idle_walker_2,idle_walker_3,walk_cycle,fire_l_bright_lance,fire_r_bright_lance,death_1",
+      "mapping": {
+        "height": 5.0,
+        "idle": [
+          "idle_walker_1",
+          "idle_walker_2",
+          "idle_walker_3"
+        ],
+        "move": [
+          "walk_cycle"
+        ],
+        "melee": [],
+        "fire": [
+          "fire_l_bright_lance",
+          "fire_r_bright_lance"
+        ],
+        "die": [
+          "death_1"
+        ]
+      },
+      "note": "needs a look: same model as war_walker with bright lances"
+    },
+    "falcon": {
+      "source": "falcon_codex",
+      "donor": [
+        "gladiator_reaper",
+        "gladiator"
+      ],
+      "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,grav_tank_turrett,grav_tank_turrettglass,grav_tank_weapon_holder,twin_linked_shur_cats_base,weapon_twinlink_shuriken_catapults,weapon_pulse_laser,weapon_scatter_laser --clips idle_1_hull,fire_turret_pulse_laser,fire_turret_scatter_laser,death_1",
+      "mapping": {
+        "height": 3.0,
+        "lift": -1.0,
+        "idle": [
+          "idle_1_hull"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_turret_pulse_laser",
+          "fire_turret_scatter_laser"
+        ],
+        "die": [
+          "death_1"
+        ]
+      },
+      "note": "needs a look: pulse laser and scatter laser sit on opposite sides of the turret by their bounds"
+    },
+    "fire_prism": {
+      "source": "fire_prism_codex",
+      "donor": [
+        "gladiator_valiant"
+      ],
+      "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,grav_tank_turrett,grav_tank_turrettglass,grav_tank_weapon_holder,fire_prism_lower_part,fire_prism_l_part,fire_prism_r_part,twin_linked_shur_cats_base,twin_linked_shuriken_catapults --clips IDLE_1_HULL,fire_fire_prism,DEATH_1",
+      "mapping": {
+        "height": 3.0,
+        "lift": -1.0,
+        "idle": [
+          "IDLE_1_HULL"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_fire_prism"
+        ],
+        "die": [
+          "DEATH_1"
+        ]
+      }
+    },
+    "wave_serpent": {
+      "source": "wave_serpent",
+      "donor": [
+        "repulsorexec"
+      ],
+      "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,twin_linked_shur_cats_base,twin_shur_cats_l,twin_shur_cats_r,turret,twinlink_starcannon --clips idle_1_hull,turret_firing,death_1",
+      "mapping": {
+        "height": 3.0,
+        "lift": -0.95,
+        "idle": [
+          "idle_1_hull"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "turret_firing"
+        ],
+        "die": [
+          "death_1"
+        ]
+      },
+      "note": "needs a look: turret was hidden in the first build"
+    },
+    "wave_serpent_lance": {
+      "source": "wave_serpent",
+      "donor": [
+        "repulsorexec_lasdestroyer"
+      ],
+      "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,twin_linked_shur_cats_base,twin_shur_cats_l,twin_shur_cats_r,turret,twinlink_brightlance --clips idle_1_hull,turret_firing_brightlance,death_1",
+      "mapping": {
+        "height": 3.0,
+        "lift": -0.95,
+        "idle": [
+          "idle_1_hull"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "turret_firing_brightlance"
+        ],
+        "die": [
+          "death_1"
+        ]
+      },
+      "note": "needs a look: same model as wave_serpent with bright lances"
+    },
+    "phoenix_lord": {
+      "source": "banshee_exarch_codex",
+      "donor": [
+        "primarch"
+      ],
+      "args": "--show banshee_exarch_body,howling_banshee_helmet,exarch_crown,shoulder_pad,chest_gem,pelvic_gems,front_cloth,executioner --clips idle_executioner_1,idle_executioner_2,run_executioner,melee_executioner_1,melee_executioner_2,melee_executioner_3,die,die_2",
+      "mapping": {
+        "fit": 1.1,
+        "idle": [
+          "idle_executioner_1",
+          "idle_executioner_2"
+        ],
+        "move": [
+          "run_executioner"
+        ],
+        "melee": [
+          "melee_executioner_1",
+          "melee_executioner_2",
+          "melee_executioner_3"
+        ],
+        "fire": [],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      },
+      "note": "needs a look: never converted; loadout and clips from the probe names; sized to the donor (fit) because its bind-pose box is not known"
+    },
+    "farseer": {
+      "source": "farseer",
+      "donor": [
+        "chflibruniq"
+      ],
+      "args": "--show farseer_torso,farseer_cape,farseer_skirt,farseer_gloves,farseer_helmet,farseer_staff,eldar_howling_banshee_shuriken_pistol --clips idle_1,run_1,staff_melee_1,melee_1,melee_2,melee_3,fire,die_1",
+      "mapping": {
+        "height": 2.45,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "staff_melee_1",
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die_1"
+        ]
+      },
+      "note": "needs a look: base robes with staff and pistol; the ornate tgd_ set is left out"
+    },
+    "autarch": {
+      "source": "autarch",
+      "donor": [
+        "phoboscptuniq"
+      ],
+      "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,backpack,banner_pole,banner_pole01,banner,banner01,power_sword,fusion_gun --clips idle_01,idle_02,move_01,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_fusion_gun,die,die_2",
+      "mapping": {
+        "height": 2.95,
+        "idle": [
+          "idle_01",
+          "idle_02"
+        ],
+        "move": [
+          "move_01"
+        ],
+        "melee": [
+          "melee_01_chainsabres",
+          "melee_02_chainsabres",
+          "melee_03_chainsabres"
+        ],
+        "fire": [
+          "idle_firing_01_fusion_gun"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      },
+      "note": "needs a look: 17 of 56 meshes kept (body, head, banner pack, power sword, fusion gun)"
+    },
+    "warlock": {
+      "source": "warlock",
+      "donor": [
+        "chaplainuniq"
+      ],
+      "args": "--show warlock_torso,warlock_arm_r,warlock_arm_l,warlock_l_shoulder_pad,warlock_r_shoulder_pad,howling_banshee_chaos_powersword,eldar_howling_banshee_shuriken_pistol --clips idle,RUN_1,melee,melee_2,melee_3,fire,die_1",
+      "mapping": {
+        "height": 2.4,
+        "idle": [
+          "idle"
+        ],
+        "move": [
+          "RUN_1"
+        ],
+        "melee": [
+          "melee",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "fire"
+        ],
+        "die": [
+          "die_1"
+        ]
+      }
+    },
+    "avatar": {
+      "source": "avatar_codex",
+      "donor": [
+        "termcptuniq"
+      ],
+      "args": "--show avatar_body,avatar_hair,avatar_shoulder_pad_l,avatar_shoulder_pad_r,avatar_sword --clips idle_1,run_1,melee_1,melee_2,melee_3,die_1",
+      "mapping": {
+        "height": 7.5,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [],
+        "die": [
+          "die_1"
+        ]
+      }
+    },
+    "bld_hq": {
+      "source": "webway_assembly",
+      "donor": [
+        "hq"
+      ],
+      "building": true,
+      "args": "--show webway_assembly,webway_assembly_flag --clips idle_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "idle_1"
+        ]
+      }
+    },
+    "bld_aspect_portal": {
+      "source": "aspect_portal",
+      "donor": [
+        "production1"
+      ],
+      "building": true,
+      "args": "--show advanced_warp_generators_mesh --clips idle_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "idle_1"
+        ]
+      }
+    },
+    "bld_aspect_portal_2": {
+      "source": "aspect_portal",
+      "donor": [
+        "production1_s2"
+      ],
+      "building": true,
+      "args": "--show advanced_warp_generators_mesh,gem_a,gem_b,gem_c,gem_d --clips idle_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "idle_1"
+        ]
+      }
+    },
+    "bld_support_portal": {
+      "source": "support_portal",
+      "donor": [
+        "production2"
+      ],
+      "building": true,
+      "args": "--show eldar_support_portal --clips IDLE_1 --alpha ignore",
+      "mapping": {
+        "fit": 0.8,
+        "idle": [
+          "IDLE_1"
+        ]
+      },
+      "note": "wide (10.5 x 11.5 units, 6 tall): drawn at 0.8 of the donor height"
+    },
+    "bld_support_portal_2": {
+      "source": "support_portal",
+      "donor": [
+        "production2_s2"
+      ],
+      "building": true,
+      "args": "--show eldar_support_portal,gem_a,gem_b,gem_c --clips IDLE_1 --alpha ignore",
+      "mapping": {
+        "fit": 0.8,
+        "idle": [
+          "IDLE_1"
+        ]
+      }
+    },
+    "bld_vaul_portal": {
+      "source": "vaul_portal",
+      "donor": [
+        "production3"
+      ],
+      "building": true,
+      "args": "--show primebase,supportprimefull,support1,support2,support3,support4 --clips none",
+      "mapping": {
+        "fit": 0.5,
+        "idle": []
+      },
+      "note": "needs a look: base plate is 14 x 27 units against 9 tall, so drawn at half the donor height to stay on the plot"
+    },
+    "bld_soul_shrine": {
+      "source": "soul_shrine",
+      "donor": [
+        "researchcenter"
+      ],
+      "building": true,
+      "args": "--show soul_shrine --clips IDLE_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "IDLE_1"
+        ]
+      }
+    },
+    "bld_webway_gate": {
+      "source": "webway_gate",
+      "donor": [
+        "redeployment"
+      ],
+      "building": true,
+      "args": "--show eldar_webway_gate --clips IDLE_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "IDLE_1"
+        ]
+      }
+    },
+    "bld_webway_portal": {
+      "source": "webway_gate",
+      "donor": [
+        "droppod"
+      ],
+      "building": true,
+      "args": "--show eldar_webway_gate --clips IDLE_1 --alpha ignore",
+      "mapping": {
+        "fit": 1.2,
+        "idle": [
+          "IDLE_1"
+        ]
+      },
+      "note": "needs a look: a small webway gate drawn over the drop pod; never tried on a falling structure"
+    },
+    "bld_listening_post": {
+      "source": "listening_post",
+      "donor": [
+        "listeningpost"
+      ],
+      "building": true,
+      "args": "--show eldar_listening_post --clips none --alpha ignore",
+      "mapping": {
+        "idle": []
+      }
+    },
+    "bld_listening_post_2": {
+      "source": "listening_post",
+      "donor": [
+        "listeningpost_s2"
+      ],
+      "building": true,
+      "args": "--show eldar_listening_post,eldar_bunker,aim_horz_main,eldar_starcannon --clips IDLE_GUNS_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "IDLE_GUNS_1"
+        ]
+      }
+    },
+    "bld_listening_post_3": {
+      "source": "listening_post",
+      "donor": [
+        "listeningpost_s3"
+      ],
+      "building": true,
+      "args": "--show eldar_listening_post,eldar_bunker,eldar_stronghold,aim_horz_main,aim_vert_main --clips IDLE_GUNS_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "IDLE_GUNS_1"
+        ]
+      }
+    },
+    "bld_generator": {
+      "source": "warp_generator",
+      "donor": [
+        "powergenerator"
+      ],
+      "building": true,
+      "args": "--show eldar_warpgenerator,eldar_center --clips idle_1 --alpha ignore",
+      "mapping": {
+        "fit": 1.3,
+        "idle": [
+          "idle_1"
+        ]
+      }
+    },
+    "bld_power_node": {
+      "source": "advanced_warp_generator",
+      "donor": [
+        "powernode"
+      ],
+      "building": true,
+      "args": "--show advanced_warp_generator,jewel --clips IDLE_1 --alpha ignore",
+      "mapping": {
+        "idle": [
+          "IDLE_1"
+        ]
+      },
+      "note": "needs a look: never converted"
+    },
+    "bld_platform": {
+      "source": "grav_platform_shuriken",
+      "donor": [
+        "turretsmall"
+      ],
+      "building": true,
+      "args": "--hide none --clips none",
+      "mapping": {
+        "idle": []
+      },
+      "note": "needs a look: never converted; --hide none = show both meshes (the hull mesh name has a space, so no --show list)"
+    },
+    "bld_platform_lance": {
+      "source": "grav_platform_brightlance",
+      "donor": [
+        "turretsmall_twinlastalon"
+      ],
+      "building": true,
+      "args": "--hide none --clips none",
+      "mapping": {
+        "idle": []
+      },
+      "note": "needs a look: never converted"
+    },
+    "bld_platform_heavy": {
+      "source": "grav_platform_brightlance",
+      "donor": [
+        "turretlarge"
+      ],
+      "building": true,
+      "args": "--hide none --clips none",
+      "mapping": {
+        "fit": 0.75,
+        "idle": []
+      },
+      "note": "needs a look: never converted; the brightlance platform again, drawn at 0.75 of the bunker height"
+    }
   }
 }
