@@ -4,6 +4,7 @@
   "name": "Eldar",
   "value": 8,
   "donor": "SpaceMarine",
+  "hud": { "sprites": ["SM_HUD_", "SPM_", "SM_UnitBar", "SPM_UnitBar"], "from": [25, 65], "to": 172, "sat": 1.6, "val": 0.95, "minSat": 0.12, "wash": { "to": 42, "sat": 0.16, "val": 1.15 } },
   "heroes": [
     { "id": "unit_eld_farseer", "donor": "unit_spm_chflibruniq_default", "name": "Farseer", "card": "farseer",
       "blurb": "Seer of the craftworld, reading the skein of fate (Chief Librarian rules)." },
