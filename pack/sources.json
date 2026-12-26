@@ -512,6 +512,14 @@
         ],
         "die": [
           "death_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horizontal_main",
+            "pitch": [
+              "aim_vertical_main"
+            ]
+          }
         ]
       },
       "note": "pulse laser and scatter laser both shown; the game photo of it was blocked by scenery, judged from the sheet"
@@ -535,6 +543,14 @@
         ],
         "die": [
           "DEATH_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horizontal_main",
+            "pitch": [
+              "aim_vertical_main"
+            ]
+          }
         ]
       }
     },
@@ -557,6 +573,21 @@
         ],
         "die": [
           "death_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horizontal_main",
+            "arc": 60,
+            "pitch": [
+              "aim_vertical_main"
+            ]
+          },
+          {
+            "yaw": "aim_horizontal_turret",
+            "pitch": [
+              "aim_vertical_turret"
+            ]
+          }
         ]
       },
       "note": "turret and twin starcannon present (sheet, card, game photo)"
@@ -580,6 +611,21 @@
         ],
         "die": [
           "death_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horizontal_main",
+            "arc": 60,
+            "pitch": [
+              "aim_vertical_main"
+            ]
+          },
+          {
+            "yaw": "aim_horizontal_turret",
+            "pitch": [
+              "aim_vertical_turret"
+            ]
+          }
         ]
       },
       "note": "same model as wave_serpent with bright lances; not seen in the game yet"
@@ -866,10 +912,21 @@
         "listeningpost_s2"
       ],
       "building": true,
-      "args": "--show eldar_listening_post,eldar_bunker,aim_horz_main,eldar_starcannon --clips IDLE_GUNS_1 --alpha ignore",
+      "args": "--show eldar_listening_post,eldar_bunker,aim_horz_main,eldar_starcannon --clips IDLE_GUNS_1,FIRE_STARCANNON --alpha ignore",
       "mapping": {
         "idle": [
           "IDLE_GUNS_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horz_main",
+            "pitch": [
+              "aim_vert_main"
+            ]
+          }
+        ],
+        "fire": [
+          "FIRE_STARCANNON"
         ]
       }
     },
@@ -879,10 +936,21 @@
         "listeningpost_s3"
       ],
       "building": true,
-      "args": "--show eldar_listening_post,eldar_bunker,eldar_stronghold,aim_horz_main,aim_vert_main --clips IDLE_GUNS_1 --alpha ignore",
+      "args": "--show eldar_listening_post,eldar_bunker,eldar_stronghold,aim_horz_main,aim_vert_main --clips IDLE_GUNS_1,FIRE_BRIGHTLANCE --alpha ignore",
       "mapping": {
         "idle": [
           "IDLE_GUNS_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horz_main",
+            "pitch": [
+              "aim_vert_main"
+            ]
+          }
+        ],
+        "fire": [
+          "FIRE_BRIGHTLANCE"
         ]
       }
     },
@@ -920,9 +988,20 @@
         "turretsmall"
       ],
       "building": true,
-      "args": "--hide none --clips none",
+      "args": "--hide none --clips FIRE",
       "mapping": {
-        "idle": []
+        "idle": [],
+        "aim": [
+          {
+            "yaw": "eldar support platform",
+            "pitch": [
+              "aim_main_vertical"
+            ]
+          }
+        ],
+        "fire": [
+          "FIRE"
+        ]
       },
       "note": "--hide none = show both meshes (the hull mesh name has a space); looks right in the game"
     },
@@ -932,9 +1011,20 @@
         "turretsmall_twinlastalon"
       ],
       "building": true,
-      "args": "--hide none --clips none",
+      "args": "--hide none --clips FIRE",
       "mapping": {
-        "idle": []
+        "idle": [],
+        "aim": [
+          {
+            "yaw": "eldar support platform",
+            "pitch": [
+              "aim_main_vertical"
+            ]
+          }
+        ],
+        "fire": [
+          "FIRE"
+        ]
       },
       "note": "not seen in the game yet (the showcase had no place for it)"
     },
@@ -944,10 +1034,21 @@
         "turretlarge"
       ],
       "building": true,
-      "args": "--hide none --clips none",
+      "args": "--hide none --clips FIRE",
       "mapping": {
         "fit": 0.5,
-        "idle": []
+        "idle": [],
+        "aim": [
+          {
+            "yaw": "eldar support platform",
+            "pitch": [
+              "aim_main_vertical"
+            ]
+          }
+        ],
+        "fire": [
+          "FIRE"
+        ]
       },
       "note": "the brightlance platform again on the large turret; fit 0.5 (about 3.7 m tall, 8 m long): at 0.75 it was 5.5 m tall and over 12 m long. --hide none = show both meshes"
     }

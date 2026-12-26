@@ -327,6 +327,14 @@
       "lift": -1.0,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "fire_prism": {
@@ -344,6 +352,14 @@
       "lift": -1.0,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "wave_serpent": {
@@ -361,6 +377,21 @@
       "lift": -0.95,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "arc": 60,
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_turret",
+          "pitch": [
+            "aim_vertical_turret"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "wave_serpent_lance": {
@@ -378,6 +409,21 @@
       "lift": -0.95,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "arc": 60,
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_turret",
+          "pitch": [
+            "aim_vertical_turret"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "phoenix_lord": {
@@ -552,12 +598,34 @@
       "source": "bld_listening_post_2",
       "idle": [
         "IDLE_GUNS_1"
+      ],
+      "aim": [
+        {
+          "yaw": "aim_horz_main",
+          "pitch": [
+            "aim_vert_main"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE_STARCANNON"
       ]
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
       "idle": [
         "IDLE_GUNS_1"
+      ],
+      "aim": [
+        {
+          "yaw": "aim_horz_main",
+          "pitch": [
+            "aim_vert_main"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE_BRIGHTLANCE"
       ]
     },
     "bld_generator": {
@@ -575,16 +643,49 @@
     },
     "bld_platform": {
       "source": "bld_platform",
-      "idle": []
+      "idle": [],
+      "aim": [
+        {
+          "yaw": "eldar support platform",
+          "pitch": [
+            "aim_main_vertical"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE"
+      ]
     },
     "bld_platform_lance": {
       "source": "bld_platform_lance",
-      "idle": []
+      "idle": [],
+      "aim": [
+        {
+          "yaw": "eldar support platform",
+          "pitch": [
+            "aim_main_vertical"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE"
+      ]
     },
     "bld_platform_heavy": {
       "source": "bld_platform_heavy",
       "idle": [],
-      "fit": 0.5
+      "fit": 0.5,
+      "aim": [
+        {
+          "yaw": "eldar support platform",
+          "pitch": [
+            "aim_main_vertical"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE"
+      ]
     }
   },
   "units": {
