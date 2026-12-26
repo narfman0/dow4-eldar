@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Eldar** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. See [State on 2026-12-25](#state-on-2026-12-25).
+**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
 
 <!-- base -->
 ![Eldar: units and buildings in the game](docs/base.jpg)
@@ -63,9 +63,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 ## Screenshots
 
 <!-- shots -->
-![Eldar in a match between AI players](docs/match.jpg)
+![Eldar fighting Orks in a test run](docs/match.jpg)
 
-*A match between AI players. The picture at the top is a test run that places the faction's units and buildings on the map at once; the ones below are from the same kind of run.*
+*All pictures are from test runs that place the faction's units and buildings on the map at once; in the one above Orks were put next to them.*
 
 ### Unit pictures
 
@@ -109,9 +109,15 @@ Open:
 
 ## Install
 
-1. Install the DoW4 Factions plugin (see its README).
-2. Copy this repository's `pack/` folder to `BepInEx/plugins/DoW4Factions/packs/eld/`.
+1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
+2. Download `DoW4Eldar-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
+   `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/eld/`). The zips of
+   several factions go over each other.
 3. Pick **Eldar** in the skirmish lobby's faction list.
+
+The download is code and tables only: it brings no models, unit pictures or voices, so the faction looks and sounds like
+the one whose rules it uses. The look in the pictures here comes from files you build yourself from your own copy of
+the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#art)).
 
 ## What is in this repository
 
