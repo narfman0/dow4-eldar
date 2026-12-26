@@ -1,0 +1,43 @@
+{
+  "pack": "eld",
+  "run": "t03-eld",
+  "base": {"run": "t03-eld", "shot": 10},
+  "match": {"run": "r8-eld", "shot": 10, "crop": [700, 130, 2000, 900]},
+  "units": [
+    ["farseer", "Farseer"],
+    ["autarch", "Autarch", "t02-eld"],
+    ["warlock", "Warlock"],
+    ["avatar", "Avatar of Khaine"],
+    ["phoenix_lord", "Phoenix Lord"],
+    ["ranger", "Rangers"],
+    ["guardian", "Guardian Defenders"],
+    ["storm_guardian", "Storm Guardians"],
+    ["banshee", "Howling Banshees"],
+    ["swooping_hawk", "Swooping Hawks"],
+    ["scorpion", "Striking Scorpions"],
+    ["dark_reaper", "Dark Reapers"],
+    ["fire_dragon", "Fire Dragons"],
+    ["jetbike", "Jetbike Squadron"],
+    ["war_walker", "War Walker"],
+    ["wraithlord", "Wraithlord"],
+    ["wave_serpent", "Wave Serpent"],
+    ["falcon", "Falcon"],
+    ["fire_prism", "Fire Prism"]
+  ],
+  "buildings": [
+    ["bld_hq", "Webway Assembly"],
+    ["bld_aspect_portal", "Aspect Portal"],
+    ["bld_support_portal_2", "Support Portal"],
+    ["bld_vaul_portal", "Vaul Portal"],
+    ["bld_soul_shrine", "Soul Shrine"],
+    ["bld_webway_gate", "Webway Gate"],
+    ["bld_webway_portal", "Webway Portal"],
+    ["bld_listening_post", "Listening Shrine"],
+    ["bld_listening_post_3", "Listening Shrine (fully upgraded)"],
+    ["bld_generator", "Plasma Generator"],
+    ["bld_power_node", "Power Node"],
+    ["bld_platform", "Shuriken Platform"],
+    ["bld_platform_heavy", "Brightlance Platform"]
+  ],
+  "missing": ["Wraithguard"]
+}
