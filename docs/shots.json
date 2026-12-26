@@ -22,7 +22,8 @@
     ["wraithlord", "Wraithlord"],
     ["wave_serpent", "Wave Serpent"],
     ["falcon", "Falcon"],
-    ["fire_prism", "Fire Prism"]
+    ["fire_prism", "Fire Prism"],
+    ["wraithguard", "Wraithguard", "bs4-eld"]
   ],
   "buildings": [
     ["bld_hq", "Webway Assembly"],
@@ -39,5 +40,5 @@
     ["bld_platform", "Shuriken Platform"],
     ["bld_platform_heavy", "Brightlance Platform"]
   ],
-  "missing": ["Wraithguard"]
+  "missing": []
 }
