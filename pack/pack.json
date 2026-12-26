@@ -14,5 +14,24 @@
       "blurb": "Battle seer who walks beside the Guardians (Chaplain rules)." },
     { "id": "unit_eld_avatar", "donor": "unit_spm_termcptuniq_default", "name": "Avatar of Khaine", "card": "avatar",
       "blurb": "The Bloody-Handed God made manifest in burning iron (Terminator Captain rules)." }
-  ]
+  ],
+  "resource": {
+    "name": "Psychic Might",
+    "blurb": "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.",
+    "donorIncome": false,
+    "income": {
+      "kill": {
+        "model": 0.01,
+        "hero": 0.2
+      },
+      "time": {
+        "perMinute": 0.2,
+        "perStructure": {
+          "hq": 0.1,
+          "researchcenter": 0.3,
+          "redeployment": 0.2
+        }
+      }
+    }
+  }
 }
