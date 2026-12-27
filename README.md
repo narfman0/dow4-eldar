@@ -117,9 +117,23 @@ The download is code and tables only: it brings no models, unit pictures or voic
 the one whose rules it uses. The look in the pictures here comes from files you build yourself from your own copy of
 the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#art)).
 
+## Better models, if you own Dawn of War III
+
+`python better_models.py` replaces 13 of the 23 unit models with models made from your own copy of Warhammer 40,000: Dawn
+of War III: Ranger, Howling Banshee, Striking Scorpion, Dark Reaper, Wraithguard, both Wraithlords, Falcon, Fire Prism,
+Phoenix Lord, Farseer, Autarch, and the Guardian (a Dire Avenger painted black stands in). That game has no Storm Guardian,
+Swooping Hawk, Fire Dragon, Warlock, Avatar, jetbike, War Walker or Wave Serpent: those and the buildings keep the pack's
+models. The script finds both games through Steam (and offers to open Steam's install window if Dawn of War III is
+missing), asks before it does anything, and puts the models into this pack's `models/override/` folder in the game.
+`--check` only looks, `--remove` brings the pack's own models back. It needs Python 3 and
+[dow4-factions](https://github.com/narfman0/dow4-factions) cloned next to this repository.
+
+Nothing of Dawn of War III is in this repository. Its licence ([section 6(e)](https://store.steampowered.com/eula/285190_eula_1))
+does not allow copying, modifying or derivative works, so using this is your decision; do not pass the converted models on.
+
 ## What is in this repository
 
-Data tables only: identifiers, donor links, names and numbers (`pack/*.json`), MIT licence. No models,
+Data tables (identifiers, donor links, names and numbers, `pack/*.json`) and one script, MIT licence. No models,
 pictures or audio are included or distributed (the screenshots in `docs/` are captures of the running game). `mapping.json` and `voices.json` describe which model and
 voice set go with which unit; the files themselves are built locally with the DoW4 Factions tools from art
 you already have and stay on your machine.
