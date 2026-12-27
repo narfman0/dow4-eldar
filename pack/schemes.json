@@ -1,0 +1,10 @@
+[
+  {"id": "ulthwe", "name": "Ulthwe", "primary": [15, 15, 15], "secondary": [246, 216, 171], "trim": [15, 15, 15]},
+  {"id": "alaitoc", "name": "Alaitoc", "primary": [50, 70, 170], "secondary": [255, 245, 10], "trim": [83, 110, 205]},
+  {"id": "avanile", "name": "Ava-Nile", "primary": [20, 167, 130], "secondary": [77, 77, 77], "trim": [65, 100, 89]},
+  {"id": "bieltan", "name": "Biel-Tan", "primary": [224, 224, 224], "secondary": [50, 103, 0], "trim": [167, 162, 156]},
+  {"id": "ilkaithe", "name": "Il-Kaithe", "primary": [56, 62, 49], "secondary": [4, 160, 245], "trim": [28, 119, 94]},
+  {"id": "iyanden", "name": "Iyanden", "primary": [234, 178, 16], "secondary": [0, 55, 140], "trim": [189, 94, 29]},
+  {"id": "mikana", "name": "Menaan", "primary": [141, 118, 95], "secondary": [227, 138, 21], "trim": [68, 4, 1]},
+  {"id": "saimhann", "name": "Saim-Hann", "primary": [157, 30, 7], "secondary": [221, 209, 192], "trim": [74, 13, 0]}
+]
