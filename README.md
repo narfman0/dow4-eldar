@@ -121,12 +121,19 @@ the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#a
 
 `python better_models.py` replaces 13 of the 23 unit models with models made from your own copy of Warhammer 40,000: Dawn
 of War III: Ranger, Howling Banshee, Striking Scorpion, Dark Reaper, Wraithguard, both Wraithlords, Falcon, Fire Prism,
-Phoenix Lord, Farseer, Autarch, and the Guardian (a Dire Avenger painted black stands in). That game has no Storm Guardian,
+Phoenix Lord, Farseer, Autarch, and the Guardian (a Dire Avenger stands in). That game has no Storm Guardian,
 Swooping Hawk, Fire Dragon, Warlock, Avatar, jetbike, War Walker or Wave Serpent: those and the buildings keep the pack's
 models. The script finds both games through Steam (and offers to open Steam's install window if Dawn of War III is
 missing), asks before it does anything, and puts the models into this pack's `models/override/` folder in the game.
 `--check` only looks, `--remove` brings the pack's own models back. It needs Python 3 and
 [dow4-factions](https://github.com/narfman0/dow4-factions) cloned next to this repository.
+
+![Twelve units in the game, each with the pack's model and the one made from Dawn of War III](docs/better_models.jpg)
+
+Screenshots of two test runs of Dawn of War IV, same places and same light: left the pack's model, right the one the
+script makes. Not pictured: the Wraithguard, hidden by scenery in both runs. The replacements keep Dawn of War III's own
+designs, so some differ from the pack in more than detail: the Falcon and Fire Prism are mostly bone, the Autarch has
+wings, the Farseer is Macha and the Phoenix Lord is Jain Zar.
 
 Nothing of Dawn of War III is in this repository. Its licence ([section 6(e)](https://store.steampowered.com/eula/285190_eula_1))
 does not allow copying, modifying or derivative works, so using this is your decision; do not pass the converted models on.
