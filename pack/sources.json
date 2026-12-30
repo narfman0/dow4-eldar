@@ -13,6 +13,7 @@
         "idle": [
           "idle_1"
         ],
+        "moveSpeed": 3,
         "move": [
           "run_2"
         ],
@@ -42,6 +43,7 @@
           "idle_1",
           "idle_2"
         ],
+        "moveSpeed": 3.8,
         "move": [
           "run_1",
           "run_2"
@@ -71,6 +73,7 @@
         "idle": [
           "idle_fusiongun"
         ],
+        "moveSpeed": 3.8,
         "move": [
           "run_1",
           "run_2"
@@ -102,6 +105,7 @@
           "idle_1",
           "idle_2"
         ],
+        "moveSpeed": 4.2,
         "move": [
           "run"
         ],
@@ -132,6 +136,7 @@
           "idle_2",
           "idle_3"
         ],
+        "moveSpeed": 3,
         "move": [
           "run_1",
           "run_2"
@@ -163,6 +168,7 @@
           "idle_1",
           "idle_2"
         ],
+        "moveSpeed": 3.9,
         "move": [
           "run_1",
           "run_2"
@@ -192,6 +198,7 @@
         "idle": [
           "IDLE_1"
         ],
+        "moveSpeed": 6.1,
         "move": [
           "RUN_1"
         ],
@@ -219,6 +226,7 @@
         "idle": [
           "idle_1"
         ],
+        "moveSpeed": 3.9,
         "move": [
           "run_1",
           "run_2"
@@ -249,6 +257,7 @@
           "idle_1",
           "idle_2"
         ],
+        "moveSpeed": 3,
         "move": [
           "move_1"
         ],
@@ -276,6 +285,7 @@
         "idle": [
           "idle_hull"
         ],
+        "moveSpeed": 3,
         "move": [
           "move_hull"
         ],
@@ -325,6 +335,7 @@
           "fb_idle_stand_01",
           "fb_idle_stand_02"
         ],
+        "moveSpeed": 3,
         "move": [
           "fb_run"
         ],
@@ -374,6 +385,7 @@
           "fb_idle_stand_01",
           "fb_idle_stand_02"
         ],
+        "moveSpeed": 3,
         "move": [
           "fb_run"
         ],
@@ -427,6 +439,7 @@
           "idle_walker_2",
           "idle_walker_3"
         ],
+        "moveSpeed": 6.2,
         "move": [
           "walk_cycle"
         ],
@@ -477,6 +490,7 @@
           "idle_walker_2",
           "idle_walker_3"
         ],
+        "moveSpeed": 6.2,
         "move": [
           "walk_cycle"
         ],
@@ -642,6 +656,7 @@
           "idle_executioner_1",
           "idle_executioner_2"
         ],
+        "moveSpeed": 4.7,
         "move": [
           "run_executioner"
         ],
@@ -669,6 +684,7 @@
         "idle": [
           "idle_1"
         ],
+        "moveSpeed": 3.3,
         "move": [
           "run_1"
         ],
@@ -699,6 +715,7 @@
           "idle_01",
           "idle_02"
         ],
+        "moveSpeed": 3.9,
         "move": [
           "move_01"
         ],
@@ -728,6 +745,7 @@
         "idle": [
           "idle"
         ],
+        "moveSpeed": 3.7,
         "move": [
           "RUN_1"
         ],
@@ -755,6 +773,7 @@
         "idle": [
           "idle_1"
         ],
+        "moveSpeed": 4.4,
         "move": [
           "run_1"
         ],
