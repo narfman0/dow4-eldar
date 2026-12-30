@@ -45,7 +45,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Eldar live by speed, foresight and not being hit.
+*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Eldar live by speed, foresight and not being hit.
 The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
 **New** ones are in bold.
 
@@ -73,6 +73,8 @@ The new abilities are built from abilities of the stock game (all factions) with
 The Phoenix Lord is not in the lobby: she is bought at the Webway Assembly for 1200 requisition and 150 power.
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
+![Wargear of the Avatar, Autarch, Farseer, Warlock, Guardian Defenders and Wraithguard; the Phoenix Lord; research of the Aspect Portal](docs/panels.jpg)
 
 ## Buildings
 
