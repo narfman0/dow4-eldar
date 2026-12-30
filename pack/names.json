@@ -3,7 +3,13 @@
     "unit_eld_farseer_name": "Farseer",
     "unit_eld_autarch_name": "Autarch",
     "unit_eld_warlock_name": "Warlock",
-    "unit_eld_avatar_name": "Avatar of Khaine"
+    "unit_eld_avatar_name": "Avatar of Khaine",
+    "upg_eld_intercessor_grenade_ability_title": "Plasma Grenades",
+    "context_menu_tooltip_buff_eld_phoboscptuniq_ranged_damage_taken_title": "Mark Target",
+    "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Mark Target",
+    "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time",
+    "unit_eld_primarch_lion_role": "Commander",
+    "upg_eld_dreadnoughtrdm_plasmainci_description": "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>"
   },
   "prefixes": {
     "unit_eld_infiltrat": "Rangers",
@@ -202,132 +208,146 @@
     "res_eld_walker_toughness_1": "Wraithbone Lattice",
     "res_eld_walkers_health_1": "Wraithbone Plating I",
     "res_eld_walkers_health_2": "Wraithbone Plating II",
-    "res_eld_weaponbuff_flamethrowers_1": "Searing Flames"
+    "res_eld_weaponbuff_flamethrowers_1": "Searing Flames",
+    "res_eld_startingunits_armor_1": "Aspect Mesh",
+    "abi_eld_asintercessor_rocketjump": "Skyleap",
+    "abi_eld_general_grenade_throw": "Plasma Grenades",
+    "abi_eld_dreadnought_fragstorm_attack": "Wraithlord Flamers",
+    "unit_eld_chflibribase_default": "Farseer",
+    "abi_eld_dreadnought_rocketlauncher_attack": "Missile Launcher",
+    "abi_eld_phoboscptuniq_solo_sniper_buff": "Improved Fusion Shot",
+    "abi_eld_phoboscptuniq_global_offense_cp_buff": "Master Strategist",
+    "abi_eld_invictor_fragstorm_attack": "Missile Launcher",
+    "unit_eld_droppod_stormbolter": "Webway Portal",
+    "abi_eld_repulsorexec_fragstorm_attack": "Shuriken Cannon",
+    "abi_eld_repulsorexec_rocketlauncher_attack": "Missile Launchers",
+    "abi_eld_termcptuniq_attach_buff": "Khaine's Presence",
+    "abi_eld_termcptuniq_attach_character_buff": "Khaine's Presence",
+    "abi_eld_phoboscptuniq_attach_character_buff": "Autarch's Command",
+    "abi_eld_phoboscptuniq_attach_character": "Autarch's Command",
+    "abi_eld_termcptuniq_attach_character": "Khaine's Presence",
+    "abi_eld_chflibruniq_attach_buff": "Seer's Guidance",
+    "abi_eld_phoboscptuniq_attach_buff": "Autarch's Command",
+    "upg_eld_phoboscptuniq_weapon_debuff": "Long-range Fusion Gun",
+    "upg_eld_phoboscptuniq_weapon_plasma": "Fusion Gun: Overcharge",
+    "abi_eld_chflibruniq_attach_character": "Seer's Guidance",
+    "abi_eld_phoboscptuniq_attach_buff_stealth": "Veiled Command",
+    "abi_eld_phoboscptuniq_shot_plasma": "Fusion Gun: Overcharge",
+    "abi_eld_termcptuniq_offense_debuff": "Dread of Khaine",
+    "abi_eld_termcptuniq_emergencyreserve": "Webway Withdrawal",
+    "abi_eld_dreadnoughtrdm_macroplasma_overcharge": "D-Cannon Overcharge",
+    "abi_eld_repulsorexec_plasmainci_overcharge": "Starcannon Overcharge",
+    "abi_eld_phoboscptuniq_shot_plasma_test": "Fusion Gun: Overcharge",
+    "abi_eld_infiltrat_restore_model_buff": "Healing Stones",
+    "abi_eld_infiltrator_restore_model": "Healing Stones",
+    "abi_eld_chflibruniq_attach_buff_boost": "Seer's Guidance: Fury",
+    "abi_eld_chaplainuniq_attach_character": "Warlock's Escort",
+    "upg_eld_termcptuniq_emergencyreserve": "Webway Withdrawal",
+    "upg_eld_termcptuniq_aoc": "Iron and Blood",
+    "abi_eld_termcptuniq_attach_buff_toughness": "Khaine's Presence: Molten Hide",
+    "res_eld_aoc_boost_1": "Warrior Focus",
+    "abi_eld_gladiator_rocketlauncher_attack": "Missile Launcher",
+    "abi_eld_chaplainuniq_attach_buff": "Warlock's Escort",
+    "abi_eld_chaplainuniq_attackers_debuff": "Jinx",
+    "abi_eld_chaplainuniq_aura_aoc": "Runes of Battle",
+    "abi_eld_chaplainuniq_boost_charge": "Quicken",
+    "abi_eld_chaplainuniq_boost_delaydeath": "Runes of Life",
+    "upg_eld_chaplainuniq_boost_delaydeath": "Runes of Life",
+    "abi_eld_chaplainuniq_lowhpbonus": "Defiant Spirit",
+    "abi_eld_termcptuniq_aoc_onhit_new": "Iron and Blood",
+    "upg_eld_chaplainuniq_aura_aoc": "Runes of Battle",
+    "upg_eld_infiltrat_restore_model": "Healing Stones",
+    "abi_eld_termcptuniq_boost_defense": "Burning Aura",
+    "abi_eld_termcptuniq_boost_offense": "Khaine's Wrath",
+    "abi_eld_asintercessorsgt_plasma_supercharge": "Fusion Overcharge",
+    "abi_eld_asintercessorsgt_plasma_overcharge": "Fusion Overcharge",
+    "abi_eld_intercessorsgt_plasma_overcharge": "Fusion Overcharge"
+  },
+  "keep": [
+    "Fire Overwatch",
+    "Lightning Deployment",
+    "Martial Exemplar",
+    "Reinforced Bulwarks",
+    "War-Tempered Artifice"
+  ],
+  "weapons": {
+    "listeningpost2": "Starcannon",
+    "listeningpost3": "Bright Lance",
+    "stormbolter": "Shuriken Cannon"
   },
   "words": [
-    [
-      "Invictor Tactical Warsuit Squad",
-      "War Walker"
-    ],
-    [
-      "Redemptor Dreadnought Squad",
-      "Wraithlord"
-    ],
-    [
-      "Assault Intercessor Squad",
-      "Howling Banshees"
-    ],
-    [
-      "Invictor Tactical Warsuit",
-      "War Walker"
-    ],
-    [
-      "Bladeguard Veteran Squad",
-      "Striking Scorpions"
-    ],
-    [
-      "Redemptor Dreadnought",
-      "Wraithlord"
-    ],
-    [
-      "Assault Intercessor",
-      "Howling Banshees"
-    ],
-    [
-      "Bladeguard Veteran",
-      "Striking Scorpions"
-    ],
-    [
-      "Infiltrator Squad",
-      "Rangers"
-    ],
-    [
-      "Intercessor Squad",
-      "Guardian Defenders"
-    ],
-    [
-      "Thunderhawk Relay",
-      "Webway Gate"
-    ],
-    [
-      "Hammerfall Bunker",
-      "Brightlance Platform"
-    ],
-    [
-      "Eliminator Squad",
-      "Dark Reapers"
-    ],
-    [
-      "Eradicator Squad",
-      "Fire Dragons"
-    ],
-    [
-      "Terminator Squad",
-      "Wraithguard"
-    ],
-    [
-      "Tarantula Turret",
-      "Shuriken Platform"
-    ],
-    [
-      "Chapel Barracks",
-      "Aspect Portal"
-    ],
-    [
-      "Space Marines",
-      "Eldar"
-    ],
-    [
-      "Auspex Shrine",
-      "Listening Shrine"
-    ],
-    [
-      "Space Marine",
-      "Eldar"
-    ],
-    [
-      "Chapter Keep",
-      "Webway Assembly"
-    ],
-    [
-      "Infiltrator",
-      "Rangers"
-    ],
-    [
-      "Intercessor",
-      "Guardian Defenders"
-    ],
-    [
-      "Eliminator",
-      "Dark Reapers"
-    ],
-    [
-      "Eradicator",
-      "Fire Dragons"
-    ],
-    [
-      "Terminator",
-      "Wraithguard"
-    ],
-    [
-      "Strategium",
-      "Soul Shrine"
-    ],
-    [
-      "Drop Pod",
-      "Webway Portal"
-    ],
-    [
-      "Chapter",
-      "Craftworld"
-    ],
-    [
-      "Armoury",
-      "Support Portal"
-    ],
-    [
-      "Sanctum",
-      "Vaul Portal"
-    ]
+    ["Supercharge Macro Plasma Incinerator", "Starcannon Overcharge"],
+    ["Twin Heavy Onslaught Gatling Cannon", "Starcannon"],
+    ["Invictor Tactical Warsuit Squad", "War Walker"],
+    ["Redemptor Dreadnought Squad", "Wraithlord"],
+    ["Repulsor Executioner Squad", "Wave Serpent"],
+    ["Assault Intercessor Squad", "Howling Banshees"],
+    ["Invictor Tactical Warsuit", "War Walker"],
+    ["Supercharge Plasma Pistol", "Fusion Overcharge"],
+    ["Fragstorm Grenade Barrage", "Wraithlord Flamers"],
+    ["Bladeguard Veteran Squad", "Striking Scorpions"],
+    ["Special Issue Ammunition", "Fusion Shot"],
+    ["Supercharge Combi-Plasma", "Fusion Gun: Overcharge"],
+    ["Fire a specialised bolt", "Fire a focused beam"],
+    ["Gladiator Valiant Squad", "Fire Prism"],
+    ["Gladiator Reaper Squad", "Falcon"],
+    ["Redemptor Dreadnought", "Wraithlord"],
+    ["Chief Librarian Squad", "Farseer"],
+    ["Company Master Squads", "Avatars of Khaine"],
+    ["Storm Bolter Drop Pod", "Webway Portal"],
+    ["Repulsor Executioner", "Wave Serpent"],
+    ["Company Master Squad", "Avatar of Khaine"],
+    ["Assault Intercessor", "Howling Banshees"],
+    ["Bladeguard Veteran", "Striking Scorpions"],
+    ["a Terminator Squad", "Wraithguard"],
+    ["Infiltrator Squad", "Rangers"],
+    ["Intercessor Squad", "Guardian Defenders"],
+    ["Thunderhawk Relay", "Webway Gate"],
+    ["Hammerfall Bunker", "Brightlance Platform"],
+    ["Jump Pack Assault", "Skyleap"],
+    ["Terminator Squads", "Wraithguard"],
+    ["Gladiator Valiant", "Fire Prism"],
+    ["a Chapel Barracks", "an Aspect Portal"],
+    ["Eliminator Squad", "Dark Reapers"],
+    ["Eradicator Squad", "Fire Dragons"],
+    ["Terminator Squad", "Wraithguard"],
+    ["Tarantula Turret", "Shuriken Platform"],
+    ["Gladiator Reaper", "Falcon"],
+    ["an Auspex Shrine", "a Listening Shrine"],
+    ["Chapel Barracks", "Aspect Portal"],
+    ["Emperor's Wrath", "Eldritch Lightning"],
+    ["Chief Librarian", "Farseer"],
+    ["Company Masters", "Avatars of Khaine"],
+    ["Power Generator", "Plasma Generator"],
+    ["Outrider Squad", "Jetbike Squadron"],
+    ["Chaplain Squad", "Warlock"],
+    ["Company Master", "Avatar of Khaine"],
+    ["Twin Las-Talon", "Bright Lance"],
+    ["Space Marines", "Eldar"],
+    ["Auspex Shrine", "Listening Shrine"],
+    ["A Thunderhawk", "A Nightwing"],
+    ["Captain Squad", "Autarch"],
+    ["Chapter Keeps", "Webway Assemblies"],
+    ["Space Marine", "Eldar"],
+    ["Chapter Keep", "Webway Assembly"],
+    ["Storm Bolter", "Shuriken Cannon"],
+    ["Infiltrator", "Rangers"],
+    ["Intercessor", "Guardian Defenders"],
+    ["Terminators", "Wraithguard"],
+    ["Eliminator", "Dark Reapers"],
+    ["Eradicator", "Fire Dragons"],
+    ["Terminator", "Wraithguard"],
+    ["Strategium", "Soul Shrine"],
+    ["an Armoury", "a Support Portal"],
+    ["Gladiator", "Falcon and Fire Prism"],
+    ["Armouries", "Support Portals"],
+    ["Drop Pod", "Webway Portal"],
+    ["Outrider", "Jetbike Squadron"],
+    ["Chaplain", "Warlock"],
+    ["Chapter", "Craftworld"],
+    ["Armoury", "Support Portal"],
+    ["Sanctum", "Vaul Portal"],
+    ["Captain", "Autarch"],
+    ["Smite", "Mind War"]
   ]
 }
