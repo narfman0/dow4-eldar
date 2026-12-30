@@ -96,7 +96,7 @@
     "unit_eld_eliminator_mixed-a_description": "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>",
     "unit_eld_bladeguard_default_description": "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>",
     "unit_eld_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>",
-    "unit_eld_asintercessor_chainswd_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Swooping Hawks</indent>",
+    "unit_eld_asintercessor_chainswd_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>",
     "unit_eld_repulsorexec_plasmainci_default_description": "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>",
     "unit_eld_repulsorexec_lasdestroyer_description": "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>",
     "unit_eld_dreadnoughtrdm_onsgatling_default_description": "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>",
