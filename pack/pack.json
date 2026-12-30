@@ -13,7 +13,9 @@
     { "id": "unit_eld_warlock", "donor": "unit_spm_chaplainuniq_default", "name": "Warlock", "card": "warlock",
       "blurb": "Battle seer who walks beside the Guardians." },
     { "id": "unit_eld_avatar", "donor": "unit_spm_termcptuniq_default", "name": "Avatar of Khaine", "card": "avatar",
-      "blurb": "The Bloody-Handed God made manifest in burning iron." }
+      "blurb": "The Bloody-Handed God made manifest in burning iron." },
+    { "id": "unit_eld_phoenix_lord", "donor": "unit_spm_primarch_lion", "name": "Phoenix Lord", "card": "phoenix_lord", "primarch": true,
+      "blurb": "First and greatest of her Aspect, a legend that walks again." }
   ],
   "resource": {
     "name": "Psychic Might",
