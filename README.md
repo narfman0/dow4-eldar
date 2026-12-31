@@ -70,7 +70,9 @@ The new abilities are built from abilities of the stock game (all factions) with
 | Warlock | Runes of Battle (always on); equipment: **Destructor** (psychic fire on an area), Embolden, Protect |
 | Avatar of Khaine | Wailing Doom; equipment: **Khaine's Onslaught** (a charge), **Burning Aura** (enemies near him burn and lose armour), Dread of Khaine |
 
-The Phoenix Lord is not in the lobby: she is bought at the Webway Assembly for 1200 requisition and 150 power.
+The Phoenix Lord is not in the lobby: she is bought at the Webway Assembly for 1200 requisition and 150 power, once you own an upgraded Vaul Portal
+(her button is grey until then). She takes 20 population and 90 requisition a minute while she lives. If she falls, she can be bought again for the
+same price. Computer players buy her too, from Medium up.
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
 

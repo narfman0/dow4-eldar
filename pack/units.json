@@ -4,10 +4,10 @@
     { "id": "unit_eld_autarch", "donor": "unit_spm_phoboscptuniq_default", "hp": 0.9, "speed": 1.1 },
     { "id": "unit_eld_warlock", "donor": "unit_spm_chaplainuniq_default", "hp": 0.8, "speed": 1.1 },
     { "id": "unit_eld_avatar", "donor": "unit_spm_termcptuniq_default", "hp": 1.3, "speed": 1.15, "damage": 1.15 },
-    { "id": "unit_eld_phoenix_lord", "donor": "unit_spm_primarch_lion" }
+    { "id": "unit_eld_phoenix_lord", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90 }
   ],
   "offers": [
-    { "at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_eld_phoenix_lord", "price": [1200, 150], "time": 45 }
+    { "at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_eld_phoenix_lord", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2" }
   ],
   "abilities": {
     "abi_eld_fleet_of_foot": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor", "unit_spm_eradic"], "without": ["DamageTarget"], "duration": 8, "cooldown": 35, "buff": {"FiringRate": 0}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.4]]},
