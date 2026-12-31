@@ -784,6 +784,7 @@
     },
     "avatar": {
       "source": "avatar",
+      "rightHanded": true,
       "idle": [
         "idle_1"
       ],
