@@ -45,7 +45,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Eldar live by speed, foresight and not being hit.
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Eldar live by speed, foresight and not being hit.
 The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
 **New** ones are in bold.
 
