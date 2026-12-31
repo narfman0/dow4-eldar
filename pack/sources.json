@@ -972,6 +972,7 @@
       ],
       "args": "--show avatar_body,avatar_hair,avatar_shoulder_pad_l,avatar_shoulder_pad_r,avatar_sword --clips idle_1,run_1,melee_1,melee_2,melee_3,die_1",
       "mapping": {
+        "rightHanded": true,
         "height": 7.5,
         "idle": [
           "idle_1"
