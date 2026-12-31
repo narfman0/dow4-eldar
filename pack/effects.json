@@ -10,7 +10,7 @@
     { "for": ["abi_eld_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#5aa0ff light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
   ],
   "damage": [
-    { "for": ["falcon", "fire_prism", "wave_serpent*", "war_walker*", "wraithlord*", "jetbike"], "below": 0.6, "effect": "2f6a501cdfa6fde4189aea7ef2f28e13", "at": [[0, 0.7, -0.5]] },
+    { "for": ["falcon", "fire_prism", "wave_serpent*", "war_walker*", "wraithlord*", "jetbike"], "below": 0.6, "effect": "2f6a501cdfa6fde4189aea7ef2f28e13", "size": 2.5, "at": [[0, 0.8, -0.8]] },
     { "for": ["falcon", "fire_prism", "wave_serpent*", "war_walker*", "wraithlord*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.3, 0.9, -0.8]] },
     { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
   ],
