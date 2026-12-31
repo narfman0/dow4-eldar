@@ -1,0 +1,22 @@
+{
+  // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
+  "shots": [
+    { "note": "lances and the Fire Prism: one clean blue beam", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin", "weapon_rifle_heavylaserdestroyer"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "sound": "weapon_rifle_lastalon", "beam": [0.35, 0.45], "colour": "#5aa0ff" },
+    { "note": "bright lance of the War Walker", "gun": "weapon_autocannon_base", "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "sound": "weapon_rifle_lastalon", "beam": [0.25, 0.35], "colour": "#5aa0ff" },
+    { "note": "ranger long rifles, reaper launchers", "gun": ["weapon_rifle_lasfusil", "weapon_bolter_sniper", "weapon_bolter_sniper_stalker"], "like": "weapon_rifle_lasfusil", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#80c0ff" },
+    { "note": "shuriken weapons: pale darts, no muzzle fire", "gun": ["weapon_bolter_*", "weapon_gatling_*", "weapon_heavystubber_*"], "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#80c0ff" }
+  ],
+  "glow": [
+    { "for": ["abi_eld_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#5aa0ff light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
+  ],
+  "damage": [
+    { "for": ["falcon", "fire_prism", "wave_serpent*", "war_walker*", "wraithlord*", "jetbike"], "below": 0.6, "effect": "2f6a501cdfa6fde4189aea7ef2f28e13", "at": [[0, 0.7, -0.5]] },
+    { "for": ["falcon", "fire_prism", "wave_serpent*", "war_walker*", "wraithlord*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.4, 0.6, 0.3]] },
+    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+  ],
+  "engine": [
+    { "for": ["falcon", "fire_prism", "wave_serpent*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#5aa0ff light=0.6", "size": 1.3, "at": [[0, 0.05, 1], [0, 0.05, -1.5]] },
+    { "for": ["falcon", "fire_prism", "wave_serpent*"], "effect": "ac7a7940d2ca22a4d9b431f22d308306" },
+    { "for": ["jetbike"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#5aa0ff light=0.6", "size": 0.5, "at": [[0, 0.2, -0.8]] }
+  ]
+}
