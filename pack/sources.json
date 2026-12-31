@@ -100,6 +100,7 @@
       ],
       "args": "--show banshee_body,howling_banshee_helmet,shoulder_pad,chest_gem,pelvic_gems,front_cloth,holster,power_sword,weapon_shuriken_pistol --clips idle_1,idle_2,run,melee_1,melee_2,melee_3,idle_firing,die,die_2",
       "mapping": {
+        "leftHanded": true,
         "height": 2.65,
         "idle": [
           "idle_1",
@@ -133,6 +134,7 @@
       ],
       "args": "--show banshee_exarch_body,howling_banshee_helmet,shoulder_pad,chest_gem,pelvic_gems,front_cloth,mirrorsword_1,mirrorsword_2 --clips idle_mirrorswords_1,idle_mirrorswords_2,run_mirrorswords,melee_mirrorswords_1,melee_mirrorswords_2,melee_mirrorswords_3,die,die_2",
       "mapping": {
+        "leftHanded": false,
         "height": 3.06,
         "idle": [
           "idle_mirrorswords_1",
@@ -231,6 +233,7 @@
       ],
       "args": "--show striking_scorpion_body,head,pad_l,pad_r,holster,grenade,chainsword,chainsword_blade,shuriken_pistol --clips idle_1,idle_2,run_1,run_2,melee_1,melee_2,melee_3,fire,die,die_2",
       "mapping": {
+        "leftHanded": true,
         "height": 2.3,
         "idle": [
           "idle_1",
@@ -874,6 +877,7 @@
       ],
       "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,hawk_wings,wing_left,wing_right,power_sword,avenger_shuriken_01 --clips idle_01,idle_02,move_01,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_shuriken_catapult,die,die_2",
       "mapping": {
+        "leftHanded": true,
         "height": 2.7,
         "idle": [
           "idle_01",
@@ -908,6 +912,7 @@
       ],
       "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,hawk_wings,wing_left,wing_right,power_sword,fusion_gun --clips idle_01,idle_02,move_01,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_fusion_gun,die,die_2",
       "mapping": {
+        "leftHanded": true,
         "height": 2.7,
         "idle": [
           "idle_01",

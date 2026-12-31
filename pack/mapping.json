@@ -75,6 +75,7 @@
     },
     "banshee": {
       "source": "banshee",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -99,6 +100,7 @@
     },
     "banshee_exarch": {
       "source": "banshee_exarch",
+      "leftHanded": false,
       "idle": [
         "idle_mirrorswords_1",
         "idle_mirrorswords_2"
@@ -173,6 +175,7 @@
     },
     "scorpion": {
       "source": "scorpion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -704,6 +707,7 @@
     },
     "autarch_catapult": {
       "source": "autarch_catapult",
+      "leftHanded": true,
       "idle": [
         "idle_01",
         "idle_02"
@@ -728,6 +732,7 @@
     },
     "autarch_fusion": {
       "source": "autarch_fusion",
+      "leftHanded": true,
       "idle": [
         "idle_01",
         "idle_02"
