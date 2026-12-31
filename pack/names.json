@@ -1,5 +1,7 @@
 {
   "names": {
+    "unit_eld_infernus_pyreblaster_role": "Short-Range Infantry",
+    "unit_eld_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>",
     "unit_eld_farseer_name": "Farseer",
     "unit_eld_autarch_name": "Autarch",
     "unit_eld_warlock_name": "Warlock",

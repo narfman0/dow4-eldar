@@ -43,6 +43,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Warlock | `unit_spm_chaplainuniq*` |
 | Avatar of Khaine | `unit_spm_termcptuniq*` |
 
+**Not in 0.6.0:** Storm Guardians are on sale, in the Aspect Portal beside the Guardian Defenders: 260 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
 ## Abilities
 
 *New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Eldar live by speed, foresight and not being hit.
@@ -53,6 +56,7 @@ The new abilities are built from abilities of the stock game (all factions) with
 |---|---|
 | Rangers | Shadow Cloak (unseen from a distance); equipment: Guiding Runes (more Psychic Might) or Healing Stones (lost members come back) |
 | Guardian Defenders | Plasma Grenades; **Fleet of Foot**: 40 % faster for 8 s |
+| Storm Guardians (not in 0.6.0) | Plasma Grenades; **Fleet of Foot** |
 | Howling Banshees | **Banshee Howl**: enemies within 25 m are slower and deal less damage for 8 s |
 | Swooping Hawks | Skyleap |
 | Striking Scorpions | **Shadow Cloak** (always on): unseen from a distance until they attack |

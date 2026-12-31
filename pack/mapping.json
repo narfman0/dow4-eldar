@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "storm_guardian"},
   "models": {
     "ranger": {
       "source": "ranger",
