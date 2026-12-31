@@ -34,9 +34,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Jetbike Squadron | `unit_spm_outrider*` |
 | Wraithlord | `unit_spm_dreadnoughtrdm*` |
 | War Walker | `unit_spm_invictor*` |
-| Falcon | `unit_spm_gladiator_reaper*` |
+| Falcon (carries one squad) | `unit_spm_gladiator_reaper*` |
 | Fire Prism | `unit_spm_gladiator_valiant*` |
-| Wave Serpent | `unit_spm_repulsorexec*` |
+| Wave Serpent (carries two squads) | `unit_spm_repulsorexec*` |
 | Phoenix Lord | `unit_spm_primarch*` |
 | Farseer | `unit_spm_chflibruniq*` |
 | Autarch | `unit_spm_phoboscptuniq*` |
@@ -45,6 +45,13 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 **Not in 0.6.0:** Storm Guardians are on sale, in the Aspect Portal beside the Guardian Defenders: 260 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
 them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
+## Transports
+
+Not in 0.6.0. The Falcon carries one squad and the Wave Serpent two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. A Falcon that is made a Fire Prism loses its room: whoever is inside gets out. Vehicles, walkers, Jetbikes and the Avatar stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 
