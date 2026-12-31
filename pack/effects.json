@@ -11,7 +11,7 @@
   ],
   "damage": [
     { "for": ["falcon", "fire_prism", "wave_serpent*"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "size": 0.42, "at": [[-0.2, 0.95, -1.3]] },
-    { "for": ["war_walker*", "wraithlord*"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "size": 0.32, "at": [[0, 1, -0.7]] },
+    { "for": ["war_walker*", "wraithlord*"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "size": 0.28, "at": [[0, 0.9, -0.5]] },
     { "for": ["jetbike"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "size": 0.2, "at": [[0, 0.8, -0.8]] },
     { "for": ["falcon", "fire_prism", "wave_serpent*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.3, 0.7, -1.1]] },
     { "for": ["war_walker*", "wraithlord*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.2, 0.75, -0.3]] },
