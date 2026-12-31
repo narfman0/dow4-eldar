@@ -96,6 +96,28 @@
       ],
       "height": 2.65
     },
+    "banshee_exarch": {
+      "source": "banshee_exarch",
+      "idle": [
+        "idle_mirrorswords_1",
+        "idle_mirrorswords_2"
+      ],
+      "moveSpeed": 4.2,
+      "move": [
+        "run_mirrorswords"
+      ],
+      "melee": [
+        "melee_mirrorswords_1",
+        "melee_mirrorswords_2",
+        "melee_mirrorswords_3"
+      ],
+      "fire": [],
+      "die": [
+        "die",
+        "die_2"
+      ],
+      "height": 3.06
+    },
     "swooping_hawk": {
       "source": "swooping_hawk",
       "idle": [
@@ -121,6 +143,32 @@
         "DIE_2"
       ],
       "height": 2.45
+    },
+    "hawk_exarch": {
+      "source": "hawk_exarch",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 3,
+      "move": [
+        "run_1",
+        "run_2"
+      ],
+      "melee": [
+        "MELEE_1",
+        "MELEE_2",
+        "MELEE_3"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "die": [
+        "DIE",
+        "DIE_2"
+      ],
+      "height": 2.65
     },
     "scorpion": {
       "source": "scorpion",
@@ -168,6 +216,50 @@
         "DIE"
       ],
       "height": 2.0
+    },
+    "reaper_exarch": {
+      "source": "reaper_exarch",
+      "idle": [
+        "IDLE_1"
+      ],
+      "moveSpeed": 6.1,
+      "move": [
+        "RUN_1"
+      ],
+      "melee": [
+        "MELEE_1",
+        "MELEE_2",
+        "MELEE_3"
+      ],
+      "fire": [
+        "FIRE"
+      ],
+      "die": [
+        "DIE"
+      ],
+      "height": 2.1
+    },
+    "reaper_exarch_cannon": {
+      "source": "reaper_exarch_cannon",
+      "idle": [
+        "IDLE_1"
+      ],
+      "moveSpeed": 6.1,
+      "move": [
+        "RUN_1"
+      ],
+      "melee": [
+        "MELEE_1",
+        "MELEE_2",
+        "MELEE_3"
+      ],
+      "fire": [
+        "FIRE"
+      ],
+      "die": [
+        "DIE"
+      ],
+      "height": 2.15
     },
     "fire_dragon": {
       "source": "fire_dragon",
@@ -488,6 +580,54 @@
     "autarch": {
       "source": "autarch",
       "idle": [
+        "idle_01_reaper_launcher",
+        "idle_02_reaper_launcher"
+      ],
+      "moveSpeed": 3.9,
+      "move": [
+        "move_01_reaper_launcher"
+      ],
+      "melee": [
+        "melee_01_chainsabres",
+        "melee_02_chainsabres",
+        "melee_03_chainsabres"
+      ],
+      "fire": [
+        "idle_firing_01_reaper_launcher"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ],
+      "height": 2.7
+    },
+    "autarch_catapult": {
+      "source": "autarch_catapult",
+      "idle": [
+        "idle_01",
+        "idle_02"
+      ],
+      "moveSpeed": 3.9,
+      "move": [
+        "move_01"
+      ],
+      "melee": [
+        "melee_01_chainsabres",
+        "melee_02_chainsabres",
+        "melee_03_chainsabres"
+      ],
+      "fire": [
+        "idle_firing_01_shuriken_catapult"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ],
+      "height": 2.7
+    },
+    "autarch_fusion": {
+      "source": "autarch_fusion",
+      "idle": [
         "idle_01",
         "idle_02"
       ],
@@ -507,7 +647,7 @@
         "die",
         "die_2"
       ],
-      "height": 2.95
+      "height": 2.7
     },
     "warlock": {
       "source": "warlock",
@@ -519,9 +659,8 @@
         "RUN_1"
       ],
       "melee": [
-        "melee",
-        "melee_2",
-        "melee_3"
+        "witch_blade_melee",
+        "special_attack_psychic_thrust"
       ],
       "fire": [
         "fire"
@@ -529,7 +668,7 @@
       "die": [
         "die_1"
       ],
-      "height": 2.4
+      "height": 3.24
     },
     "avatar": {
       "source": "avatar",
@@ -720,15 +859,25 @@
     "spm_asintercessor*": "banshee",
     "mod_spm_asintercessor*": "banshee",
     "eld_asintercessor*": "banshee",
+    "spm_asintercessorsgt*": "banshee_exarch",
+    "mod_spm_asintercessorsgt*": "banshee_exarch",
+    "eld_asintercessorsgt*": "banshee_exarch",
     "spm_asintjumppack*": "swooping_hawk",
     "mod_spm_asintjumppack*": "swooping_hawk",
     "eld_asintjumppack*": "swooping_hawk",
+    "spm_asintjumppacksgt*": "hawk_exarch",
+    "mod_spm_asintjumppacksgt*": "hawk_exarch",
+    "eld_asintjumppacksgt*": "hawk_exarch",
     "spm_bladeguard*": "scorpion",
     "mod_spm_bladeguard*": "scorpion",
     "eld_bladeguard*": "scorpion",
     "spm_eliminator*": "dark_reaper",
     "mod_spm_eliminator*": "dark_reaper",
     "eld_eliminator*": "dark_reaper",
+    "spm_eliminatorsgt*": "reaper_exarch",
+    "mod_spm_eliminatorsgt*": "reaper_exarch",
+    "eld_eliminatorsgt*": "reaper_exarch",
+    "eld_wg_eliminatorsgt_instigatorboltrifle": "reaper_exarch_cannon",
     "spm_eradic*": "fire_dragon",
     "mod_spm_eradic*": "fire_dragon",
     "eld_eradic*": "fire_dragon",
@@ -774,6 +923,12 @@
     "spm_phoboscptuniq*": "autarch",
     "mod_spm_phoboscptuniq*": "autarch",
     "eld_phoboscptuniq*": "autarch",
+    "spm_phoboscptuniq_instigatorboltrifle*": "autarch_catapult",
+    "mod_spm_phoboscptuniq_instigatorboltrifle*": "autarch_catapult",
+    "eld_phoboscptuniq_instigatorboltrifle*": "autarch_catapult",
+    "spm_phoboscptuniq_combiplasma*": "autarch_fusion",
+    "mod_spm_phoboscptuniq_combiplasma*": "autarch_fusion",
+    "eld_phoboscptuniq_combiplasma*": "autarch_fusion",
     "spm_chaplainuniq*": "warlock",
     "mod_spm_chaplainuniq*": "warlock",
     "eld_chaplainuniq*": "warlock",

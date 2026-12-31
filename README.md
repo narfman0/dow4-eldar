@@ -76,6 +76,8 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 
 ![Wargear of the Avatar, Autarch, Farseer, Warlock, Guardian Defenders and Wraithguard; the Phoenix Lord; research of the Aspect Portal](docs/panels.jpg)
 
+The Exarchs of the Banshees, Swooping Hawks and Dark Reapers have figures of their own, and the Autarch and the Dark Reaper Exarch carry the weapon you buy for them.
+
 ## Buildings
 
 | Eldar | Space Marines building it is a twin of |
@@ -133,7 +135,6 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 Open:
 
 - Nobody has played this faction by hand yet: everything here is from AI matches and showcase runs.
-- Black parts on: `autarch`.
 - Some objective texts still name the donor ("Build a Thunderhawk Relay").
 - The AI upgrades its production buildings only in some matches, which thins its unit variety.
 - Not judged yet: animations in motion, voices by ear, unit pictures in the HUD, stratagem and ability names on screen.

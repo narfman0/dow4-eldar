@@ -123,6 +123,38 @@
         ]
       }
     },
+    "banshee_exarch": {
+      "source": "banshee_exarch_codex",
+      "donor": [],
+      "keys": [
+        "spm_asintercessorsgt*",
+        "mod_spm_asintercessorsgt*",
+        "eld_asintercessorsgt*"
+      ],
+      "args": "--show banshee_exarch_body,howling_banshee_helmet,shoulder_pad,chest_gem,pelvic_gems,front_cloth,mirrorsword_1,mirrorsword_2 --clips idle_mirrorswords_1,idle_mirrorswords_2,run_mirrorswords,melee_mirrorswords_1,melee_mirrorswords_2,melee_mirrorswords_3,die,die_2",
+      "mapping": {
+        "height": 3.06,
+        "idle": [
+          "idle_mirrorswords_1",
+          "idle_mirrorswords_2"
+        ],
+        "moveSpeed": 4.2,
+        "move": [
+          "run_mirrorswords"
+        ],
+        "melee": [
+          "melee_mirrorswords_1",
+          "melee_mirrorswords_2",
+          "melee_mirrorswords_3"
+        ],
+        "fire": [],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      },
+      "note": "squad leader: the pair of mirrorswords, no crown (the Phoenix Lord has crown and executioner); no pistol in the source, so no fire clip; built box 3.50 against 3.03, height raised with it so that the body keeps its size"
+    },
     "swooping_hawk": {
       "source": "swooping_hawk_codex",
       "donor": [
@@ -155,6 +187,42 @@
         ]
       },
       "note": "wings01 and object05-08 are the wings: seen spread in the game"
+    },
+    "hawk_exarch": {
+      "source": "swooping_hawk_exarch_codex",
+      "donor": [],
+      "keys": [
+        "spm_asintjumppacksgt*",
+        "mod_spm_asintjumppacksgt*",
+        "eld_asintjumppacksgt*"
+      ],
+      "args": "--show exarch_body,exarch_head,lasblaster,wings --clips idle_1,idle_2,idle_3,run_1,run_2,MELEE_1,MELEE_2,MELEE_3,idle_firing,DIE,DIE_2",
+      "mapping": {
+        "height": 2.65,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "moveSpeed": 3,
+        "move": [
+          "run_1",
+          "run_2"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "DIE",
+          "DIE_2"
+        ]
+      },
+      "note": "squad leader; built box 3.06 against 2.83, height raised with it so that the body keeps its size"
     },
     "scorpion": {
       "source": "striking_scorpion",
@@ -214,6 +282,68 @@
           "DIE"
         ]
       }
+    },
+    "reaper_exarch": {
+      "source": "dark_reaper_exarch",
+      "donor": [],
+      "keys": [
+        "spm_eliminatorsgt*",
+        "mod_spm_eliminatorsgt*",
+        "eld_eliminatorsgt*"
+      ],
+      "args": "--show dark_reaper_exarch_torso,dark_reaper_gun --clips IDLE_1,RUN_1,MELEE_1,MELEE_2,MELEE_3,FIRE,DIE",
+      "mapping": {
+        "height": 2.1,
+        "idle": [
+          "IDLE_1"
+        ],
+        "moveSpeed": 6.1,
+        "move": [
+          "RUN_1"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "FIRE"
+        ],
+        "die": [
+          "DIE"
+        ]
+      },
+      "note": "squad leader; built box 2.35 against 2.24, height raised with it so that the body keeps its size"
+    },
+    "reaper_exarch_cannon": {
+      "source": "dark_reaper_exarch",
+      "donor": [],
+      "keys": [
+        "eld_wg_eliminatorsgt_instigatorboltrifle"
+      ],
+      "args": "--show dark_reaper_exarch_torso,exarch_gun --clips IDLE_1,RUN_1,MELEE_1,MELEE_2,MELEE_3,FIRE,DIE",
+      "mapping": {
+        "height": 2.15,
+        "idle": [
+          "IDLE_1"
+        ],
+        "moveSpeed": 6.1,
+        "move": [
+          "RUN_1"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "FIRE"
+        ],
+        "die": [
+          "DIE"
+        ]
+      },
+      "note": "squad leader with the shuriken cannon he bought; built box 2.40 against 2.24, height raised with it so that the body keeps its size"
     },
     "fire_dragon": {
       "source": "fire_dragon",
@@ -317,7 +447,7 @@
         "wraithlord_pelvis_part_left_01",
         "wraithlord_pelvis_part_right_01",
         "weapon_base_01",
-        "wraithlord_braightlance_01"
+        "wraithlord_shuricencannon_01"
       ],
       "clips": [
         "fb_idle_stand_01",
@@ -708,9 +838,77 @@
       "donor": [
         "phoboscptuniq"
       ],
-      "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,backpack,banner_pole,banner_pole01,banner,banner01,power_sword,fusion_gun --clips idle_01,idle_02,move_01,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_fusion_gun,die,die_2",
+      "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,hawk_wings,wing_left,wing_right,weapon_reaper_launcher --clips idle_01_reaper_launcher,idle_02_reaper_launcher,move_01_reaper_launcher,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_reaper_launcher,die,die_2",
       "mapping": {
-        "height": 2.95,
+        "height": 2.7,
+        "idle": [
+          "idle_01_reaper_launcher",
+          "idle_02_reaper_launcher"
+        ],
+        "moveSpeed": 3.9,
+        "move": [
+          "move_01_reaper_launcher"
+        ],
+        "melee": [
+          "melee_01_chainsabres",
+          "melee_02_chainsabres",
+          "melee_03_chainsabres"
+        ],
+        "fire": [
+          "idle_firing_01_reaper_launcher"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      },
+      "note": "wings in place of the banner pack; reaper launcher, his first weapon; no sword, both hands are on the launcher and the blade stood in front of his face; built box 3.02 against 3.29, height lowered with it so that the body keeps its size"
+    },
+    "autarch_catapult": {
+      "source": "autarch",
+      "donor": [],
+      "keys": [
+        "spm_phoboscptuniq_instigatorboltrifle*",
+        "mod_spm_phoboscptuniq_instigatorboltrifle*",
+        "eld_phoboscptuniq_instigatorboltrifle*"
+      ],
+      "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,hawk_wings,wing_left,wing_right,power_sword,avenger_shuriken_01 --clips idle_01,idle_02,move_01,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_shuriken_catapult,die,die_2",
+      "mapping": {
+        "height": 2.7,
+        "idle": [
+          "idle_01",
+          "idle_02"
+        ],
+        "moveSpeed": 3.9,
+        "move": [
+          "move_01"
+        ],
+        "melee": [
+          "melee_01_chainsabres",
+          "melee_02_chainsabres",
+          "melee_03_chainsabres"
+        ],
+        "fire": [
+          "idle_firing_01_shuriken_catapult"
+        ],
+        "die": [
+          "die",
+          "die_2"
+        ]
+      },
+      "note": "the Autarch with the shuriken catapult he bought; built box 3.02 against 3.29, height lowered with it so that the body keeps its size"
+    },
+    "autarch_fusion": {
+      "source": "autarch",
+      "donor": [],
+      "keys": [
+        "spm_phoboscptuniq_combiplasma*",
+        "mod_spm_phoboscptuniq_combiplasma*",
+        "eld_phoboscptuniq_combiplasma*"
+      ],
+      "args": "--show striking_scorpion_body,head,pad_l,pad_r,gem_belt,wrap,grenade,front_cloth,autarch_cloak,forceshield,hawk_wings,wing_left,wing_right,power_sword,fusion_gun --clips idle_01,idle_02,move_01,melee_01_chainsabres,melee_02_chainsabres,melee_03_chainsabres,idle_firing_01_fusion_gun,die,die_2",
+      "mapping": {
+        "height": 2.7,
         "idle": [
           "idle_01",
           "idle_02"
@@ -732,16 +930,16 @@
           "die_2"
         ]
       },
-      "note": "17 of 56 meshes kept (body, head, banner pack, power sword, fusion gun)"
+      "note": "the Autarch with the fusion gun he bought; built box 3.02 against 3.29, height lowered with it so that the body keeps its size"
     },
     "warlock": {
       "source": "warlock",
       "donor": [
         "chaplainuniq"
       ],
-      "args": "--show warlock_torso,warlock_arm_r,warlock_arm_l,warlock_l_shoulder_pad,warlock_r_shoulder_pad,howling_banshee_chaos_powersword,eldar_howling_banshee_shuriken_pistol --clips idle,RUN_1,melee,melee_2,melee_3,fire,die_1",
+      "args": "--show warlock_torso,warlock_arm_r,warlock_arm_l,warlock_l_shoulder_pad,warlock_r_shoulder_pad,howling_banshee_witch_blade,eldar_howling_banshee_shuriken_pistol --clips idle,RUN_1,witch_blade_melee,special_attack_psychic_thrust,fire,die_1",
       "mapping": {
-        "height": 2.4,
+        "height": 3.24,
         "idle": [
           "idle"
         ],
@@ -750,9 +948,8 @@
           "RUN_1"
         ],
         "melee": [
-          "melee",
-          "melee_2",
-          "melee_3"
+          "witch_blade_melee",
+          "special_attack_psychic_thrust"
         ],
         "fire": [
           "fire"
@@ -760,7 +957,8 @@
         "die": [
           "die_1"
         ]
-      }
+      },
+      "note": "witchblade and pistol; built box 3.57 against 2.64, height raised with it so that the body keeps its size"
     },
     "avatar": {
       "source": "avatar_codex",
