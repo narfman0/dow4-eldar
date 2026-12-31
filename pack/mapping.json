@@ -327,7 +327,12 @@
       ],
       "height": 1.7,
       "melee": [],
-      "lift": -0.5
+      "lift": -0.5,
+      "muzzle": {
+        "eff_R_bolterpistol": ["guns", -0.3311, 2.372, 1.392],
+        "eff_R_gun": ["guns", -0.3311, 2.372, 1.392],
+        "eff_L_gun": ["guns", -0.3311, 2.372, 1.392]
+      }
     },
     "wraithlord": {
       "source": "wraithlord",
@@ -350,7 +355,19 @@
       "die": [
         "fb_die_normal_f"
       ],
-      "height": 6.5
+      "height": 6.5,
+      "muzzle": {
+        "eff_fraglauncher_L1": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_L": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_L3": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_L2": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_R1": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_R": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_R3": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_fraglauncher_R2": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_R_heavyonslaughtgatlingcannon": ["bip01_shuriken_vert", -1.878, 6.569, 2.301],
+        "eff_heavyflamer": ["bip01 l hand", -1.546, 2.857, 0.3261]
+      }
     },
     "wraithlord_dcannon": {
       "source": "wraithlord_dcannon",
@@ -373,7 +390,15 @@
       "die": [
         "fb_die_normal_f"
       ],
-      "height": 6.5
+      "height": 6.5,
+      "muzzle": {
+        "eff_macroplasmaincinerator": ["bip01_shuriken_vert", -1.85, 6.376, 2.387],
+        "eff_stormbolter_L1": ["bip01_shuriken_vert", -1.85, 6.376, 2.387],
+        "eff_stormbolter_L2": ["bip01_shuriken_vert", -1.85, 6.376, 2.387],
+        "eff_stormbolter_R1": ["bip01_shuriken_vert", -1.85, 6.376, 2.387],
+        "eff_stormbolter_R2": ["bip01_shuriken_vert", -1.85, 6.376, 2.387],
+        "eff_onslaughtgatlingcannon": ["bip01 l hand", -1.546, 2.857, 0.3261]
+      }
     },
     "war_walker": {
       "source": "war_walker",
@@ -394,7 +419,16 @@
         "death_1"
       ],
       "height": 5.0,
-      "melee": []
+      "melee": [],
+      "muzzle": {
+        "eff_incendium_01": ["shuriken_cannon_right", 0.7988, 4.529, 2.304],
+        "eff_heavybolter": ["shuriken_cannon_left", -0.7988, 4.498, 2.314],
+        "eff_fragstormgrenadelauncher_01": ["shuriken_cannon_left", -0.7988, 4.498, 2.314],
+        "eff_fragstormgrenadelauncher_02": ["shuriken_cannon_left", -0.7988, 4.498, 2.314],
+        "eff_fragstormgrenadelauncher_03": ["shuriken_cannon_left", -0.7988, 4.498, 2.314],
+        "eff_ironhailheavystubber_R": ["shuriken_cannon_right", 0.7988, 4.529, 2.304],
+        "eff_ironhailheavystubber_L": ["shuriken_cannon_left", -0.7988, 4.498, 2.314]
+      }
     },
     "war_walker_lance": {
       "source": "war_walker_lance",
@@ -415,7 +449,17 @@
         "death_1"
       ],
       "height": 5.0,
-      "melee": []
+      "melee": [],
+      "muzzle": {
+        "eff_twinautocannon_01": ["bright_lance_left", -0.8265, 4.503, 3.212],
+        "eff_twinautocannon_02": ["bright_lance_right", 0.8889, 4.547, 3.21],
+        "eff_heavybolter": ["bright_lance_left", -0.8265, 4.503, 3.212],
+        "eff_fragstormgrenadelauncher_01": ["bright_lance_left", -0.8265, 4.503, 3.212],
+        "eff_fragstormgrenadelauncher_02": ["bright_lance_left", -0.8265, 4.503, 3.212],
+        "eff_fragstormgrenadelauncher_03": ["bright_lance_left", -0.8265, 4.503, 3.212],
+        "eff_ironhailheavystubber_R": ["bright_lance_right", 0.8889, 4.547, 3.21],
+        "eff_ironhailheavystubber_L": ["bright_lance_left", -0.8265, 4.503, 3.212]
+      }
     },
     "falcon": {
       "source": "falcon",
@@ -441,7 +485,19 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["weapon_pulse_laser", 0.7439, 4.333, 0.9404],
+        "eff_R_heavy_onslaught_gatling_cannon": ["weapon_pulse_laser", 0.7439, 4.333, 0.9404],
+        "eff_L_tempest_bolter_reaper_01": ["twin_linked_shur_cats_base", -0.4078, 3.058, 1.524],
+        "eff_L_tempest_bolter_reaper_02": ["twin_linked_shur_cats_base", -0.4078, 3.058, 1.524],
+        "eff_L_tempest_bolter_reaper_03": ["twin_linked_shur_cats_base", -0.4078, 3.058, 1.524],
+        "eff_L_tempest_bolter_reaper_04": ["twin_linked_shur_cats_base", -0.4078, 3.058, 1.524],
+        "eff_R_tempest_bolter_reaper_01": ["twin_linked_shur_cats_base", 0.02986, 3.058, 1.524],
+        "eff_R_tempest_bolter_reaper_02": ["twin_linked_shur_cats_base", 0.02986, 3.058, 1.524],
+        "eff_R_tempest_bolter_reaper_03": ["twin_linked_shur_cats_base", 0.02986, 3.058, 1.524],
+        "eff_R_tempest_bolter_reaper_04": ["twin_linked_shur_cats_base", 0.02986, 3.058, 1.524]
+      }
     },
     "fire_prism": {
       "source": "fire_prism",
@@ -466,7 +522,15 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_L_twin_las_talon": ["fire_prism_r_part", 0.8239, 4.192, 0.7045],
+        "eff_R_twin_las_talon": ["fire_prism_r_part", 0.8239, 4.192, 0.7045],
+        "eff_L_multi_melta_valiant_01": ["twin_linked_shuriken_catapults", -0.4077, 3.058, 1.524],
+        "eff_L_multi_melta_valiant_02": ["twin_linked_shuriken_catapults", -0.4077, 3.058, 1.524],
+        "eff_R_multi_melta_valiant_01": ["twin_linked_shuriken_catapults", 0.02996, 3.058, 1.524],
+        "eff_R_multi_melta_valiant_02": ["twin_linked_shuriken_catapults", 0.02996, 3.058, 1.524]
+      }
     },
     "wave_serpent": {
       "source": "wave_serpent",
@@ -498,7 +562,25 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_macroplasmaincinerator": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_L_frag_grenade_4": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_L_frag_grenade_5": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_L_frag_grenade_6": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_R_frag_grenade_4": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_R_frag_grenade_5": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_R_frag_grenade_6": ["twinlink_starcannon", 0.4154, 4.233, -0.09009],
+        "eff_weapon_twinHeavyBolter_R": ["twin_shur_cats_r", 0.02986, 3.058, 1.524],
+        "eff_weapon_twinHeavyBolter_L": ["twin_shur_cats_l", -0.4078, 3.058, 1.524],
+        "eff_weapon_stormbolters_L1": ["twin_shur_cats_l", -0.4078, 3.058, 1.524],
+        "eff_weapon_stormbolters_L2": ["twin_shur_cats_l", -0.4078, 3.058, 1.524],
+        "eff_weapon_stormbolters_R1": ["twin_shur_cats_r", 0.02986, 3.058, 1.524],
+        "eff_weapon_stormbolters_R2": ["twin_shur_cats_r", 0.02986, 3.058, 1.524]
+      }
     },
     "wave_serpent_lance": {
       "source": "wave_serpent_lance",
@@ -530,7 +612,25 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_L_frag_grenade_4": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_L_frag_grenade_5": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_L_frag_grenade_6": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_R_frag_grenade_4": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_R_frag_grenade_5": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_R_frag_grenade_6": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_weapon_heavyLaserDestroyer": ["twinlink_brightlance", 0.4321, 4.333, 0.7492],
+        "eff_weapon_twinHeavyBolter_R": ["twin_shur_cats_r", 0.02986, 3.058, 1.524],
+        "eff_weapon_twinHeavyBolter_L": ["twin_shur_cats_l", -0.4078, 3.058, 1.524],
+        "eff_weapon_stormbolters_L1": ["twin_shur_cats_l", -0.4078, 3.058, 1.524],
+        "eff_weapon_stormbolters_L2": ["twin_shur_cats_l", -0.4078, 3.058, 1.524],
+        "eff_weapon_stormbolters_R1": ["twin_shur_cats_r", 0.02986, 3.058, 1.524],
+        "eff_weapon_stormbolters_R2": ["twin_shur_cats_r", 0.02986, 3.058, 1.524]
+      }
     },
     "phoenix_lord": {
       "source": "phoenix_lord",
@@ -668,7 +768,13 @@
       "die": [
         "die_1"
       ],
-      "height": 3.24
+      "height": 3.24,
+      "muzzle": {
+        "rider_eff_staff": ["warlock_hand_weapon_r", 0.3619, 1.16, 0.9321],
+        "rider_eff_R_hand": ["warlock_hand_weapon_r", 0.3619, 1.16, 0.9321],
+        "eff_R_gun": ["warlock_hand_weapon_r", 0.3619, 1.16, 0.9321],
+        "eff_L_gun": ["warlock_hand_weapon_r", 0.3619, 1.16, 0.9321]
+      }
     },
     "avatar": {
       "source": "avatar",
