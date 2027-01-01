@@ -133,6 +133,7 @@
         "run_1",
         "run_2"
       ],
+      "jump": ["jump_setup", "jump_goup", "jump_godown", "jump_breakdown"],
       "melee": [
         "MELEE_1",
         "MELEE_2",
@@ -159,6 +160,7 @@
         "run_1",
         "run_2"
       ],
+      "jump": ["jump_setup", "jump_goup", "jump_godown", "jump_breakdown"],
       "melee": [
         "MELEE_1",
         "MELEE_2",

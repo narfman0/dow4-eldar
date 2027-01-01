@@ -162,7 +162,7 @@
       "donor": [
         "asintjumppack"
       ],
-      "args": "--show body,head,lasblaster,wings01,object05,object06,object07,object08 --clips idle_1,idle_2,idle_3,run_1,run_2,MELEE_1,MELEE_2,MELEE_3,idle_firing,DIE,DIE_2",
+      "args": "--show body,head,lasblaster,wings01,object05,object06,object07,object08 --clips idle_1,idle_2,idle_3,run_1,run_2,MELEE_1,MELEE_2,MELEE_3,idle_firing,DIE,DIE_2,jump_setup,jump_goup,jump_godown,jump_breakdown",
       "mapping": {
         "height": 2.45,
         "idle": [
@@ -175,6 +175,7 @@
           "run_1",
           "run_2"
         ],
+        "jump": ["jump_setup", "jump_goup", "jump_godown", "jump_breakdown"],
         "melee": [
           "MELEE_1",
           "MELEE_2",
@@ -198,7 +199,7 @@
         "mod_spm_asintjumppacksgt*",
         "eld_asintjumppacksgt*"
       ],
-      "args": "--show exarch_body,exarch_head,lasblaster,wings --clips idle_1,idle_2,idle_3,run_1,run_2,MELEE_1,MELEE_2,MELEE_3,idle_firing,DIE,DIE_2",
+      "args": "--show exarch_body,exarch_head,lasblaster,wings --clips idle_1,idle_2,idle_3,run_1,run_2,MELEE_1,MELEE_2,MELEE_3,idle_firing,DIE,DIE_2,jump_setup,jump_goup,jump_godown,jump_breakdown",
       "mapping": {
         "height": 2.65,
         "idle": [
@@ -211,6 +212,7 @@
           "run_1",
           "run_2"
         ],
+        "jump": ["jump_setup", "jump_goup", "jump_godown", "jump_breakdown"],
         "melee": [
           "MELEE_1",
           "MELEE_2",
