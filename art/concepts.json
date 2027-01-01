@@ -1,0 +1,18 @@
+{
+  "pack": "eldar",
+  "title": "Eldar — Original Sculpts",
+  "engine": "antigravity",
+  "palette": "Blue-black and deep petrol teal armour, chalk ivory shoulder vanes, tiny dull copper inlays, a cool sea-glass focal accent.",
+  "look": "A realistic 3D render of a finished grimdark science-fiction RTS game model, not an illustration or a photo of a miniature. Make it ancient, restrained and purposeful, with sparse carved details and a few worn edges. Broad blocks of matte blue-black and deep petrol teal, chalk-ivory ceramic, small tarnished copper inlays and one cool sea-glass accent; every part evenly lit and clearly modelled, no painted-in light or bright glows. No ninja cloth, blades, capes, crowns, gold filigree, skulls, borrowed emblems, logos, miniature bases or ground shadows. Pure white background, no text, whole body in view with comfortable margins.",
+  "units": [
+    {
+      "id": "veilwright",
+      "title": "The Veilwright",
+      "kind": "figure",
+      "build": "human",
+      "source": "brief",
+      "active": false,
+      "brief": "The Veilwright, an original craftworld battlefield ward-engineer, an ancient and slender elfin science-fiction figure in sculpted ceramic field armour. The silhouette is a deliberate asymmetry: an ivory crescent-shaped ward projector sits behind the left shoulder, curved outboard with a gap of clear air between it and the head, visibly anchored by one compact back mount; the right side sits low and quiet. Shape the crescent like thick, smooth carved bone under tension, not feathers, fins, a halo or a glowing spell. Scale it large enough to read overhead but keep the hips, knees and elbow hinges unobstructed. A closely fitted low helmet with a narrow dark horizontal visor, a long tapered torso built from a few uninterrupted curved shell plates, divided hip guards with no hanging skirt, narrow digitigrade-looking shin plates over ordinary two-joint humanlike legs and flat soles. Two normal arms, two hands and two legs. No held object; one chunky closed forearm interface on the opposite arm ties visually to the projector. Front orthographic full-body relaxed A-pose; arms angled out from the body, hands clear of the hips with relaxed fingers, feet at equal height, no perspective foreshortening. Design the thin gaps and bold colour blocks to read from above at small RTS scale. Original silhouette; no depiction of an existing named character or miniature."
+    }
+  ]
+}
