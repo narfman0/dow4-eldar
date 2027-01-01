@@ -416,7 +416,7 @@
       ],
       "args": "--hide gun2 --clips idle_hull,move_hull,fire,fire2,die_1,die_2,die_3",
       "mapping": {
-        "height": 1.7,
+        "height": 2.1,
         "idle": [
           "idle_hull"
         ],
@@ -434,7 +434,7 @@
           "die_2",
           "die_3"
         ],
-        "lift": -0.5
+        "lift": -0.618
       },
       "note": "hull clips move the bike, the rider keeps the bind pose (seated, looks right in the game); lift -0.5: the source hovers 1.6 m up at this size"
     },
@@ -648,8 +648,8 @@
       ],
       "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,grav_tank_turrett,grav_tank_turrettglass,grav_tank_weapon_holder,twin_linked_shur_cats_base,weapon_twinlink_shuriken_catapults,weapon_pulse_laser,weapon_scatter_laser --clips idle_1_hull,fire_turret_pulse_laser,fire_turret_scatter_laser,death_1",
       "mapping": {
-        "height": 3.0,
-        "lift": -1.0,
+        "height": 4,
+        "lift": -1.33,
         "idle": [
           "idle_1_hull"
         ],
@@ -680,8 +680,8 @@
       ],
       "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,grav_tank_turrett,grav_tank_turrettglass,grav_tank_weapon_holder,fire_prism_lower_part,fire_prism_l_part,fire_prism_r_part,twin_linked_shur_cats_base,twin_linked_shuriken_catapults --clips IDLE_1_HULL,fire_fire_prism,DEATH_1",
       "mapping": {
-        "height": 3.0,
-        "lift": -1.0,
+        "height": 4,
+        "lift": -1.33,
         "idle": [
           "IDLE_1_HULL"
         ],
@@ -710,8 +710,8 @@
       ],
       "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,twin_linked_shur_cats_base,twin_shur_cats_l,twin_shur_cats_r,turret,twinlink_starcannon --clips idle_1_hull,turret_firing,death_1",
       "mapping": {
-        "height": 3.0,
-        "lift": -0.95,
+        "height": 4,
+        "lift": -1.27,
         "idle": [
           "idle_1_hull"
         ],
@@ -748,8 +748,8 @@
       ],
       "args": "--show grav_tank_body,grav_tank_jet_l,grav_tank_jet_r,twin_linked_shur_cats_base,twin_shur_cats_l,twin_shur_cats_r,turret,twinlink_brightlance --clips idle_1_hull,turret_firing_brightlance,death_1",
       "mapping": {
-        "height": 3.0,
-        "lift": -0.95,
+        "height": 4,
+        "lift": -1.27,
         "idle": [
           "idle_1_hull"
         ],
