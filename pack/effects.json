@@ -4,7 +4,18 @@
     { "note": "lances and the Fire Prism: one clean blue beam", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin", "weapon_rifle_heavylaserdestroyer"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "sound": "weapon_rifle_lastalon", "beam": [0.35, 0.45], "colour": "#5aa0ff" },
     { "note": "bright lance of the War Walker", "gun": "weapon_autocannon_base", "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "sound": "weapon_rifle_lastalon", "beam": [0.25, 0.35], "colour": "#5aa0ff" },
     { "note": "ranger long rifles, reaper launchers", "gun": ["weapon_rifle_lasfusil", "weapon_bolter_sniper", "weapon_bolter_sniper_stalker"], "like": "weapon_rifle_lasfusil", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#80c0ff" },
-    { "note": "shuriken weapons: pale darts, no muzzle fire", "gun": ["weapon_bolter_*", "weapon_gatling_*", "weapon_heavystubber_*"], "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#80c0ff" }
+    { "note": "shuriken weapons: pale darts, no muzzle fire", "gun": ["weapon_bolter_*", "weapon_gatling_assaultcannon", "weapon_gatling_*onslaught", "weapon_heavystubber_*"], "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#80c0ff" }
+  ],
+  "flying": [
+    { "note": "psychic bolts and lightning of the Farseer and his seers: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#5aa0ff" }
+  ],
+  "blasts": [
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#5aa0ff" },
+    { "note": "the lance of the Wave Serpent: a blue burst in place of the yellow one that fills the screen", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8" }
+  ],
+  "bursts": [
+    { "note": "gathering the bolt", "effect": "d2e045ca1555e3549be517014ee7e39a", "colour": "#5aa0ff" },
+    { "effect": "96eee940fa68ec942ba523fdf8ac7cf3", "colour": "#5aa0ff" }
   ],
   "glow": [
     { "for": ["abi_eld_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#5aa0ff light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
