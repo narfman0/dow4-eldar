@@ -50,8 +50,8 @@ them. Computer players buy them too.
 
 *New in 0.7.0.* The Falcon carries one squad and the Wave Serpent two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
-its passengers are thrown out with 40 % less health. A Falcon that is made a Fire Prism loses its room: whoever is inside gets out. Vehicles, walkers, Jetbikes and the Avatar stay outside. The computer player
-does not load its transports.
+its passengers are thrown out with 40 % less health. A Falcon that is made a Fire Prism loses its room: whoever is inside gets out. Vehicles, walkers, Jetbikes and the Avatar stay outside. Since 0.9.0 computer
+players from Medium up use them too: they load fresh squads at the base, drive to the front and let them out about 40 m before the enemy.
 
 ## Abilities
 
