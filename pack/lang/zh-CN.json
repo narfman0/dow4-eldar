@@ -586,6 +586,10 @@
    "78f2df40",
    "突击天蝎"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近战步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "063f3423",
    "战巫"

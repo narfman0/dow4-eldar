@@ -15,12 +15,12 @@
   "Psychic Might": "Potenza Psichica",
   "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Raccolta nel tempo dai veggenti; i Santuari delle anime e i Portali della Ragnatela la accelerano.",
   "Short-Range Infantry": "Fanteria a corto raggio",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Si muove velocemente</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Si muove velocemente</indent>",
   "Plasma Grenades": "Granate al plasma",
   "Mark Target": "Marca bersaglio",
   "Redeployment Time": "Tempo di nuovo schieramento",
   "Commander": "Comandante",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del cannone D</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del cannone D</b></indent>",
   "Fleet of Foot": "Piè veloce",
   "Moves much faster for a duration.": "Si muove molto più velocemente per breve tempo.",
   "Banshee Howl": "Urlo della Banshee",
@@ -58,13 +58,13 @@
   "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Una tempesta di fulmini psichici si abbatte sulla posizione bersaglio, infliggendo per breve tempo ingenti danni ad area a tutto ciò che si trova nel raggio d'azione.",
   "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Trasforma l'unità in Falchi Predatori</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Balzo celeste</b></indent>",
   "Missile Infantry": "Fanteria lanciamissili",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace a lunga distanza</indent>\n• <indent=3%>Spara a raffiche</indent>\n• <indent=3%>Non può sparare mentre si muove</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Invisibile a distanza</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Letale contro i nemici in fuga</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>L'urlo indebolisce i nemici</indent>\n• <indent=3%>Può diventare Falchi Predatori</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccellente contro tutti i bersagli</indent>\n• <indent=3%>Può alzare uno scudo</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Può lanciare missili</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Rafforza gli Eldar vicini</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Spara a raffiche</indent>\n• <indent=3%>Spara solo da fermo</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Invisibile a distanza</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Letale per chi fugge</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>L'urlo indebolisce i nemici</indent>\n• <indent=3%>Diventano Falchi Predatori</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Può alzare uno scudo</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare missili</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Rafforza gli Eldar vicini</indent>\n• <indent=3%>Durevolezza massima</indent>",
   "Wraithguard Awakening": "Risveglio delle Spettroguardie",
   "D-Cannon Overcharge": "Sovraccarico del cannone D",
   "Master Strategist": "Maestro stratega",
@@ -276,7 +276,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "1aefe537",
-   "• <indent=3%>Possiede un cannone shuriken</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+   "• <indent=3%>Possiede un cannone shuriken</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "109b3886",
@@ -578,6 +578,10 @@
    "949890d9",
    "Banshee Urlanti"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Scavalca gli ostacoli</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "949890d9",
    "Banshee Urlanti"
@@ -586,9 +590,17 @@
    "78f2df40",
    "Scorpioni Assalitori"
   ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Leader molto mobile</indent>\n• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "063f3423",
    "Warlock"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Potente psionico</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "c84c1835",
@@ -598,13 +610,25 @@
    "0fe08b8d",
    "Signore Spettrale"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Camminatore"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Sovraccarica l'arma</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0fe08b8d",
    "Signore Spettrale"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Camminatore"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "1aefe537",
-   "• <indent=3%>Possiede un cannone shuriken</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+   "• <indent=3%>Possiede un cannone shuriken</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "109b3886",
@@ -618,45 +642,97 @@
    "3639e0c4",
    "Tetri Mietitori"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "7fac7d63",
    "Draghi di Fuoco"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Fanteria anticarro"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Durevolezza elevata</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "63f5c347",
    "Falcon"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Durevolezza elevata</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "24e845dd",
    "Prisma di Fuoco"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Invisibile a distanza</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "88888080",
    "Ranger"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "9d69b4b4",
    "Guardiani Difensori"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "9d69b4b4",
    "Guardiani Difensori"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "be979284",
    "Camminatore da Guerra"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-fanteria"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Mobilità elevata</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "be979284",
    "Camminatore da Guerra"
   ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Camminatore"
+  ],
   "unit_spm_outrider_standard_default_name": [
    "a28fa224",
    "Squadrone di Motojet"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Cecchino letale</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Invisibile a distanza</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "54bee509",
    "Autarca"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "41efffab",
@@ -678,13 +754,17 @@
    "36b3814d",
    "Avatar di Khaine"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>\n• <indent=3%>Mobilità ridotta</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "63b20060",
    "Spettroguardie"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico a fusione</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico a fusione</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "99d22925",
@@ -692,7 +772,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico a fusione</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico a fusione</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "76b04e8c",
@@ -708,11 +788,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "4b3d5b6b",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciamissili</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciamissili</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3743fa44",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del cannone stellare</b></indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del cannone stellare</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "bffc10da",
@@ -724,7 +804,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico a fusione</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico a fusione</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "d1806d34",
@@ -752,11 +832,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "0e31cbe8",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo del mietitore</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo del mietitore</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "86a7bf53",
-   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Fucile a fusione: Sovraccarico</b></indent>"
+   "• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Fucile a fusione: Sovraccarico</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

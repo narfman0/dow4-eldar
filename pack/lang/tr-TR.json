@@ -15,12 +15,12 @@
   "Psychic Might": "Ruhsezi Kudreti",
   "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Kâhinler tarafından zamanla toplanır; Ruh Mabetleri ve Ağyolu Geçitleri bunu hızlandırır.",
   "Short-Range Infantry": "Kısa Menzilli Piyade",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Hızlı hareket eder</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Hızlı hareket eder</indent>",
   "Plasma Grenades": "Plazma El Bombaları",
   "Mark Target": "Hedefi İşaretle",
   "Redeployment Time": "Yeniden Konuşlandırma Süresi",
   "Commander": "Komutan",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>D-Topu Aşırı Yüklemesi</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>D-Topu Aşırı Yüklemesi</b></indent>",
   "Fleet of Foot": "Tez Ayak",
   "Moves much faster for a duration.": "Bir süreliğine çok daha hızlı hareket eder.",
   "Banshee Howl": "Banşi Uluması",
@@ -58,13 +58,13 @@
   "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Hedef konumda bir ruhsezi yıldırımı fırtınası kopar, menzildeki her şeye bir süreliğine ağır alan hasarı verir.",
   "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Birimi Dalan Şahinlere dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Göğe Sıçrayış</b></indent>",
   "Missile Infantry": "Füzeli Piyade",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Çok uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Salvolar hâlinde ateş eder</indent>\n• <indent=3%>Hareket ederken ateşlenemez</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Uzaktan görülemez</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi çok yüksektir</indent>\n• <indent=3%>Kaçan düşmanlar için ölümcüldür</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Uluması düşmanları zayıflatır</indent>\n• <indent=3%>Şahinlere dönüşebilir</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Tüm hedeflere karşı son derece etkilidir</indent>\n• <indent=3%>Kalkan kaldırabilir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Füze fırlatabilir</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte durdurulamaz</indent>\n• <indent=3%>Yakındaki Eldarları güçlendirir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Salvolar hâlinde ateş eder</indent>\n• <indent=3%>Yalnız dururken ateş</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>\n• <indent=3%>Kaçanlar için ölümcül</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Uluması zayıflatır</indent>\n• <indent=3%>Şahinlere dönüşebilir</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Kalkan kaldırabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Füze fırlatabilir</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Eldarları güçlendirir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
   "Wraithguard Awakening": "Tayf Muhafızı Uyanışı",
   "D-Cannon Overcharge": "D-Topu Aşırı Yüklemesi",
   "Master Strategist": "Usta Stratejist",
@@ -276,7 +276,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "1aefe537",
-   "• <indent=3%>Şuriken Topu kullanır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+   "• <indent=3%>Şuriken Topu kullanır</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "109b3886",
@@ -578,6 +578,14 @@
    "949890d9",
    "Uluyan Banşiler"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "949890d9",
    "Uluyan Banşiler"
@@ -586,9 +594,21 @@
    "78f2df40",
    "Saldıran Akrepler"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Çok hareketli lider</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "063f3423",
    "Savaşkâhini"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Güçlü bir ruhsezerdir</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "c84c1835",
@@ -598,13 +618,17 @@
    "0fe08b8d",
    "Tayf Lordu"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0fe08b8d",
    "Tayf Lordu"
   ],
   "unit_spm_droppod_stormbolter_description": [
    "1aefe537",
-   "• <indent=3%>Şuriken Topu kullanır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+   "• <indent=3%>Şuriken Topu kullanır</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "109b3886",
@@ -618,33 +642,69 @@
    "3639e0c4",
    "Kara Biçenler"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Araçlara etkili</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "7fac7d63",
    "Ateş Ejderhaları"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "63f5c347",
    "Doğan"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "24e845dd",
    "Ateş Prizması"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "88888080",
    "Korucular"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "9d69b4b4",
    "Savunma Koruyucuları"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "9d69b4b4",
    "Savunma Koruyucuları"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "be979284",
    "Savaş Yürüyücüsü"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Piyade Avcısı"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "be979284",
@@ -654,9 +714,21 @@
    "a28fa224",
    "Jet Motosikleti Filosu"
   ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Ölümcül nişancı</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "54bee509",
    "Otark"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "41efffab",
@@ -666,17 +738,33 @@
    "41efffab",
    "Dalga Yılanı"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "36b3814d",
    "Khaine'in Avatarı"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "36b3814d",
    "Khaine'in Avatarı"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "36b3814d",
    "Khaine'in Avatarı"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "63b20060",
@@ -684,7 +772,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "99d22925",
@@ -692,7 +780,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "76b04e8c",
@@ -708,11 +796,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "4b3d5b6b",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzeatar</b></indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzeatar</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3743fa44",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Yıldız Topu Aşırı Yüklemesi</b></indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Yıldız Topu Aşırı Yüklemesi</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "bffc10da",
@@ -724,7 +812,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "d1806d34",
@@ -752,11 +840,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "0e31cbe8",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Biçen Atışı</b></indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Biçen Atışı</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "86a7bf53",
-   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Silahı: Aşırı Yükleme</b></indent>"
+   "• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Silahı: Aşırı Yükleme</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

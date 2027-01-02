@@ -586,9 +586,17 @@
    "78f2df40",
    "突擊天蠍"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近戰步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "063f3423",
    "戰巫"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強大靈能者</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>增強友方單位</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "c84c1835",

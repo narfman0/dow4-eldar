@@ -20,7 +20,7 @@
   "Mark Target": "Marcar objetivo",
   "Redeployment Time": "Tiempo de redespliegue",
   "Commander": "Comandante",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del cañón-D</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del cañón-D</b></indent>",
   "Fleet of Foot": "Pies ligeros",
   "Moves much faster for a duration.": "Se mueve mucho más rápido durante un tiempo.",
   "Banshee Howl": "Aullido espectral",
@@ -58,13 +58,13 @@
   "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Una tormenta de relámpagos psíquicos estalla sobre la ubicación objetivo e inflige gran daño en área a todo a su alcance durante un tiempo.",
   "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Convierte la unidad en Halcones Cazadores</indent>\n• <indent=3%>Aumenta la salud máxima</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Salto al cielo</b></indent>",
   "Missile Infantry": "Infantería de misiles",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Dispara en salvas</indent>\n• <indent=3%>No dispara en movimiento</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Invisible a distancia</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Letal contra enemigos que huyen</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Su aullido debilita a los enemigos</indent>\n• <indent=3%>Puede convertirse en Halcones</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor contra cualquier objetivo</indent>\n• <indent=3%>Puede alzar un escudo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Eficaz a cualquier distancia</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Puede lanzar misiles</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable en combate cuerpo a cuerpo</indent>\n• <indent=3%>Fortalece a los Eldars cercanos</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Dispara en salvas</indent>\n• <indent=3%>Solo dispara quieto</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Invisible a distancia</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Letal contra fugitivos</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Su aullido debilita</indent>\n• <indent=3%>Pueden ser Halcones</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Puede alzar un escudo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar misiles</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Fortalece a los Eldars</indent>\n• <indent=3%>Resistencia muy alta</indent>",
   "Wraithguard Awakening": "Despertar de la Guardia Espectral",
   "D-Cannon Overcharge": "Sobrecarga del cañón-D",
   "Master Strategist": "Maestro estratega",
@@ -276,7 +276,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "1aefe537",
-   "• <indent=3%>Tiene montado un cañón shuriken</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+   "• <indent=3%>Tiene montado un cañón shuriken</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "109b3886",
@@ -578,6 +578,14 @@
    "949890d9",
    "Espectros Aullantes"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Salta obstáculos</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "949890d9",
    "Espectros Aullantes"
@@ -586,9 +594,21 @@
    "78f2df40",
    "Escorpiones Asesinos"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Líder de movilidad alta</indent>\n• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Potencia a los aliados</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "063f3423",
    "Brujo"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Psíquico poderoso</indent>\n• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Potencia a los aliados</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "c84c1835",
@@ -598,13 +618,17 @@
    "0fe08b8d",
    "Señor Espectral"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0fe08b8d",
    "Señor Espectral"
   ],
   "unit_spm_droppod_stormbolter_description": [
    "1aefe537",
-   "• <indent=3%>Tiene montado un cañón shuriken</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+   "• <indent=3%>Tiene montado un cañón shuriken</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "109b3886",
@@ -618,13 +642,29 @@
    "3639e0c4",
    "Segadores Siniestros"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "7fac7d63",
    "Dragones Llameantes"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Tropa antitanque"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia alta</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "63f5c347",
    "Falcon"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia alta</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "24e845dd",
@@ -634,17 +674,41 @@
    "88888080",
    "Exploradores"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "9d69b4b4",
    "Guardianes Defensores"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "9d69b4b4",
    "Guardianes Defensores"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Inflige daño en área</indent>\n• <indent=3%>Movilidad alta</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "be979284",
    "Bípode de Combate"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "be979284",
@@ -654,9 +718,17 @@
    "a28fa224",
    "Escuadrón de Motos a Reacción"
   ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "54bee509",
    "Autarca"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "41efffab",
@@ -678,13 +750,17 @@
    "36b3814d",
    "Avatar de Khaine"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Movilidad baja</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "63b20060",
    "Guardia Espectral"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de fusión</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de fusión</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "99d22925",
@@ -692,7 +768,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de fusión</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de fusión</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "76b04e8c",
@@ -708,11 +784,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "4b3d5b6b",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzamisiles</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzamisiles</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3743fa44",
-   "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del cañón estelar</b></indent>"
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del cañón estelar</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "bffc10da",
@@ -724,7 +800,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de fusión</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de fusión</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "d1806d34",
@@ -752,11 +828,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "0e31cbe8",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo segador</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo segador</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "86a7bf53",
-   "• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Rifle de fusión: Sobrecarga</b></indent>"
+   "• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Rifle de fusión: Sobrecarga</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

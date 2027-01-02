@@ -58,12 +58,12 @@
   "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "대상 지점에 사이킥 번개 폭풍이 몰아쳐 일정 시간 동안 범위 내에 있는 모든 대상에게 막대한 광역 피해를 줍니다.",
   "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>유닛을 스우핑 호크로 전환함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>하늘 도약</b></indent>",
   "Missile Infantry": "미사일 보병",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>일제사격을 가함</indent>\n• <indent=3%>이동 중에 사격할 수 없음</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>도망치는 적에게 치명적임</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>일제사격을 가함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>도주하는 적에 치명적</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>절규로 적을 약화시킴</indent>\n• <indent=3%>호크로 전환 가능</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상을 상대로 매우 좋음</indent>\n• <indent=3%>보호막 전개 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>미사일 발사 가능</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>보호막 전개 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>미사일 발사 가능</indent>",
   "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>주변의 엘다를 강화함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
   "Wraithguard Awakening": "레이스가드 각성",
   "D-Cannon Overcharge": "디스토션 캐논 과충전",
@@ -578,6 +578,10 @@
    "949890d9",
    "하울링 밴시"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "949890d9",
    "하울링 밴시"
@@ -597,6 +601,10 @@
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "0fe08b8d",
    "레이스로드"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0fe08b8d",
@@ -618,13 +626,25 @@
    "3639e0c4",
    "다크 리퍼"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "7fac7d63",
    "파이어 드래곤"
   ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "63f5c347",
    "팔콘"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "24e845dd",
@@ -642,6 +662,10 @@
    "9d69b4b4",
    "가디언 디펜더"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>높은 기동성</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "be979284",
    "워 워커"
@@ -654,9 +678,17 @@
    "a28fa224",
    "제트바이크 편대"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>치명적인 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "54bee509",
    "아우터크"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "41efffab",
@@ -666,17 +698,33 @@
    "41efffab",
    "웨이브 서펀트"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "36b3814d",
    "케인의 화신"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "36b3814d",
    "케인의 화신"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "36b3814d",
    "케인의 화신"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "63b20060",

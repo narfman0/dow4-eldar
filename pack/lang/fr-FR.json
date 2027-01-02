@@ -15,12 +15,12 @@
   "Psychic Might": "Puissance psychique",
   "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Amassée par les devins au fil du temps ; les Sanctuaires des âmes et les Portes de la Toile en accélèrent l'afflux.",
   "Short-Range Infantry": "Infanterie à courte portée",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Se déplace vite</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Bon à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Se déplace vite</indent>",
   "Plasma Grenades": "Grenades à plasma",
   "Mark Target": "Cible marquée",
   "Redeployment Time": "Temps de redéploiement",
   "Commander": "Commandant",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de canon à distorsion</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de canon à distorsion</b></indent>",
   "Fleet of Foot": "Pieds ailés",
   "Moves much faster for a duration.": "Augmente temporairement et fortement la vitesse de déplacement.",
   "Banshee Howl": "Hurlement de Banshee",
@@ -58,13 +58,13 @@
   "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Une tempête d'éclairs psychiques s'abat temporairement sur l'emplacement ciblé et inflige de lourds dégâts de zone à toute unité à portée.",
   "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Transforme l'unité en Aigles Chasseurs</indent>\n• <indent=3%>Augmente les PV maximums</indent>\n\nConfère la capacité :\n• <indent=3%><b>Envol</b></indent>",
   "Missile Infantry": "Infanterie lance-missiles",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Tire par salves</indent>\n• <indent=3%>Ne peut pas tirer en se déplaçant</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Invisible à distance</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Redoutable contre les fuyards</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Leur hurlement affaiblit les ennemis</indent>\n• <indent=3%>Peut se transformer en Aigles Chasseurs</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Excelle contre toutes les cibles</indent>\n• <indent=3%>Peut déployer un bouclier</indent>\n• <indent=3%>Durabilité très élevée</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Efficace à toutes portées</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut lancer des missiles</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable au corps-à-corps</indent>\n• <indent=3%>Renforce les Eldars proches</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Tire par salves</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Invisible à distance</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Mortel aux fuyards</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Hurlement affaiblissant</indent>\n• <indent=3%>Devient Aigles Chasseurs</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Déploie un bouclier</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des missiles</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Renforce les Eldars</indent>\n• <indent=3%>Durabilité très élevée</indent>",
   "Wraithguard Awakening": "Éveil des Gardes Fantômes",
   "D-Cannon Overcharge": "Surcharge de canon à distorsion",
   "Master Strategist": "Maître stratège",
@@ -276,7 +276,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "1aefe537",
-   "• <indent=3%>Possède un canon shuriken</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+   "• <indent=3%>Possède un canon shuriken</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "109b3886",
@@ -578,6 +578,14 @@
    "949890d9",
    "Banshees Hurlantes"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Saute les obstacles</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "949890d9",
    "Banshees Hurlantes"
@@ -586,9 +594,21 @@
    "78f2df40",
    "Scorpions Foudroyants"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Chef très mobile</indent>\n• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Renforce les alliés</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "063f3423",
    "Archonte"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Puissant psyker</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Renforce les alliés</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "c84c1835",
@@ -598,13 +618,17 @@
    "0fe08b8d",
    "Seigneur Fantôme"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "0fe08b8d",
    "Seigneur Fantôme"
   ],
   "unit_spm_droppod_stormbolter_description": [
    "1aefe537",
-   "• <indent=3%>Possède un canon shuriken</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+   "• <indent=3%>Possède un canon shuriken</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "109b3886",
@@ -618,13 +642,29 @@
    "3639e0c4",
    "Faucheurs Noirs"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "7fac7d63",
    "Dragons de Feu"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Infanterie anti-char"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Durabilité élevée</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "63f5c347",
    "Falcon"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Durabilité élevée</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "24e845dd",
@@ -634,17 +674,37 @@
    "88888080",
    "Rangers"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des grenades</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "9d69b4b4",
    "Gardiens Défenseurs"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des grenades</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "9d69b4b4",
    "Gardiens Défenseurs"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Dégâts de zone</indent>\n• <indent=3%>Grande mobilité</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "be979284",
    "Marcheur de Combat"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-infanterie"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "be979284",
@@ -654,9 +714,21 @@
    "a28fa224",
    "Escadron de Motojets"
   ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Tireur d'élite redoutable</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Invisible à distance</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "54bee509",
    "Autarque"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "41efffab",
@@ -678,13 +750,17 @@
    "36b3814d",
    "Avatar de Khaine"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>\n• <indent=3%>Faible mobilité</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "63b20060",
    "Gardes Fantômes"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de fusion</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de fusion</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "99d22925",
@@ -692,7 +768,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de fusion</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de fusion</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "76b04e8c",
@@ -708,11 +784,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "4b3d5b6b",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lance-missiles</b></indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lance-missiles</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3743fa44",
-   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de canon stellaire</b></indent>"
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de canon stellaire</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "bffc10da",
@@ -724,7 +800,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "b5bd7dae",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de fusion</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de fusion</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "d1806d34",
@@ -752,11 +828,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "0e31cbe8",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir du Faucheur</b></indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir du Faucheur</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "86a7bf53",
-   "• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Fusil à fusion : Surcharge</b></indent>"
+   "• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Fusil à fusion : Surcharge</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -788,7 +864,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "d54a5f3e",
-   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de canon stellaire</b></indent>"
+   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de canon stellaire</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "9e4ae96e",
