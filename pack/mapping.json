@@ -861,7 +861,8 @@
       "idle": [
         "IDLE_1"
       ],
-      "fit": 0.7
+      "fit": 0.7,
+      "drop": {"ground": true, "at": [[0.1, 0], [0.75, 1]]}
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
@@ -1059,6 +1060,7 @@
     "bdg_eld_researchcenter*": "bld_soul_shrine",
     "bdg_eld_redeployment*": "bld_webway_gate",
     "bdg_eld_droppod*": "bld_webway_portal",
+    "deploy_spm_droppod*": "bld_webway_portal",
     "bdg_eld_listeningpost*": "bld_listening_post",
     "bdg_eld_listeningpost_s2*": "bld_listening_post_2",
     "bdg_eld_listeningpost_s3*": "bld_listening_post_3",
