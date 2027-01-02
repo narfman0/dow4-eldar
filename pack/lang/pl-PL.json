@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into pl-PL, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "Eldarzy",
+  "Farseer": "Arcyprorok",
+  "Seer of the craftworld, reading the skein of fate.": "Wieszcz światostatku, który czyta w przędzy losu.",
+  "Autarch": "Autarcha",
+  "Master of every path of war, striking from the webway.": "Mistrz wszystkich ścieżek wojny, uderzający z Pajęczego Traktu.",
+  "Warlock": "Czarownik",
+  "Battle seer who walks beside the Guardians.": "Bitewny wieszcz, który kroczy u boku Strażników.",
+  "Avatar of Khaine": "Awatar Khaine'a",
+  "The Bloody-Handed God made manifest in burning iron.": "Krwaworęki Bóg wcielony w płonące żelazo.",
+  "Phoenix Lord": "Lord Feniks",
+  "First and greatest of her Aspect, a legend that walks again.": "Pierwsza i największa ze swego Aspektu, legenda, która znów kroczy.",
+  "Psychic Might": "Moc Psioniczna",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Wieszczowie gromadzą ją z upływem czasu; Kapliczki Dusz i Wrota Pajęczego Traktu przyspieszają jej napływ.",
+  "Short-Range Infantry": "Piechota Krótkiego Zasięgu",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Szybko się porusza</indent>",
+  "Plasma Grenades": "Granaty Plazmowe",
+  "Mark Target": "Oznacz Cel",
+  "Redeployment Time": "Czas do ponownego rozmieszczenia",
+  "Commander": "Dowódca",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Działa D</b></indent>",
+  "Fleet of Foot": "Chyży Krok",
+  "Moves much faster for a duration.": "Przez pewien czas porusza się znacznie szybciej.",
+  "Banshee Howl": "Wycie Banshee",
+  "Enemies in range move slower and deal less damage for a duration.": "Przez pewien czas wrogowie w zasięgu poruszają się wolniej i zadają mniejsze obrażenia.",
+  "Missile Salvo": "Salwa Rakiet",
+  "Increases attack speed for a duration.": "Przez pewien czas zwiększa szybkość ataku.",
+  "Hollow Armour": "Pusta Zbroja",
+  "Takes less damage for a duration.": "Przez pewien czas odnosi mniejsze obrażenia.",
+  "Run Them Down": "Dopaść Ich",
+  "Deals more damage to retreating enemies.": "Zadaje większe obrażenia wycofującym się wrogom.",
+  "Crushing Stride": "Miażdżący Krok",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Zaszarżuj w stronę wybranej lokalizacji, zadając obrażenia trafionym wrogom i powalając ich.",
+  "Hit and Run": "Uderz i Uciekaj",
+  "Moves much faster and takes less damage for a duration.": "Przez pewien czas porusza się znacznie szybciej i odnosi mniejsze obrażenia.",
+  "Holo-fields": "Holopola",
+  "Living Legend": "Żywa Legenda",
+  "Eldar nearby deal more damage and move faster.": "Pobliscy Eldarzy zadają większe obrażenia i poruszają się szybciej.",
+  "Serpent Shield": "Tarcza Węża",
+  "Guide": "Przewodnictwo",
+  "Units in range attack faster for a duration.": "Przez pewien czas jednostki w zasięgu atakują szybciej.",
+  "Skyleap": "Podniebny Skok",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Skocz do wybranej lokalizacji, ignorując przeszkody i zadając obrażenia obszarowe przy lądowaniu. Najpierw odłącza jednostkę.",
+  "Destructor": "Destruktor",
+  "Launch psychic fire at target location, dealing area damage.": "Ciśnij psionicznym ogniem w wybraną lokalizację, zadając obrażenia obszarowe.",
+  "Khaine's Onslaught": "Natarcie Khaine'a",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Zaszarżuj w stronę wybranej lokalizacji, zadając obrażenia trafionym wrogom i powalając ich. Najpierw odłącza jednostkę.",
+  "Burning Aura": "Płonąca Aura",
+  "Enemies close to the Commander take damage and lose Armour.": "Wrogowie w pobliżu Dowódcy odnoszą obrażenia i tracą pancerz.",
+  "Missile Launcher": "Wyrzutnia Rakiet",
+  "Launch missiles at target enemy, dealing area damage.": "Wystrzel rakiety we wrogi cel, zadając obrażenia obszarowe.",
+  "Increases damage dealt by units in range for a duration.": "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu.",
+  "Increases damage dealt by the Commander.": "Zwiększa obrażenia zadawane przez Dowódcę.",
+  "Wraithbone Mending": "Zrastanie Upiornej Kości",
+  "Guiding Runes": "Runy Przewodnie",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Nad wybraną lokalizacją rozpętuje się burza psionicznych błyskawic, która przez pewien czas zadaje wysokie obrażenia obszarowe wszystkim obiektom w zasięgu.",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Zmienia jednostkę w Pikujące Jastrzębie</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Podniebny Skok</b></indent>",
+  "Missile Infantry": "Piechota Rakietowa",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Skuteczność na długi dystans</indent>\n• <indent=3%>Strzela salwami</indent>\n• <indent=3%>Nie może strzelać w ruchu</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Niewidzialność z dystansu</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Bardzo wysoka mobilność</indent>\n• <indent=3%>Zabójcza skuteczność przeciwko uciekającym wrogom</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Wycie osłabia wrogów</indent>\n• <indent=3%>Może zostać Jastrzębiami</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Wyjątkowa skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Może wznieść tarczę</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Może wystrzeliwać rakiety</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Niepowstrzymany w walce wręcz</indent>\n• <indent=3%>Wzmacnia pobliskich Eldarów</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
+  "Wraithguard Awakening": "Przebudzenie Upiornej Gwardii",
+  "D-Cannon Overcharge": "Przeciążenie Działa D",
+  "Master Strategist": "Mistrz Strategii",
+  "Fusion Overcharge": "Przeciążenie Fuzyjne",
+  "Autarch's Command": "Rozkaz Autarchy",
+  "Starcannon Overcharge": "Przeciążenie Gwiezdnego Działa",
+  "Missile Launchers": "Wyrzutnie Rakiet",
+  "Veiled Command": "Skryte Dowodzenie",
+  "Khaine's Presence": "Obecność Khaine'a",
+  "Khaine's Presence: Molten Hide": "Obecność Khaine'a: Roztopiona Skóra",
+  "Reaper Shot": "Strzał Żniwiarza",
+  "Plasma Charge": "Ładunek Plazmowy",
+  "Spear of Khaine": "Włócznia Khaine'a",
+  "Exarch: Chainsabre and Fusion Pistol": "Egzarcha: Szabla Łańcuchowa/Pistolet Fuzyjny",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "Egzarcha: Szabla Łańcuchowa/Pistolet Fuzyjny",
+  "Exarch: Shuriken Cannon": "Egzarcha: Działko Shurikenowe",
+  "Reaper Shot: Honed": "Strzał Żniwiarza: Wyostrzenie",
+  "Fusion Gun: Overcharge": "Karabin Fuzyjny: Przeciążenie",
+  "Seer Staff": "Kostur Wieszcza",
+  "Jinx": "Zły Urok",
+  "Seer's Guidance: Fury": "Przewodnictwo Wieszcza: Furia",
+  "Warlock's Escort": "Eskorta Czarownika",
+  "Runes of Life": "Runy Życia",
+  "Long-range Catapults": "Katapulty Dalekiego Zasięgu",
+  "Reaper Launcher": "Wyrzutnia Żniwiarza",
+  "Seer's Guidance": "Przewodnictwo Wieszcza",
+  "Healing Stones": "Uzdrawiające Kamienie",
+  "Eldritch Lightning": "Nieziemska Błyskawica",
+  "Witchblade": "Wiedźmie Ostrze",
+  "Molten Iron Skin": "Skóra z Roztopionego Żelaza",
+  "Avenger Catapult": "Katapulta Mściciela",
+  "Fusion Gun": "Karabin Fuzyjny",
+  "Protect": "Ochrona",
+  "Embolden": "Dodanie Otuchy",
+  "Molten Body": "Roztopione Ciało",
+  "Exarch: Executioner and Fusion Pistol": "Egzarcha: Egzekutor/Pistolet Fuzyjny",
+  "Hawk Exarch: Executioner and Fusion Pistol": "Egzarcha: Egzekutor/Pistolet Fuzyjny",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "Egzarcha: Ostrze Wspomagane/Pistolet Fuzyjny",
+  "Wailing Doom": "Lamentująca Zagłada",
+  "Blade of Khaine": "Ostrze Khaine'a",
+  "Searing Flames": "Palące Płomienie",
+  "Dread of Khaine": "Groza Khaine'a",
+  "Exarch: Power Blade and Flame Pistol": "Egzarcha: Ostrze Wspomagane/Pistolet Płomieni",
+  "Hawk Exarch: Power Blade and Flame Pistol": "Egzarcha: Ostrze Wspomagane/Pistolet Płomieni",
+  "Avenger Catapults": "Katapulty Mściciela",
+  "Shuriken Cannon": "Działko Shurikenowe",
+  "D-Cannon": "Działo D",
+  "Twin Bright Lances": "Podwójne Jasne Lance",
+  "Mind War": "Wojna Umysłów",
+  "Quicken": "Przyspieszenie",
+  "Axe of Khaine": "Topór Khaine'a",
+  "Khaine's Wrath": "Gniew Khaine'a",
+  "Bloody-Handed": "Krwaworęki",
+  "Iron and Blood": "Żelazo i Krew",
+  "Empower": "Umocnienie",
+  "Brightlance Platform": "Platforma z Jasną Lancą",
+  "Exarch: Executioner and Shuriken Pistol": "Egzarcha: Egzekutor/Pistolet Shurikenowy",
+  "Exarch: Power Blade and Shuriken Pistol": "Egzarcha: Ostrze Wspomagane/Pistolet Shurikenowy",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "Egzarcha: Egzekutor/Pistolet Shurikenowy",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "Egzarcha: Ostrze Wspomagane/Pistolet Shurikenowy",
+  "Leader: Executioner and Fusion Pistol": "Przywódca: Egzekutor/Pistolet Fuzyjny",
+  "Heavy Wraithcannon": "Ciężkie Upiorne Działo",
+  "Bright Lance": "Jasna Lanca",
+  "Aspect Armour": "Pancerz Aspektu",
+  "Flamers": "Miotacze Ognia",
+  "Leader: Power Blade and Flame Pistol": "Przywódca: Ostrze Wspomagane/Pistolet Płomieni",
+  "Twin Starcannons": "Podwójne Gwiezdne Działa",
+  "Webway Reinforcement": "Wzmocnienie Pajęczego Traktu",
+  "Dragon's Breath Flamer": "Miotacz Ognia „Smoczy Dech”",
+  "Defiant Spirit": "Niepokorny Duch",
+  "Platform Shielding I": "Osłony Platform I",
+  "Platform Shielding II": "Osłony Platform II",
+  "Shrine Wards I": "Osłony Kapliczek I",
+  "Shrine Wards II": "Osłony Kapliczek II",
+  "Shrine Wards III": "Osłony Kapliczek III",
+  "Veteran Pilots": "Piloci Weterani",
+  "Psychic Storm": "Burza Psioniczna",
+  "Dark Reapers Reinforcements": "Wsparcie Mrocznych Żniwiarzy",
+  "Wraithguard from the Webway": "Upiorna Gwardia z Pajęczego Traktu",
+  "Call the Swooping Hawks": "Wezwij Pikujące Jastrzębie",
+  "Plasma Grenade Launchers": "Granatniki Plazmowe",
+  "Firepikes": "Ogniste Piki",
+  "Shrine Bastion": "Bastion Kapliczki",
+  "Shrine Stronghold": "Twierdza Kapliczki",
+  "Psychic Scream": "Psioniczny Krzyk",
+  "Wraithbone Reinforcement": "Wzmocnienie z Upiornej Kości",
+  "Mesh Armour I": "Siatkowy Pancerz I",
+  "Mesh Armour II": "Siatkowy Pancerz II",
+  "Mesh Armour III": "Siatkowy Pancerz III",
+  "Laser Lances": "Lance Laserowe",
+  "Doom": "Zagłada",
+  "Shadow Cloak": "Płaszcz Cienia",
+  "Aspect Mastery": "Mistrzostwo Aspektu",
+  "Aspect Mastery II": "Mistrzostwo Aspektu II",
+  "Aspect Mastery III": "Mistrzostwo Aspektu III",
+  "Ancestral Memory": "Pamięć Przodków",
+  "Aspect Portal Attunement": "Dostrojenie Portalu Aspektu",
+  "Aspect Mesh": "Siatka Aspektu",
+  "Runes of Battle": "Runy Bitwy",
+  "Eldritch Storm": "Nieziemska Burza",
+  "Runes of Warding": "Runy Ochrony",
+  "Jetbike Squadron Reinforcements": "Wsparcie Szwadronu Ścigaczy",
+  "D-Scythes": "Kosy D",
+  "Greater Aspect Portal": "Większy Portal Aspektu",
+  "Greater Support Portal": "Większy Portal Wsparcia",
+  "Greater Vaul Portal": "Większy Portal Vaula",
+  "Webway Gate Capacity": "Pojemność Wrót Pajęczego Traktu",
+  "Webway Portal": "Portal Pajęczego Traktu",
+  "Nightwing Strike": "Nalot Nocnego Skrzydła",
+  "Farsight": "Dalekowidzenie",
+  "Starshot Missiles": "Gwiezdne Rakiety",
+  "Fire Prism": "Ognisty Pryzmat",
+  "Fortune": "Fortuna",
+  "Twin Shuriken Cannons": "Podwójne Działka Shurikenowe",
+  "Webway Portal Wards": "Osłony Portalu Pajęczego Traktu",
+  "Cameleoline Cloaks": "Płaszcze Kameleolinowe",
+  "Paths of War": "Ścieżki Wojny",
+  "Wraithbone Lattice": "Kratownica z Upiornej Kości",
+  "Falcon": "Sokół",
+  "Prism Cannon": "Działo Pryzmatyczne",
+  "Webway Portal Weapons": "Uzbrojenie Portalu Pajęczego Traktu",
+  "Falcon Holo-fields I": "Holopola Sokołów I",
+  "Falcon Holo-fields II": "Holopola Sokołów II",
+  "Path of the Warrior": "Ścieżka Wojownika",
+  "Scatter Laser": "Laser Rozpraszający",
+  "Battle Focus": "Bitewne Skupienie",
+  "Spirit Stones": "Kamienie Dusz",
+  "Pathfinder Wards": "Osłony Tropicieli",
+  "Pathfinder Wards II": "Osłony Tropicieli II",
+  "Wraithbone Plating I": "Poszycie z Upiornej Kości I",
+  "Wraithbone Plating II": "Poszycie z Upiornej Kości II",
+  "Wraithlord": "Upiorny Lord",
+  "Plasma Output I": "Wydajność Plazmy I",
+  "Plasma Output II": "Wydajność Plazmy II",
+  "Plasma Output III": "Wydajność Plazmy III",
+  "Webway Reserves": "Rezerwy Pajęczego Traktu",
+  "Howling Banshees": "Wyjące Banshee",
+  "Swooping Hawks": "Pikujące Jastrzębie",
+  "Soul Shrine": "Kapliczka Dusz",
+  "Plasma Generator": "Generator Plazmy",
+  "War Shout": "Okrzyk Wojenny",
+  "Restorative Runes": "Runy Odnowy",
+  "Swift Claim": "Szybkie Przejęcie",
+  "Swift Claim II": "Szybkie Przejęcie II",
+  "Plasma Conduits I": "Przewody Plazmowe I",
+  "Plasma Conduits II": "Przewody Plazmowe II",
+  "Plasma Conduits III": "Przewody Plazmowe III",
+  "Swift Reserves": "Szybkie Rezerwy",
+  "Wave Serpent": "Falowy Wąż",
+  "Listening Shrine": "Kapliczka Nasłuchowa",
+  "Guardian Defenders": "Strażnicy Obrońcy",
+  "Webway Gate": "Wrota Pajęczego Traktu",
+  "Striking Scorpions": "Atakujące Skorpiony",
+  "Dark Reapers": "Mroczni Żniwiarze",
+  "Wraithguard": "Upiorna Gwardia",
+  "Aspect Portal": "Portal Aspektu",
+  "Support Portal": "Portal Wsparcia",
+  "Vaul Portal": "Portal Vaula",
+  "Shuriken Platform": "Platforma Shurikenowa",
+  "Heavy Brightlance Platform": "Ciężka Platforma z Jasną Lancą",
+  "Phoenix Charge": "Szarża Feniksa",
+  "Warrior Focus": "Skupienie Wojownika",
+  "Rangers": "Zwiadowcy",
+  "Storm Guardians": "Strażnicy Szturmowi",
+  "Jetbike Squadron": "Szwadron Ścigaczy",
+  "War Walker": "Wojenna Maszyna Krocząca",
+  "Power Node": "Węzeł Energetyczny",
+  "Exarchs": "Egzarchowie",
+  "Fire Dragons": "Ogniste Smoki",
+  "Webway Assembly": "Węzeł Pajęczego Traktu",
+  "Ulthwe": "Ulthwé",
+  "Alaitoc": "Alaitoc",
+  "Ava-Nile": "Ava-Nile",
+  "Biel-Tan": "Biel-Tan",
+  "Il-Kaithe": "Il-Kaithe",
+  "Iyanden": "Iyanden",
+  "Menaan": "Menaan",
+  "Saim-Hann": "Saim-Hann",
+  "Ranger": "Zwiadowca",
+  "Guardian": "Strażnik",
+  "Storm Guardian": "Strażnik Szturmowy",
+  "Banshee": "Banshee",
+  "Banshee Exarch": "Egzarcha Banshee",
+  "Swooping Hawk": "Pikujący Jastrząb",
+  "Hawk Exarch": "Egzarcha Jastrzębi",
+  "Scorpion": "Skorpion",
+  "Dark Reaper": "Mroczny Żniwiarz",
+  "Reaper Exarch": "Egzarcha Żniwiarzy",
+  "Reaper Exarch Cannon": "Egzarcha Żniwiarzy z Działkiem",
+  "Fire Dragon": "Ognisty Smok",
+  "Jetbike": "Ścigacz",
+  "Wraithlord Dcannon": "Upiorny Lord z Działem D",
+  "War Walker Lance": "Wojenna Maszyna Krocząca z Lancą",
+  "Wave Serpent Lance": "Falowy Wąż z Lancą",
+  "Autarch Catapult": "Autarcha z Katapultą",
+  "Autarch Fusion": "Autarcha z Bronią Fuzyjną",
+  "Avatar": "Awatar",
+  "Headquarters": "Kwatera Główna",
+  "Aspect Portal 2": "Portal Aspektu 2",
+  "Support Portal 2": "Portal Wsparcia 2",
+  "Listening Post": "Posterunek Nasłuchowy",
+  "Listening Post 2": "Posterunek Nasłuchowy 2",
+  "Listening Post 3": "Posterunek Nasłuchowy 3",
+  "Generator": "Generator",
+  "Platform": "Platforma",
+  "Platform Lance": "Platforma z Lancą",
+  "Platform Heavy": "Ciężka Platforma"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>Ma Działko Shurikenowe</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "Portal Pajęczego Traktu"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "Węzeł Pajęczego Traktu"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "Kapliczka Nasłuchowa I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Gwiezdne Działo</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "Kapliczka Nasłuchowa II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Jasną Lancę</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "Kapliczka Nasłuchowa III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "Portal Aspektu"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "Portal Aspektu"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "Portal Wsparcia"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "Portal Wsparcia"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "Portal Vaula"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "Portal Vaula"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "Wrota Pajęczego Traktu"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "Kapliczka Dusz"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "Ciężka Platforma z Jasną Lancą"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "Ciężka Platforma z Jasną Lancą"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "Platforma Shurikenowa"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "Platforma Shurikenowa"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "Wymaga ulepszonej konstrukcji: Portal Vaula"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "Zbuduj Portal Aspektu"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "Zbuduj Portal Wsparcia"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "Zbuduj Portal Vaula"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "Zbuduj, aby produkować elitę światostatku"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "Zbuduj Wrota Pajęczego Traktu"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "Zbuduj Kapliczkę Dusz"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "Dostępne badania: Portal Aspektu"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "Dostępne badania: Portal Aspektu"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "Dostępne badania: Portal Wsparcia"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "Dostępne badania: Portal Wsparcia"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "Dostępne badania: Portal Vaula"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "Dostępne badania: Portal Vaula"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "Dostępne badania: Kapliczka Dusz"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "Dostępne ulepszenie: Portal Aspektu"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "Dostępne ulepszenie: Portal Wsparcia"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "Dostępne ulepszenie: Portal Vaula"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "Zwiększa obrażenia zadawane przez jednostki z Portali Vaula."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "Zwiększa obrażenia w walce wręcz zadawane przez Szwadrony Ścigaczy."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "Znacznie skraca czas produkcji Upiornej Gwardii, także w rezerwach."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "Zwiększa liczbę PD zdobywanych przez jednostki z Portali Vaula."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "Bohaterowie Światostatku"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "Skraca czas produkcji jednostek z Portalu Aspektu."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "Zwiększa maksymalną pojemność Wrót Pajęczego Traktu."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "Skraca czas rozmieszczania jednostek z rezerw i Wrót Pajęczego Traktu.\n\nUsuwa dodatkowy czas rozmieszczania konstrukcji poza zasięgiem Węzła Pajęczego Traktu."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "Zwiększa pancerz następujących jednostek:\n• <indent=3%>Zwiadowcy</indent>\n• <indent=3%>Strażnicy Obrońcy</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "Zwiększa prawdopodobieństwo rzutu obronnego na niezniszczalność następujących jednostek:\n• <indent=3%>Upiorny Lord</indent>\n• <indent=3%>Sokół i Ognisty Pryzmat</indent>\n• <indent=3%>Falowy Wąż</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "Zwiększa maksymalną liczbę PZ następujących jednostek:\n• <indent=3%>Zwiadowcy</indent>\n• <indent=3%>Mroczni Żniwiarze</indent>\n• <indent=3%>Wojenna Maszyna Krocząca</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "Zwiększa maksymalną liczbę PZ Kapliczek Nasłuchowych i pojazdów."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "Wszystkie jednostki z Portalu Aspektu i Portali Vaula zaczynają z biegłością bojową na poziomie 1.\n\nNie dotyczy następujących konstrukcji:\n• <indent=3%>Upiorny Lord</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "Wszystkie jednostki z Portali Wsparcia zaczynają z biegłością bojową na poziomie 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "Zwiększa maksymalną liczbę PZ następujących jednostek:\n• <indent=3%>Wojenna Maszyna Krocząca</indent>\n• <indent=3%>Upiorny Lord</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "Podniebny Skok"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Przeciążenie Fuzyjne"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "Przeciążenie Fuzyjne"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "Wojna Umysłów"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "Wyrzutnia Rakiet"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "Przeciążenie Gwiezdnego Działa"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "Zwiększa ilość zdobywanej mocy psionicznej."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "Macierz Komunikacyjna Zwiadowców"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Przeciążenie Fuzyjne"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "Wyrzutnia Rakiet"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "Zwiększa obrażenia zadawane przez wszystkie jednostki Eldarów i zmniejsza odnoszone przez nie obrażenia."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "Zwiększa ilość zdobywanej mocy psionicznej i wszystkie obrażenia zadawane przez wszystkie jednostki."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "Karabin Fuzyjny: Przeciążenie"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "Karabin Fuzyjny: Przeciążenie"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>Wystrzel skupiony promień we wrogi cel</indent>\n• <indent=3%>Ignoruje osłony</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "Strzał Żniwiarza"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "Wyrzutnia Rakiet"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "Przeciążenie Gwiezdnego Działa"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "Nocne Skrzydło bombarduje wybraną lokalizację, zadając obrażenia wszystkim obiektom w zasięgu."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "Rozmieść Upiorną Gwardię w wybranej lokalizacji."
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "Jednostki zdobywają PD w walce. Biegłość bojową uzyskują po przekroczeniu określonych progów PD.\n\nKażdy poziom biegłości bojowej zwiększa maksymalną liczbę PZ jednostki.\n\nKażdy poziom biegłości bojowej zwiększa także obrażenia zadawane przez jednostki Eldarów."
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "Biegłość bojowa Eldarów"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "Wyjące Banshee"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "Wyjące Banshee"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "Atakujące Skorpiony"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "Czarownik"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "Arcyprorok"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "Upiorny Lord"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "Upiorny Lord"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>Ma Działko Shurikenowe</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "Portal Pajęczego Traktu"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "Mroczni Żniwiarze"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "Mroczni Żniwiarze"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "Ogniste Smoki"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "Sokół"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "Ognisty Pryzmat"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "Zwiadowcy"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "Strażnicy Obrońcy"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "Strażnicy Obrońcy"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "Wojenna Maszyna Krocząca"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "Wojenna Maszyna Krocząca"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "Szwadron Ścigaczy"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "Autarcha"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "Falowy Wąż"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "Falowy Wąż"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "Awatar Khaine'a"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "Awatar Khaine'a"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "Awatar Khaine'a"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "Upiorna Gwardia"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Fuzyjne</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>Ulepsza wyposażenie jednostki</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Podniebny Skok</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Fuzyjne</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "Wojna Umysłów"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "Ulepsza zdolność <b>Wojna Umysłów</b> do wersji <b>Nieziemska Błyskawica</b>. Zwiększa obszar działania."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Wyrzutnia Rakiet"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wyrzutnia Rakiet</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Gwiezdnego Działa</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "Zwiększa ilość zdobywanej mocy psionicznej."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "Macierz Komunikacyjna Zwiadowców"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Fuzyjne</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Wyrzutnia Rakiet"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "Kapliczka Nasłuchowa I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "Kapliczka Nasłuchowa II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "Kapliczka Nasłuchowa III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>Wystrzel skupiony promień we wrogi cel</indent>\n• <indent=3%>Ignoruje osłony</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "Zwiększa ilość zdobywanej mocy psionicznej i wszystkie obrażenia zadawane przez wszystkie jednostki."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Strzał Żniwiarza</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Karabin Fuzyjny: Przeciążenie</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "Odblokowuje Mrocznych Żniwiarzy, Wojenne Maszyny Kroczące i dodatkowe badania."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "Odblokowuje Sokoły, Falowe Węże i dodatkowe badania."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "Odblokowuje Upiorną Gwardię, Upiornych Lordów i dodatkowe badania."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Wyrzutnia Rakiet"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Gwiezdnego Działa</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "Przeciążenie Gwiezdnego Działa"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "Działko Shurikenowe/Miecz Wspomagany"
+  ]
+ }
+}

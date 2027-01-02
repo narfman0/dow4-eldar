@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "Эльдары",
+  "Farseer": "Провидец",
+  "Seer of the craftworld, reading the skein of fate.": "Пророк мира-корабля, читающий пряжу судьбы.",
+  "Autarch": "Автарх",
+  "Master of every path of war, striking from the webway.": "Мастер всех путей войны, наносящий удар из Паутины.",
+  "Warlock": "Чернокнижник",
+  "Battle seer who walks beside the Guardians.": "Боевой псайкер, идущий рядом со стражами.",
+  "Avatar of Khaine": "Аватар Кхейна",
+  "The Bloody-Handed God made manifest in burning iron.": "Кроваворукий бог, воплощенный в пылающем железе.",
+  "Phoenix Lord": "Лорд-феникс",
+  "First and greatest of her Aspect, a legend that walks again.": "Первая и величайшая в своем Аспекте, вновь ожившая легенда.",
+  "Psychic Might": "Психическая мощь",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Со временем накапливается провидцами; святилища душ и врата Паутины ускоряют этот процесс.",
+  "Short-Range Infantry": "Пехота ближнего действия",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Быстро передвигается.</indent>",
+  "Plasma Grenades": "Плазменные гранаты",
+  "Mark Target": "Отметить цель",
+  "Redeployment Time": "Время повторного развертывания",
+  "Commander": "Командир",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка Д-пушки</b></indent>",
+  "Fleet of Foot": "Быстроногость",
+  "Moves much faster for a duration.": "На время значительно увеличивает скорость передвижения.",
+  "Banshee Howl": "Вой баньши",
+  "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
+  "Missile Salvo": "Ракетный залп",
+  "Increases attack speed for a duration.": "На время увеличивает скорость атаки.",
+  "Hollow Armour": "Пустые доспехи",
+  "Takes less damage for a duration.": "На время снижает получаемый урон.",
+  "Run Them Down": "Настичь бегущих",
+  "Deals more damage to retreating enemies.": "Увеличивает урон, наносимый отступающим врагам.",
+  "Crushing Stride": "Сокрушительная поступь",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Hit and Run": "Бей и беги",
+  "Moves much faster and takes less damage for a duration.": "На время значительно увеличивает скорость передвижения и снижает получаемый урон.",
+  "Holo-fields": "Голополя",
+  "Living Legend": "Живая легенда",
+  "Eldar nearby deal more damage and move faster.": "Эльдары поблизости наносят больше урона и быстрее передвигаются.",
+  "Serpent Shield": "Щит змея",
+  "Guide": "Наведение",
+  "Units in range attack faster for a duration.": "Боевые единицы в области действия на время атакуют быстрее.",
+  "Skyleap": "Прыжок в небеса",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Прыгает в указанное место, игнорируя препятствия и нанося урон по области при приземлении. Сначала отсоединяется от боевой единицы.",
+  "Destructor": "Разрушитель",
+  "Launch psychic fire at target location, dealing area damage.": "Выпускает психическое пламя в указанное место, нанося урон по области.",
+  "Khaine's Onslaught": "Натиск Кхейна",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног. Сначала отсоединяется от боевой единицы.",
+  "Burning Aura": "Пылающая аура",
+  "Enemies close to the Commander take damage and lose Armour.": "Враги рядом с командиром получают урон и теряют броню.",
+  "Missile Launcher": "Ракетная установка",
+  "Launch missiles at target enemy, dealing area damage.": "Выпускает в указанного врага ракеты, нанося урон по области.",
+  "Increases damage dealt by units in range for a duration.": "На время увеличивает урон, наносимый боевыми единицами в области действия.",
+  "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
+  "Wraithbone Mending": "Сращивание призрачной кости",
+  "Guiding Runes": "Направляющие руны",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "На указанное место обрушивается буря психических молний, которая в течение некоторого времени наносит большой урон всем целям в области поражения.",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Превращает боевую единицу в пикирующих ястребов.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжок в небеса</b></indent>",
+  "Missile Infantry": "Ракетная пехота",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Хорошо показывают себя на большой дальности.</indent>\n• <indent=3%>Стреляет залпами.</indent>\n• <indent=3%>Не могут вести огонь во время движения.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Невидимость на расстоянии.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Смертельно опасен для бегущих врагов.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Вой ослабляет врагов.</indent>\n• <indent=3%>Могут стать ястребами.</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Очень эффективен против всех целей.</indent>\n• <indent=3%>Может поднимать щит.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Использует ракеты.</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Неудержим в ближнем бою.</indent>\n• <indent=3%>Усиливает эльдаров поблизости.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "Wraithguard Awakening": "Пробуждение призрачной стражи",
+  "D-Cannon Overcharge": "Перегрузка Д-пушки",
+  "Master Strategist": "Мастер стратегии",
+  "Fusion Overcharge": "Термоядерная перегрузка",
+  "Autarch's Command": "Приказ автарха",
+  "Starcannon Overcharge": "Перегрузка звездной пушки",
+  "Missile Launchers": "Ракетные установки",
+  "Veiled Command": "Скрытое командование",
+  "Khaine's Presence": "Присутствие Кхейна",
+  "Khaine's Presence: Molten Hide": "Присутствие Кхейна: Расплавленная кожа",
+  "Reaper Shot": "Выстрел жнеца",
+  "Plasma Charge": "Плазменный заряд",
+  "Spear of Khaine": "Копье Кхейна",
+  "Exarch: Chainsabre and Fusion Pistol": "Экзарх: Цепная сабля и термоядерный пистолет",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "Экзарх ястребов: Цепная сабля и термоядерный пистолет",
+  "Exarch: Shuriken Cannon": "Экзарх: Сюрикенная пушка",
+  "Reaper Shot: Honed": "Выстрел жнеца: Отточенный",
+  "Fusion Gun: Overcharge": "Термоядерное ружье: Перегрузка",
+  "Seer Staff": "Посох провидца",
+  "Jinx": "Сглаз",
+  "Seer's Guidance: Fury": "Наставление провидца: Ярость",
+  "Warlock's Escort": "Эскорт чернокнижника",
+  "Runes of Life": "Руны жизни",
+  "Long-range Catapults": "Дальнобойные катапульты",
+  "Reaper Launcher": "Ракетная установка жнеца",
+  "Seer's Guidance": "Наставление провидца",
+  "Healing Stones": "Исцеляющие камни",
+  "Eldritch Lightning": "Мистическая молния",
+  "Witchblade": "Ведьмин клинок",
+  "Molten Iron Skin": "Кожа из расплавленного железа",
+  "Avenger Catapult": "Катапульта мстителя",
+  "Fusion Gun": "Термоядерное ружье",
+  "Protect": "Защита",
+  "Embolden": "Ободрение",
+  "Molten Body": "Расплавленное тело",
+  "Exarch: Executioner and Fusion Pistol": "Экзарх: Клинок-палач и термоядерный пистолет",
+  "Hawk Exarch: Executioner and Fusion Pistol": "Экзарх ястребов: Клинок-палач и термоядерный пистолет",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "Экзарх ястребов: Силовой клинок и термоядерный пистолет",
+  "Wailing Doom": "Стенающий рок",
+  "Blade of Khaine": "Клинок Кхейна",
+  "Searing Flames": "Опаляющее пламя",
+  "Dread of Khaine": "Ужас Кхейна",
+  "Exarch: Power Blade and Flame Pistol": "Экзарх: Силовой клинок и огненный пистолет",
+  "Hawk Exarch: Power Blade and Flame Pistol": "Экзарх ястребов: Силовой клинок и огненный пистолет",
+  "Avenger Catapults": "Катапульты мстителей",
+  "Shuriken Cannon": "Сюрикенная пушка",
+  "D-Cannon": "Д-пушка",
+  "Twin Bright Lances": "Спаренные сияющие копья",
+  "Mind War": "Война разумов",
+  "Quicken": "Ускорение",
+  "Axe of Khaine": "Топор Кхейна",
+  "Khaine's Wrath": "Гнев Кхейна",
+  "Bloody-Handed": "Кроваворукий",
+  "Iron and Blood": "Железо и кровь",
+  "Empower": "Усиление",
+  "Brightlance Platform": "Платформа с сияющим копьем",
+  "Exarch: Executioner and Shuriken Pistol": "Экзарх: Клинок-палач и сюрикенный пистолет",
+  "Exarch: Power Blade and Shuriken Pistol": "Экзарх: Силовой клинок и сюрикенный пистолет",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "Экзарх ястребов: Клинок-палач и сюрикенный пистолет",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "Экзарх ястребов: Силовой клинок и сюрикенный пистолет",
+  "Leader: Executioner and Fusion Pistol": "Предводитель: Клинок-палач и термоядерный пистолет",
+  "Heavy Wraithcannon": "Тяжелая призрачная пушка",
+  "Bright Lance": "Сияющее копье",
+  "Aspect Armour": "Броня Аспектов",
+  "Flamers": "Огнемёты",
+  "Leader: Power Blade and Flame Pistol": "Предводитель: Силовой клинок и огненный пистолет",
+  "Twin Starcannons": "Спаренные звездные пушки",
+  "Webway Reinforcement": "Укрепление Паутины",
+  "Dragon's Breath Flamer": "Огнемёт «Дыхание дракона»",
+  "Defiant Spirit": "Непокорный дух",
+  "Platform Shielding I": "Экранирование платформ I",
+  "Platform Shielding II": "Экранирование платформ II",
+  "Shrine Wards I": "Обереги святилища I",
+  "Shrine Wards II": "Обереги святилища II",
+  "Shrine Wards III": "Обереги святилища III",
+  "Veteran Pilots": "Пилоты-ветераны",
+  "Psychic Storm": "Психический шторм",
+  "Dark Reapers Reinforcements": "Подкрепление: темные жнецы",
+  "Wraithguard from the Webway": "Призрачная стража из Паутины",
+  "Call the Swooping Hawks": "Призвать пикирующих ястребов",
+  "Plasma Grenade Launchers": "Плазменные гранатометы",
+  "Firepikes": "Огненные пики",
+  "Shrine Bastion": "Бастион святилища",
+  "Shrine Stronghold": "Твердыня святилища",
+  "Psychic Scream": "Психический крик",
+  "Wraithbone Reinforcement": "Укрепление призрачной костью",
+  "Mesh Armour I": "Сетчатая броня I",
+  "Mesh Armour II": "Сетчатая броня II",
+  "Mesh Armour III": "Сетчатая броня III",
+  "Laser Lances": "Лазерные копья",
+  "Doom": "Рок",
+  "Shadow Cloak": "Теневой плащ",
+  "Aspect Mastery": "Мастерство Аспекта",
+  "Aspect Mastery II": "Мастерство Аспекта II",
+  "Aspect Mastery III": "Мастерство Аспекта III",
+  "Ancestral Memory": "Память предков",
+  "Aspect Portal Attunement": "Настройка портала Аспектов",
+  "Aspect Mesh": "Сетчатая броня Аспектов",
+  "Runes of Battle": "Руны битвы",
+  "Eldritch Storm": "Мистическая буря",
+  "Runes of Warding": "Руны защиты",
+  "Jetbike Squadron Reinforcements": "Подкрепление: эскадрон гравициклов",
+  "D-Scythes": "Д-косы",
+  "Greater Aspect Portal": "Большой портал Аспектов",
+  "Greater Support Portal": "Большой портал поддержки",
+  "Greater Vaul Portal": "Большой портал Ваула",
+  "Webway Gate Capacity": "Вместимость врат Паутины",
+  "Webway Portal": "Портал Паутины",
+  "Nightwing Strike": "Удар «Ночного крыла»",
+  "Farsight": "Дальновидение",
+  "Starshot Missiles": "Ракеты «Звездный выстрел»",
+  "Fire Prism": "«Огненная призма»",
+  "Fortune": "Удача",
+  "Twin Shuriken Cannons": "Спаренные сюрикенные пушки",
+  "Webway Portal Wards": "Обереги портала Паутины",
+  "Cameleoline Cloaks": "Камелеолиновые плащи",
+  "Paths of War": "Пути войны",
+  "Wraithbone Lattice": "Решетка из призрачной кости",
+  "Falcon": "«Сокол»",
+  "Prism Cannon": "Призматическая пушка",
+  "Webway Portal Weapons": "Вооружение портала Паутины",
+  "Falcon Holo-fields I": "Голополя «Сокола» I",
+  "Falcon Holo-fields II": "Голополя «Сокола» II",
+  "Path of the Warrior": "Путь Воина",
+  "Scatter Laser": "Рассеивающий лазер",
+  "Battle Focus": "Боевая концентрация",
+  "Spirit Stones": "Камни духа",
+  "Pathfinder Wards": "Обереги следопытов",
+  "Pathfinder Wards II": "Обереги следопытов II",
+  "Wraithbone Plating I": "Обшивка из призрачной кости I",
+  "Wraithbone Plating II": "Обшивка из призрачной кости II",
+  "Wraithlord": "Призрачный лорд",
+  "Plasma Output I": "Выработка плазмы I",
+  "Plasma Output II": "Выработка плазмы II",
+  "Plasma Output III": "Выработка плазмы III",
+  "Webway Reserves": "Резервы Паутины",
+  "Howling Banshees": "Воющие баньши",
+  "Swooping Hawks": "Пикирующие ястребы",
+  "Soul Shrine": "Святилище душ",
+  "Plasma Generator": "Плазменный генератор",
+  "War Shout": "Боевой возглас",
+  "Restorative Runes": "Восстанавливающие руны",
+  "Swift Claim": "Быстрый захват",
+  "Swift Claim II": "Быстрый захват II",
+  "Plasma Conduits I": "Плазменные каналы I",
+  "Plasma Conduits II": "Плазменные каналы II",
+  "Plasma Conduits III": "Плазменные каналы III",
+  "Swift Reserves": "Быстрые резервы",
+  "Wave Serpent": "«Волновой змей»",
+  "Listening Shrine": "Святилище прослушивания",
+  "Guardian Defenders": "Стражи-защитники",
+  "Webway Gate": "Врата Паутины",
+  "Striking Scorpions": "Жалящие скорпионы",
+  "Dark Reapers": "Темные жнецы",
+  "Wraithguard": "Призрачная стража",
+  "Aspect Portal": "Портал Аспектов",
+  "Support Portal": "Портал поддержки",
+  "Vaul Portal": "Портал Ваула",
+  "Shuriken Platform": "Сюрикенная платформа",
+  "Heavy Brightlance Platform": "Тяжелая платформа с сияющим копьем",
+  "Phoenix Charge": "Натиск феникса",
+  "Warrior Focus": "Концентрация воина",
+  "Rangers": "Рейнджеры",
+  "Storm Guardians": "Штурмовые стражи",
+  "Jetbike Squadron": "Эскадрон гравициклов",
+  "War Walker": "Боевой шагоход",
+  "Power Node": "Энергетический узел",
+  "Exarchs": "Экзархи",
+  "Fire Dragons": "Огненные драконы",
+  "Webway Assembly": "Комплекс Паутины",
+  "Ulthwe": "Ультве",
+  "Alaitoc": "Алайток",
+  "Ava-Nile": "Ава-Ниль",
+  "Biel-Tan": "Биель-Тан",
+  "Il-Kaithe": "Иль-Кайт",
+  "Iyanden": "Иянден",
+  "Menaan": "Менаан",
+  "Saim-Hann": "Саим-Ханн",
+  "Ranger": "Рейнджер",
+  "Guardian": "Страж",
+  "Storm Guardian": "Штурмовой страж",
+  "Banshee": "Баньши",
+  "Banshee Exarch": "Экзарх баньши",
+  "Swooping Hawk": "Пикирующий ястреб",
+  "Hawk Exarch": "Экзарх ястребов",
+  "Scorpion": "Скорпион",
+  "Dark Reaper": "Темный жнец",
+  "Reaper Exarch": "Экзарх жнецов",
+  "Reaper Exarch Cannon": "Экзарх жнецов с пушкой",
+  "Fire Dragon": "Огненный дракон",
+  "Jetbike": "Гравицикл",
+  "Wraithlord Dcannon": "Призрачный лорд с Д-пушкой",
+  "War Walker Lance": "Боевой шагоход с копьем",
+  "Wave Serpent Lance": "«Волновой змей» с копьем",
+  "Autarch Catapult": "Автарх с катапультой",
+  "Autarch Fusion": "Автарх с термоядерным ружьем",
+  "Avatar": "Аватар",
+  "Headquarters": "Штаб",
+  "Aspect Portal 2": "Портал Аспектов 2",
+  "Support Portal 2": "Портал поддержки 2",
+  "Listening Post": "Пост прослушивания",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Generator": "Генератор",
+  "Platform": "Платформа",
+  "Platform Lance": "Платформа с копьем",
+  "Platform Heavy": "Тяжелая платформа"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>Имеет сюрикенную пушку.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "Портал Паутины"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "Комплекс Паутины"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "Святилище прослушивания I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет звездную пушку.</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "Святилище прослушивания II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет сияющее копье.</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "Святилище прослушивания III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "Портал Аспектов"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "Портал Аспектов"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "Портал поддержки"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "Портал поддержки"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "Портал Ваула"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "Портал Ваула"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "Врата Паутины"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "Святилище душ"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "Тяжелая платформа с сияющим копьем"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "Тяжелая платформа с сияющим копьем"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "Сюрикенная платформа"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "Сюрикенная платформа"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "Требуется улучшенное строение: Портал Ваула"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "Постройте портал Аспектов"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "Постройте портал поддержки"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "Постройте портал Ваула"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "Здесь можно производить элиту мира-корабля"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "Постройте врата Паутины"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "Постройте святилище душ"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "Доступно исследование: Портал Аспектов"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "Доступно исследование: Портал Аспектов"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "Доступно исследование: Портал поддержки"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "Доступно исследование: Портал поддержки"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "Доступно исследование: Портал Ваула"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "Доступно исследование: Портал Ваула"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "Доступно исследование: Святилище душ"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "Доступно улучшение: Портал Аспектов"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "Доступно улучшение: Портал поддержки"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "Доступно улучшение: Портал Ваула"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "Увеличивает урон, наносимый боевыми единицами из порталов Ваула."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "Увеличивает урон, наносимый эскадронами гравициклов в ближнем бою."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "Значительно сокращает время производства призрачной стражи, в том числе в резерве."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "Увеличивает количество опыта, получаемого боевыми единицами из порталов Ваула."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "Герои мира-корабля"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "Сокращает время производства боевых единиц из портала Аспектов."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "Увеличивает максимальную вместимость врат Паутины."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "Сокращает время развертывания боевых единиц из резерва и врат Паутины.\n\nОтменяет дополнительное время развертывания строений за пределами области действия комплекса Паутины."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Рейнджеры</indent>\n• <indent=3%>Стражи-защитники</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Призрачный лорд</indent>\n• <indent=3%>«Сокол» и «Огненная призма»</indent>\n• <indent=3%>«Волновой змей»</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Рейнджеры</indent>\n• <indent=3%>Темные жнецы</indent>\n• <indent=3%>Боевой шагоход</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "Увеличивает максимальное здоровье святилищ прослушивания и техники."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "Все боевые единицы из портала Аспектов и порталов Ваула начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Призрачный лорд</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "Все боевые единицы из порталов поддержки начинают с 1 уровнем ветеранства."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Боевой шагоход</indent>\n• <indent=3%>Призрачный лорд</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "Прыжок в небеса"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Термоядерная перегрузка"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "Термоядерная перегрузка"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "Война разумов"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "Ракетная установка"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "Перегрузка звездной пушки"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "Увеличивает поступление психической мощи."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "Комплекс связи рейнджеров"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Термоядерная перегрузка"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "Ракетная установка"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "Увеличивает наносимый и снижает получаемый урон всех боевых единиц эльдаров."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "Увеличивает поступление психической мощи и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "Термоядерное ружье: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "Термоядерное ружье: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>Выпускает сфокусированный луч в указанного врага.</indent>\n• <indent=3%>Игнорирует укрытия.</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "Выстрел жнеца"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "Ракетная установка"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "Перегрузка звездной пушки"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "«Ночное крыло» бомбит указанное место, нанося урон всем целям в области поражения."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "Телепортирует в указанное место призрачную стражу."
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "Боевые единицы получают опыт в бою. Ветеранство присваивается при достижении определенного количества опыта.\n\nКаждый уровень ветеранства увеличивает максимальное здоровье боевой единицы.\n\nКаждый уровень ветеранства также увеличивает урон, наносимый боевыми единицами эльдаров."
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "Ветеранство эльдаров"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "Воющие баньши"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "Воющие баньши"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "Жалящие скорпионы"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "Чернокнижник"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "Провидец"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "Призрачный лорд"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "Призрачный лорд"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>Имеет сюрикенную пушку.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "Портал Паутины"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "Темные жнецы"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "Темные жнецы"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "Огненные драконы"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "«Сокол»"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "«Огненная призма»"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "Рейнджеры"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "Стражи-защитники"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "Стражи-защитники"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "Боевой шагоход"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "Боевой шагоход"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "Эскадрон гравициклов"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "Автарх"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "«Волновой змей»"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "«Волновой змей»"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "Аватар Кхейна"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "Аватар Кхейна"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "Аватар Кхейна"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "Призрачная стража"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Термоядерная перегрузка</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>Улучшает экипировку боевой единицы.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжок в небеса</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Термоядерная перегрузка</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "Война разумов"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "Улучшает способность <b>«Война разумов»</b> до <b>«Мистическая молния»</b>. Увеличивает область действия."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Ракетная установка"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Ракетная установка</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка звездной пушки</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "Увеличивает поступление психической мощи."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "Комплекс связи рейнджеров"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Термоядерная перегрузка</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Ракетная установка"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "Святилище прослушивания I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "Святилище прослушивания II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "Святилище прослушивания III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>Выпускает сфокусированный луч в указанного врага.</indent>\n• <indent=3%>Игнорирует укрытия.</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "Увеличивает поступление психической мощи и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Выстрел жнеца</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Термоядерное ружье: Перегрузка</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "Открывает темных жнецов, боевые шагоходы и дополнительные исследования."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "Открывает «Соколов», «Волновых змеев» и дополнительные исследования."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "Открывает призрачную стражу, призрачных лордов и дополнительные исследования."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Ракетная установка"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка звездной пушки</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "Перегрузка звездной пушки"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "Сюрикенная пушка и силовой меч"
+  ]
+ }
+}

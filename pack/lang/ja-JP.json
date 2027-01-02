@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "エルダー",
+  "Farseer": "ファーシーア",
+  "Seer of the craftworld, reading the skein of fate.": "運命の綾を読み解く、クラフトワールドの予見者",
+  "Autarch": "アウタルク",
+  "Master of every path of war, striking from the webway.": "あらゆる戦の道を極め、ウェブウェイから襲いかかる",
+  "Warlock": "ウォーロック",
+  "Battle seer who walks beside the Guardians.": "ガーディアンとともに歩む戦の予見者",
+  "Avatar of Khaine": "カインのアヴァター",
+  "The Bloody-Handed God made manifest in burning iron.": "灼熱の鉄に顕現せし、血塗れの手の神",
+  "Phoenix Lord": "フェニックスロード",
+  "First and greatest of her Aspect, a legend that walks again.": "自らのアスペクトの始祖にして至高。再び歩み出した伝説",
+  "Psychic Might": "サイキックの力",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "予見者たちが時とともに集める力。魂の祭殿とウェブウェイ・ゲートがそれを早める",
+  "Short-Range Infantry": "近距離歩兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>移動が速い</indent>",
+  "Plasma Grenades": "プラズマグレネード",
+  "Mark Target": "標的指示",
+  "Redeployment Time": "再配置時間",
+  "Commander": "司令官",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>D-キャノン・オーバーチャージ</b></indent>",
+  "Fleet of Foot": "俊足",
+  "Moves much faster for a duration.": "一定時間、移動速度が大幅に上がる",
+  "Banshee Howl": "バンシーの叫び",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Missile Salvo": "ミサイル一斉発射",
+  "Increases attack speed for a duration.": "一定時間、攻撃速度が上がる",
+  "Hollow Armour": "虚ろなる鎧",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Run Them Down": "追い討ち",
+  "Deals more damage to retreating enemies.": "退却中の敵への与ダメージが増加する",
+  "Crushing Stride": "踏み砕く歩み",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Hit and Run": "一撃離脱",
+  "Moves much faster and takes less damage for a duration.": "一定時間、移動速度が大幅に上がり、被ダメージが減少する",
+  "Holo-fields": "ホロフィールド",
+  "Living Legend": "生ける伝説",
+  "Eldar nearby deal more damage and move faster.": "周囲のエルダーの与ダメージが増加し、移動速度が上がる",
+  "Serpent Shield": "サーペントシールド",
+  "Guide": "導き",
+  "Units in range attack faster for a duration.": "一定時間、範囲内のユニットの攻撃速度が上がる",
+  "Skyleap": "天への跳躍",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "障害物を無視して指定位置に跳躍し、着地時に範囲ダメージを与える。使用時に合流ユニットは離脱する",
+  "Destructor": "デストラクター",
+  "Launch psychic fire at target location, dealing area damage.": "指定位置にサイキックの炎を放ち、範囲ダメージを与える",
+  "Khaine's Onslaught": "カインの猛攻",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる。使用時に合流ユニットは離脱する",
+  "Burning Aura": "燃え盛るオーラ",
+  "Enemies close to the Commander take damage and lose Armour.": "司令官の周囲の敵がダメージを受け、アーマーが減少する",
+  "Missile Launcher": "ミサイルランチャー",
+  "Launch missiles at target enemy, dealing area damage.": "対象の敵にミサイルを発射し、範囲ダメージを与える",
+  "Increases damage dealt by units in range for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
+  "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
+  "Wraithbone Mending": "レイスボーンの修復",
+  "Guiding Runes": "導きのルーン",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "一定時間、指定位置にサイキックの稲妻の嵐を巻き起こし、範囲内のすべてに強力な範囲ダメージを与える",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>ユニットがスウーピング・ホークに変わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>天への跳躍</b></indent>",
+  "Missile Infantry": "ミサイル歩兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>一斉射撃を行う</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>遠くからは見えない</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>逃げる敵に強い</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>叫びで敵を弱体化させる</indent>\n• <indent=3%>ホークに変更可能</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>すべての対象にきわめて有効</indent>\n• <indent=3%>シールドを展開可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>ミサイルを発射可能</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲のエルダーを強化する</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "Wraithguard Awakening": "レイスガードの目覚め",
+  "D-Cannon Overcharge": "D-キャノン・オーバーチャージ",
+  "Master Strategist": "戦略の達人",
+  "Fusion Overcharge": "フュージョン・オーバーチャージ",
+  "Autarch's Command": "アウタルクの号令",
+  "Starcannon Overcharge": "スターキャノン・オーバーチャージ",
+  "Missile Launchers": "ミサイルランチャー",
+  "Veiled Command": "帳に隠れし指揮",
+  "Khaine's Presence": "カインの威容",
+  "Khaine's Presence: Molten Hide": "カインの威容：溶融の外皮",
+  "Reaper Shot": "リーパーの一射",
+  "Plasma Charge": "プラズマチャージ",
+  "Spear of Khaine": "カインの槍",
+  "Exarch: Chainsabre and Fusion Pistol": "エクサーク：チェーンセイバー/フュージョンピストル",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "エクサーク：チェーンセイバー/フュージョンピストル",
+  "Exarch: Shuriken Cannon": "エクサーク：シュリケンキャノン",
+  "Reaper Shot: Honed": "リーパーの一射：研ぎ澄まし",
+  "Fusion Gun: Overcharge": "フュージョンガン：オーバーチャージ",
+  "Seer Staff": "予見者の杖",
+  "Jinx": "不運",
+  "Seer's Guidance: Fury": "予見者の導き：フューリー",
+  "Warlock's Escort": "ウォーロックの護衛隊",
+  "Runes of Life": "生命のルーン",
+  "Long-range Catapults": "長射程カタパルト",
+  "Reaper Launcher": "リーパーランチャー",
+  "Seer's Guidance": "予見者の導き",
+  "Healing Stones": "癒やしの石",
+  "Eldritch Lightning": "エルドリッチ・ライトニング",
+  "Witchblade": "ウィッチブレイド",
+  "Molten Iron Skin": "溶鉄の肌",
+  "Avenger Catapult": "アヴェンジャー・カタパルト",
+  "Fusion Gun": "フュージョンガン",
+  "Protect": "守護",
+  "Embolden": "鼓舞",
+  "Molten Body": "溶融の肉体",
+  "Exarch: Executioner and Fusion Pistol": "エクサーク：処刑刀/フュージョンピストル",
+  "Hawk Exarch: Executioner and Fusion Pistol": "エクサーク：処刑刀/フュージョンピストル",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "エクサーク：パワーブレイド/フュージョンピストル",
+  "Wailing Doom": "ウェイリング・ドゥーム",
+  "Blade of Khaine": "カインの剣",
+  "Searing Flames": "灼熱の炎",
+  "Dread of Khaine": "カインの戦慄",
+  "Exarch: Power Blade and Flame Pistol": "エクサーク：パワーブレイド/フレイムピストル",
+  "Hawk Exarch: Power Blade and Flame Pistol": "エクサーク：パワーブレイド/フレイムピストル",
+  "Avenger Catapults": "アヴェンジャー・カタパルト",
+  "Shuriken Cannon": "シュリケンキャノン",
+  "D-Cannon": "D-キャノン",
+  "Twin Bright Lances": "ツイン・ブライトランス",
+  "Mind War": "マインドウォー",
+  "Quicken": "加速",
+  "Axe of Khaine": "カインの斧",
+  "Khaine's Wrath": "カインの憤怒",
+  "Bloody-Handed": "血塗れの手",
+  "Iron and Blood": "鉄と血",
+  "Empower": "強化",
+  "Brightlance Platform": "ブライトランス・プラットフォーム",
+  "Exarch: Executioner and Shuriken Pistol": "エクサーク：処刑刀/シュリケンピストル",
+  "Exarch: Power Blade and Shuriken Pistol": "エクサーク：パワーブレイド/シュリケンピストル",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "エクサーク：処刑刀/シュリケンピストル",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "エクサーク：パワーブレイド/シュリケンピストル",
+  "Leader: Executioner and Fusion Pistol": "リーダー：処刑刀/フュージョンピストル",
+  "Heavy Wraithcannon": "ヘヴィ・レイスキャノン",
+  "Bright Lance": "ブライトランス",
+  "Aspect Armour": "アスペクト・アーマー",
+  "Flamers": "フレイマー",
+  "Leader: Power Blade and Flame Pistol": "リーダー：パワーブレイド/フレイムピストル",
+  "Twin Starcannons": "ツイン・スターキャノン",
+  "Webway Reinforcement": "ウェブウェイ増援",
+  "Dragon's Breath Flamer": "ドラゴンブレス・フレイマー",
+  "Defiant Spirit": "反骨の精神",
+  "Platform Shielding I": "プラットフォームのシールド I",
+  "Platform Shielding II": "プラットフォームのシールド II",
+  "Shrine Wards I": "祭殿の護り I",
+  "Shrine Wards II": "祭殿の護り II",
+  "Shrine Wards III": "祭殿の護り III",
+  "Veteran Pilots": "ベテラン操縦士",
+  "Psychic Storm": "サイキックストーム",
+  "Dark Reapers Reinforcements": "ダークリーパー増援部隊",
+  "Wraithguard from the Webway": "ウェブウェイより来たるレイスガード",
+  "Call the Swooping Hawks": "スウーピング・ホーク召喚",
+  "Plasma Grenade Launchers": "プラズマグレネードランチャー",
+  "Firepikes": "ファイアパイク",
+  "Shrine Bastion": "祭殿の防塁",
+  "Shrine Stronghold": "祭殿の砦",
+  "Psychic Scream": "サイキックの絶叫",
+  "Wraithbone Reinforcement": "レイスボーンの増強",
+  "Mesh Armour I": "メッシュアーマー I",
+  "Mesh Armour II": "メッシュアーマー II",
+  "Mesh Armour III": "メッシュアーマー III",
+  "Laser Lances": "レーザーランス",
+  "Doom": "破滅",
+  "Shadow Cloak": "影の外套",
+  "Aspect Mastery": "アスペクトの極致",
+  "Aspect Mastery II": "アスペクトの極致 II",
+  "Aspect Mastery III": "アスペクトの極致 III",
+  "Ancestral Memory": "先祖の記憶",
+  "Aspect Portal Attunement": "アスペクト・ポータルの同調",
+  "Aspect Mesh": "アスペクト・メッシュ",
+  "Runes of Battle": "戦のルーン",
+  "Eldritch Storm": "エルドリッチ・ストーム",
+  "Runes of Warding": "護りのルーン",
+  "Jetbike Squadron Reinforcements": "ジェットバイク戦隊増援部隊",
+  "D-Scythes": "D-サイス",
+  "Greater Aspect Portal": "アスペクト・ポータル（上級）",
+  "Greater Support Portal": "支援ポータル（上級）",
+  "Greater Vaul Portal": "ヴァール・ポータル（上級）",
+  "Webway Gate Capacity": "ウェブウェイ・ゲートの容量",
+  "Webway Portal": "ウェブウェイ・ポータル",
+  "Nightwing Strike": "ナイトウィング空爆",
+  "Farsight": "遠見",
+  "Starshot Missiles": "スターショット・ミサイル",
+  "Fire Prism": "ファイア・プリズム",
+  "Fortune": "幸運",
+  "Twin Shuriken Cannons": "ツイン・シュリケンキャノン",
+  "Webway Portal Wards": "ウェブウェイ・ポータルの護り",
+  "Cameleoline Cloaks": "カメレオリン・クローク",
+  "Paths of War": "戦の道",
+  "Wraithbone Lattice": "レイスボーン格子",
+  "Falcon": "ファルコン",
+  "Prism Cannon": "プリズムキャノン",
+  "Webway Portal Weapons": "ウェブウェイ・ポータルの武装",
+  "Falcon Holo-fields I": "ファルコンのホロフィールド I",
+  "Falcon Holo-fields II": "ファルコンのホロフィールド II",
+  "Path of the Warrior": "戦士の道",
+  "Scatter Laser": "スキャッターレーザー",
+  "Battle Focus": "戦闘集中",
+  "Spirit Stones": "魂の石",
+  "Pathfinder Wards": "パスファインダーの護り",
+  "Pathfinder Wards II": "パスファインダーの護り II",
+  "Wraithbone Plating I": "レイスボーンの装甲 I",
+  "Wraithbone Plating II": "レイスボーンの装甲 II",
+  "Wraithlord": "レイスロード",
+  "Plasma Output I": "プラズマ出力 I",
+  "Plasma Output II": "プラズマ出力 II",
+  "Plasma Output III": "プラズマ出力 III",
+  "Webway Reserves": "ウェブウェイ予備戦力",
+  "Howling Banshees": "ハウリング・バンシー",
+  "Swooping Hawks": "スウーピング・ホーク",
+  "Soul Shrine": "魂の祭殿",
+  "Plasma Generator": "プラズマ発電機",
+  "War Shout": "鬨の叫び",
+  "Restorative Runes": "回復のルーン",
+  "Swift Claim": "迅速確保",
+  "Swift Claim II": "迅速確保 II",
+  "Plasma Conduits I": "プラズマ導管 I",
+  "Plasma Conduits II": "プラズマ導管 II",
+  "Plasma Conduits III": "プラズマ導管 III",
+  "Swift Reserves": "迅速なる予備戦力",
+  "Wave Serpent": "ウェイヴ・サーペント",
+  "Listening Shrine": "監視の祭殿",
+  "Guardian Defenders": "ガーディアン・ディフェンダー",
+  "Webway Gate": "ウェブウェイ・ゲート",
+  "Striking Scorpions": "ストライキング・スコーピオン",
+  "Dark Reapers": "ダークリーパー",
+  "Wraithguard": "レイスガード",
+  "Aspect Portal": "アスペクト・ポータル",
+  "Support Portal": "支援ポータル",
+  "Vaul Portal": "ヴァール・ポータル",
+  "Shuriken Platform": "シュリケン・プラットフォーム",
+  "Heavy Brightlance Platform": "ヘヴィ・ブライトランス・プラットフォーム",
+  "Phoenix Charge": "フェニックスの突撃",
+  "Warrior Focus": "戦士の集中",
+  "Rangers": "レンジャー",
+  "Storm Guardians": "ストーム・ガーディアン",
+  "Jetbike Squadron": "ジェットバイク戦隊",
+  "War Walker": "ウォーウォーカー",
+  "Power Node": "電力ノード",
+  "Exarchs": "エクサーク",
+  "Fire Dragons": "ファイアドラゴン",
+  "Webway Assembly": "ウェブウェイ・アセンブリ",
+  "Ulthwe": "ウルスウェ",
+  "Alaitoc": "アライトク",
+  "Ava-Nile": "アヴァ＝ナイル",
+  "Biel-Tan": "ビエル＝タン",
+  "Il-Kaithe": "イル＝カイテ",
+  "Iyanden": "アイヤンデン",
+  "Menaan": "メナーン",
+  "Saim-Hann": "サイム＝ハン",
+  "Ranger": "レンジャー",
+  "Guardian": "ガーディアン",
+  "Storm Guardian": "ストーム・ガーディアン",
+  "Banshee": "バンシー",
+  "Banshee Exarch": "バンシー・エクサーク",
+  "Swooping Hawk": "スウーピング・ホーク",
+  "Hawk Exarch": "ホーク・エクサーク",
+  "Scorpion": "スコーピオン",
+  "Dark Reaper": "ダークリーパー",
+  "Reaper Exarch": "リーパー・エクサーク",
+  "Reaper Exarch Cannon": "リーパー・エクサーク（キャノン）",
+  "Fire Dragon": "ファイアドラゴン",
+  "Jetbike": "ジェットバイク",
+  "Wraithlord Dcannon": "レイスロード（D-キャノン）",
+  "War Walker Lance": "ウォーウォーカー（ランス）",
+  "Wave Serpent Lance": "ウェイヴ・サーペント（ランス）",
+  "Autarch Catapult": "アウタルク（カタパルト）",
+  "Autarch Fusion": "アウタルク（フュージョン）",
+  "Avatar": "アヴァター",
+  "Headquarters": "本拠地",
+  "Aspect Portal 2": "アスペクト・ポータル2",
+  "Support Portal 2": "支援ポータル2",
+  "Listening Post": "監視哨",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Generator": "発電機",
+  "Platform": "プラットフォーム",
+  "Platform Lance": "プラットフォーム（ランス）",
+  "Platform Heavy": "プラットフォーム（ヘヴィ）"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>シュリケンキャノン装備</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "ウェブウェイ・ポータル"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "ウェブウェイ・アセンブリ"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "監視の祭殿 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>スターキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "監視の祭殿 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ブライトランス装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "監視の祭殿 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "アスペクト・ポータル"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "アスペクト・ポータル"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "支援ポータル"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "支援ポータル"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "ヴァール・ポータル"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "ヴァール・ポータル"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "ウェブウェイ・ゲート"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "魂の祭殿"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "ヘヴィ・ブライトランス・プラットフォーム"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "ヘヴィ・ブライトランス・プラットフォーム"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "シュリケン・プラットフォーム"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "シュリケン・プラットフォーム"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "アップグレード済みの以下の建造物が必要：ヴァール・ポータル"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "アスペクト・ポータルを建設する"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "支援ポータルを建設する"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "ヴァール・ポータルを建設する"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "建設してクラフトワールドの精鋭を生産可能にする"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "ウェブウェイ・ゲートを建設する"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "魂の祭殿を建設する"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "研究が利用可能：アスペクト・ポータル"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "研究が利用可能：アスペクト・ポータル"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "研究が利用可能：支援ポータル"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "研究が利用可能：支援ポータル"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "研究が利用可能：ヴァール・ポータル"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "研究が利用可能：ヴァール・ポータル"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "研究が利用可能：魂の祭殿"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "アップグレードが利用可能：アスペクト・ポータル"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "アップグレードが利用可能：支援ポータル"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "アップグレードが利用可能：ヴァール・ポータル"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "ヴァール・ポータルが生産したユニットの与ダメージが増加する"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "ジェットバイク戦隊の近接攻撃の与ダメージが増加する"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "レイスガードの生産時間と、予備戦力での生産時間が大幅に短縮される"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "ヴァール・ポータルが生産したユニットの獲得経験値が増加する"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "クラフトワールドの英雄たち"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "アスペクト・ポータルが生産するユニットの生産時間が短縮される"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "ウェブウェイ・ゲートの最大容量が増加する"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "予備戦力とウェブウェイ・ゲートから出るユニットの配置時間が短縮される\n\nウェブウェイ・アセンブリの範囲外に建てる建造物の追加配置時間がなくなる"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>レンジャー</indent>\n• <indent=3%>ガーディアン・ディフェンダー</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "以下のユニットの無敵セーヴ率が上がる\n• <indent=3%>レイスロード</indent>\n• <indent=3%>ファルコンとファイア・プリズム</indent>\n• <indent=3%>ウェイヴ・サーペント</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>レンジャー</indent>\n• <indent=3%>ダークリーパー</indent>\n• <indent=3%>ウォーウォーカー</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "監視の祭殿とビークルの最大HPが増加する"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "アスペクト・ポータルとヴァール・ポータルが生産する全ユニットが、ベテラン度1で登場する\n\n以下には適用されない\n• <indent=3%>レイスロード</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "支援ポータルが生産する全ユニットが、ベテラン度1で登場する"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>ウォーウォーカー</indent>\n• <indent=3%>レイスロード</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "天への跳躍"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "フュージョン・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "フュージョン・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "マインドウォー"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "ミサイルランチャー"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "スターキャノン・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "サイキックの力の獲得量が増加する"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "レンジャー通信装置"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "フュージョン・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "ミサイルランチャー"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "エルダーの全ユニットの与ダメージが増加し、被ダメージが減少する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "サイキックの力の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "フュージョンガン：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "フュージョンガン：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>対象の敵に集束ビームを発射する</indent>\n• <indent=3%>遮蔽物を無効化する</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "リーパーの一射"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "ミサイルランチャー"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "スターキャノン・オーバーチャージ"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "ナイトウィングが指定位置を爆撃し、範囲内のすべてにダメージを与える"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "指定位置にレイスガードを配置する"
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "ユニットは戦闘で経験値を獲得する。経験値が一定の値に達するとベテラン度が上がる\n\nベテラン度が上がるごとに、ユニットの最大HPが増加する\n\nエルダーのユニットは、ベテラン度が上がるごとに与ダメージも増加する"
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "エルダーのベテラン度"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "ハウリング・バンシー"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "ハウリング・バンシー"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "ストライキング・スコーピオン"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "ウォーロック"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "ファーシーア"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "レイスロード"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "レイスロード"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>シュリケンキャノン装備</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "ウェブウェイ・ポータル"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "ダークリーパー"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "ダークリーパー"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "ファイアドラゴン"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "ファルコン"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "ファイア・プリズム"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "レンジャー"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "ガーディアン・ディフェンダー"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "ガーディアン・ディフェンダー"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "ウォーウォーカー"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "ウォーウォーカー"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "ジェットバイク戦隊"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "アウタルク"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "ウェイヴ・サーペント"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "ウェイヴ・サーペント"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "カインのアヴァター"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "カインのアヴァター"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "カインのアヴァター"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "レイスガード"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>フュージョン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>ユニットの装備がアップグレードされる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>天への跳躍</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>フュージョン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "マインドウォー"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "アビリティ「<b>マインドウォー</b>」が「<b>エルドリッチ・ライトニング</b>」にアップグレードされる。効果範囲が拡大する"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "ミサイルランチャー"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ミサイルランチャー</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>スターキャノン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "サイキックの力の獲得量が増加する"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "レンジャー通信装置"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>フュージョン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "ミサイルランチャー"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "監視の祭殿 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "監視の祭殿 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "監視の祭殿 III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>対象の敵に集束ビームを発射する</indent>\n• <indent=3%>遮蔽物を無効化する</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "サイキックの力の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>射程が長い</indent>\n\nアビリティを付与：\n• <indent=3%><b>リーパーの一射</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>ビークルに有効</indent>\n• <indent=3%>移動速度が上がる</indent>\n\nアビリティを付与：\n• <indent=3%><b>フュージョンガン：オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "ダークリーパー、ウォーウォーカー、追加の研究が解除される"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "ファルコン、ウェイヴ・サーペント、追加の研究が解除される"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "レイスガード、レイスロード、追加の研究が解除される"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "ミサイルランチャー"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>アーマーに有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n\nアビリティを付与：\n• <indent=3%><b>スターキャノン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "スターキャノン・オーバーチャージ"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "シュリケンキャノン/パワーソード"
+  ]
+ }
+}

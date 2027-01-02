@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "灵族",
+  "Farseer": "先知",
+  "Seer of the craftworld, reading the skein of fate.": "方舟世界的灵视者，解读命运之缕。",
+  "Autarch": "司战",
+  "Master of every path of war, striking from the webway.": "精通一切战争之道，自网道中出击。",
+  "Warlock": "战巫",
+  "Battle seer who walks beside the Guardians.": "与守护者并肩而行的战斗灵视者。",
+  "Avatar of Khaine": "凯恩化身",
+  "The Bloody-Handed God made manifest in burning iron.": "血手之神，于燃烧钢铁中显现。",
+  "Phoenix Lord": "凤凰领主",
+  "First and greatest of her Aspect, a legend that walks again.": "其支派最初也是最伟大的战士，再度行走于世的传奇。",
+  "Psychic Might": "灵能之力",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "由灵视者逐渐汇聚；灵魂神龛与网道之门可加快其增长。",
+  "Short-Range Infantry": "短射程步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚烧整支小队</indent>\n• <indent=3%>移动迅速</indent>",
+  "Plasma Grenades": "等离子手雷",
+  "Mark Target": "标记目标",
+  "Redeployment Time": "重新部署时间",
+  "Commander": "指挥官",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>畸变炮过充</b></indent>",
+  "Fleet of Foot": "迅捷步伐",
+  "Moves much faster for a duration.": "一段时间内大幅提升移动速度。",
+  "Banshee Howl": "女妖嚎哭",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Missile Salvo": "导弹齐射",
+  "Increases attack speed for a duration.": "一段时间内提升攻击速度。",
+  "Hollow Armour": "空洞护甲",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Run Them Down": "赶尽杀绝",
+  "Deals more damage to retreating enemies.": "对撤退中的敌人造成更多伤害。",
+  "Crushing Stride": "碾压阔步",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Hit and Run": "打了就跑",
+  "Moves much faster and takes less damage for a duration.": "一段时间内大幅提升移动速度，并降低受到的伤害。",
+  "Holo-fields": "全息力场",
+  "Living Legend": "活传奇",
+  "Eldar nearby deal more damage and move faster.": "附近的灵族造成的伤害与移动速度提升。",
+  "Serpent Shield": "巨蛇护盾",
+  "Guide": "指引",
+  "Units in range attack faster for a duration.": "一段时间内提升范围内单位的攻击速度。",
+  "Skyleap": "凌空跃击",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "跃至目标位置，无视障碍物，落地时造成范围伤害。会先与单位分离。",
+  "Destructor": "毁灭咒",
+  "Launch psychic fire at target location, dealing area damage.": "朝目标位置发射灵能之火，造成范围伤害。",
+  "Khaine's Onslaught": "凯恩猛攻",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。会先与单位分离。",
+  "Burning Aura": "燃烧气场",
+  "Enemies close to the Commander take damage and lose Armour.": "靠近指挥官的敌人会受到伤害并损失护甲。",
+  "Missile Launcher": "导弹发射器",
+  "Launch missiles at target enemy, dealing area damage.": "朝目标敌人发射导弹，造成范围伤害。",
+  "Increases damage dealt by units in range for a duration.": "一段时间内提升范围内单位造成的伤害。",
+  "Increases damage dealt by the Commander.": "提升指挥官造成的伤害。",
+  "Wraithbone Mending": "灵骨修补",
+  "Guiding Runes": "指引符文",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "灵能闪电风暴席卷目标位置，一段时间内对范围内的一切事物造成大量范围伤害。",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>将单位转为俯冲鹰</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>凌空跃击</b></indent>",
+  "Missile Infantry": "导弹步兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>长射程效果佳</indent>\n• <indent=3%>以齐射开火</indent>\n• <indent=3%>移动时无法发射</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>远距离无法被检测</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性极高</indent>\n• <indent=3%>对逃敌极为致命</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>嚎哭可削弱敌人</indent>\n• <indent=3%>可转为俯冲鹰</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>对所有目标效果极佳</indent>\n• <indent=3%>可升起护盾</indent>\n• <indent=3%>耐力极高</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可发射导弹</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近战中锐不可当</indent>\n• <indent=3%>可强化附近的灵族</indent>\n• <indent=3%>耐力极高</indent>",
+  "Wraithguard Awakening": "幽冥守卫苏醒",
+  "D-Cannon Overcharge": "畸变炮过充",
+  "Master Strategist": "战略大师",
+  "Fusion Overcharge": "聚变过充",
+  "Autarch's Command": "司战号令",
+  "Starcannon Overcharge": "星辰炮过充",
+  "Missile Launchers": "导弹发射器",
+  "Veiled Command": "隐秘指挥",
+  "Khaine's Presence": "凯恩威仪",
+  "Khaine's Presence: Molten Hide": "凯恩威仪：熔火外皮",
+  "Reaper Shot": "死神射击",
+  "Plasma Charge": "等离子炸药",
+  "Spear of Khaine": "凯恩之矛",
+  "Exarch: Chainsabre and Fusion Pistol": "宗师：链刃军刀与聚变手枪",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "俯冲鹰宗师：链刃军刀与聚变手枪",
+  "Exarch: Shuriken Cannon": "宗师：手里剑炮",
+  "Reaper Shot: Honed": "死神射击：精研",
+  "Fusion Gun: Overcharge": "聚变枪：过充",
+  "Seer Staff": "灵视者法杖",
+  "Jinx": "咒厄",
+  "Seer's Guidance: Fury": "灵视者的指引：狂怒",
+  "Warlock's Escort": "战巫护卫",
+  "Runes of Life": "生命符文",
+  "Long-range Catapults": "长射程弹射枪",
+  "Reaper Launcher": "死神发射器",
+  "Seer's Guidance": "灵视者的指引",
+  "Healing Stones": "治愈之石",
+  "Eldritch Lightning": "异能闪电",
+  "Witchblade": "巫刃",
+  "Molten Iron Skin": "熔铁皮肤",
+  "Avenger Catapult": "复仇者弹射枪",
+  "Fusion Gun": "聚变枪",
+  "Protect": "守护",
+  "Embolden": "鼓舞",
+  "Molten Body": "熔火之躯",
+  "Exarch: Executioner and Fusion Pistol": "宗师：处决战刃与聚变手枪",
+  "Hawk Exarch: Executioner and Fusion Pistol": "俯冲鹰宗师：处决战刃与聚变手枪",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "俯冲鹰宗师：能量刃与聚变手枪",
+  "Wailing Doom": "恸哭末日",
+  "Blade of Khaine": "凯恩之刃",
+  "Searing Flames": "灼热烈焰",
+  "Dread of Khaine": "凯恩之惧",
+  "Exarch: Power Blade and Flame Pistol": "宗师：能量刃与火焰手枪",
+  "Hawk Exarch: Power Blade and Flame Pistol": "俯冲鹰宗师：能量刃与火焰手枪",
+  "Avenger Catapults": "复仇者弹射枪",
+  "Shuriken Cannon": "手里剑炮",
+  "D-Cannon": "畸变炮",
+  "Twin Bright Lances": "双联光矛",
+  "Mind War": "心灵战争",
+  "Quicken": "加速",
+  "Axe of Khaine": "凯恩之斧",
+  "Khaine's Wrath": "凯恩之怒",
+  "Bloody-Handed": "血手",
+  "Iron and Blood": "铁与血",
+  "Empower": "增能",
+  "Brightlance Platform": "光矛平台",
+  "Exarch: Executioner and Shuriken Pistol": "宗师：处决战刃与手里剑手枪",
+  "Exarch: Power Blade and Shuriken Pistol": "宗师：能量刃与手里剑手枪",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "俯冲鹰宗师：处决战刃与手里剑手枪",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "俯冲鹰宗师：能量刃与手里剑手枪",
+  "Leader: Executioner and Fusion Pistol": "领队：处决战刃与聚变手枪",
+  "Heavy Wraithcannon": "重型幽冥炮",
+  "Bright Lance": "光矛",
+  "Aspect Armour": "支派护甲",
+  "Flamers": "火焰喷射器",
+  "Leader: Power Blade and Flame Pistol": "领队：能量刃与火焰手枪",
+  "Twin Starcannons": "双联星辰炮",
+  "Webway Reinforcement": "网道加固",
+  "Dragon's Breath Flamer": "龙息火焰喷射器",
+  "Defiant Spirit": "不屈之魂",
+  "Platform Shielding I": "平台护盾 I",
+  "Platform Shielding II": "平台护盾 II",
+  "Shrine Wards I": "神龛结界 I",
+  "Shrine Wards II": "神龛结界 II",
+  "Shrine Wards III": "神龛结界 III",
+  "Veteran Pilots": "老练驾驶员",
+  "Psychic Storm": "灵能风暴",
+  "Dark Reapers Reinforcements": "黑暗死神援军",
+  "Wraithguard from the Webway": "网道幽冥守卫",
+  "Call the Swooping Hawks": "召唤俯冲鹰",
+  "Plasma Grenade Launchers": "等离子榴弹发射器",
+  "Firepikes": "火矛枪",
+  "Shrine Bastion": "神龛堡垒",
+  "Shrine Stronghold": "神龛要塞",
+  "Psychic Scream": "灵能尖啸",
+  "Wraithbone Reinforcement": "灵骨加固",
+  "Mesh Armour I": "网纹护甲 I",
+  "Mesh Armour II": "网纹护甲 II",
+  "Mesh Armour III": "网纹护甲 III",
+  "Laser Lances": "激光骑枪",
+  "Doom": "厄运",
+  "Shadow Cloak": "暗影斗篷",
+  "Aspect Mastery": "支派精通",
+  "Aspect Mastery II": "支派精通 II",
+  "Aspect Mastery III": "支派精通 III",
+  "Ancestral Memory": "先祖记忆",
+  "Aspect Portal Attunement": "支派传送门调谐",
+  "Aspect Mesh": "支派网甲",
+  "Runes of Battle": "战斗符文",
+  "Eldritch Storm": "异能风暴",
+  "Runes of Warding": "守护符文",
+  "Jetbike Squadron Reinforcements": "喷气摩托中队援军",
+  "D-Scythes": "畸变镰刀",
+  "Greater Aspect Portal": "强化支派传送门",
+  "Greater Support Portal": "强化支援传送门",
+  "Greater Vaul Portal": "强化瓦尔传送门",
+  "Webway Gate Capacity": "网道之门容量",
+  "Webway Portal": "网道传送门",
+  "Nightwing Strike": "夜翼空袭",
+  "Farsight": "远见",
+  "Starshot Missiles": "星击导弹",
+  "Fire Prism": "火焰棱镜坦克",
+  "Fortune": "命运眷顾",
+  "Twin Shuriken Cannons": "双联手里剑炮",
+  "Webway Portal Wards": "网道传送门结界",
+  "Cameleoline Cloaks": "变色纤维斗篷",
+  "Paths of War": "战争之道",
+  "Wraithbone Lattice": "灵骨晶格",
+  "Falcon": "猎鹰坦克",
+  "Prism Cannon": "棱镜炮",
+  "Webway Portal Weapons": "网道传送门武器",
+  "Falcon Holo-fields I": "猎鹰坦克全息力场 I",
+  "Falcon Holo-fields II": "猎鹰坦克全息力场 II",
+  "Path of the Warrior": "武士之道",
+  "Scatter Laser": "散射激光",
+  "Battle Focus": "战斗专注",
+  "Spirit Stones": "灵魂石",
+  "Pathfinder Wards": "探路者符印",
+  "Pathfinder Wards II": "探路者符印 II",
+  "Wraithbone Plating I": "灵骨装甲 I",
+  "Wraithbone Plating II": "灵骨装甲 II",
+  "Wraithlord": "幽冥领主",
+  "Plasma Output I": "等离子产能 I",
+  "Plasma Output II": "等离子产能 II",
+  "Plasma Output III": "等离子产能 III",
+  "Webway Reserves": "网道预备军",
+  "Howling Banshees": "嚎哭女妖",
+  "Swooping Hawks": "俯冲鹰",
+  "Soul Shrine": "灵魂神龛",
+  "Plasma Generator": "等离子发电机",
+  "War Shout": "战争呐喊",
+  "Restorative Runes": "恢复符文",
+  "Swift Claim": "迅捷占据",
+  "Swift Claim II": "迅捷占据 II",
+  "Plasma Conduits I": "等离子导管 I",
+  "Plasma Conduits II": "等离子导管 II",
+  "Plasma Conduits III": "等离子导管 III",
+  "Swift Reserves": "迅捷预备军",
+  "Wave Serpent": "波蛇运输艇",
+  "Listening Shrine": "监听神龛",
+  "Guardian Defenders": "守护者防卫队",
+  "Webway Gate": "网道之门",
+  "Striking Scorpions": "突击天蝎",
+  "Dark Reapers": "黑暗死神",
+  "Wraithguard": "幽冥守卫",
+  "Aspect Portal": "支派传送门",
+  "Support Portal": "支援传送门",
+  "Vaul Portal": "瓦尔传送门",
+  "Shuriken Platform": "手里剑平台",
+  "Heavy Brightlance Platform": "重型光矛平台",
+  "Phoenix Charge": "凤凰冲锋",
+  "Warrior Focus": "武士专注",
+  "Rangers": "游侠",
+  "Storm Guardians": "风暴守护者",
+  "Jetbike Squadron": "喷气摩托中队",
+  "War Walker": "战争行者",
+  "Power Node": "电力节点",
+  "Exarchs": "宗师",
+  "Fire Dragons": "火龙",
+  "Webway Assembly": "网道集结点",
+  "Ulthwe": "乌斯维",
+  "Alaitoc": "阿莱托克",
+  "Ava-Nile": "阿瓦-尼尔",
+  "Biel-Tan": "比尔坦",
+  "Il-Kaithe": "伊尔-凯斯",
+  "Iyanden": "伊扬登",
+  "Menaan": "梅纳恩",
+  "Saim-Hann": "赛姆-汉",
+  "Ranger": "游侠",
+  "Guardian": "守护者",
+  "Storm Guardian": "风暴守护者",
+  "Banshee": "嚎哭女妖",
+  "Banshee Exarch": "嚎哭女妖宗师",
+  "Swooping Hawk": "俯冲鹰",
+  "Hawk Exarch": "俯冲鹰宗师",
+  "Scorpion": "突击天蝎",
+  "Dark Reaper": "黑暗死神",
+  "Reaper Exarch": "黑暗死神宗师",
+  "Reaper Exarch Cannon": "黑暗死神宗师(手里剑炮)",
+  "Fire Dragon": "火龙",
+  "Jetbike": "喷气摩托",
+  "Wraithlord Dcannon": "幽冥领主(畸变炮)",
+  "War Walker Lance": "战争行者(光矛)",
+  "Wave Serpent Lance": "波蛇运输艇(光矛)",
+  "Autarch Catapult": "司战(弹射枪)",
+  "Autarch Fusion": "司战(聚变枪)",
+  "Avatar": "化身",
+  "Headquarters": "总部",
+  "Aspect Portal 2": "支派传送门 2",
+  "Support Portal 2": "支援传送门 2",
+  "Listening Post": "监听哨",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Generator": "发电机",
+  "Platform": "平台",
+  "Platform Lance": "平台(光矛)",
+  "Platform Heavy": "平台(重型)"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>装备手里剑炮</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "网道传送门"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "网道集结点"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "监听神龛 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备星辰炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "监听神龛 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备光矛</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "监听神龛 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "支派传送门"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "支派传送门"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "支援传送门"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "支援传送门"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "瓦尔传送门"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "瓦尔传送门"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "网道之门"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "灵魂神龛"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "重型光矛平台"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "重型光矛平台"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "手里剑平台"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "手里剑平台"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "需要已升级的建筑：瓦尔传送门"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "建造支派传送门"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "建造支援传送门"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "建造瓦尔传送门"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "建造以生产方舟世界精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "建造网道之门"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "建造灵魂神龛"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "可进行研究：支派传送门"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "可进行研究：支派传送门"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "可进行研究：支援传送门"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "可进行研究：支援传送门"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "可进行研究：瓦尔传送门"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "可进行研究：瓦尔传送门"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "可进行研究：灵魂神龛"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "可升级：支派传送门"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "可升级：支援传送门"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "可升级：瓦尔传送门"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "提升瓦尔传送门单位造成的伤害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "提升喷气摩托中队造成的近战伤害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "大幅缩短幽冥守卫的生产时间与预备军生产时间。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "提升瓦尔传送门单位的经验值获得量。"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "方舟世界英雄"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "缩短支派传送门单位的生产时间。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "提升网道之门的最大储备量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "缩短预备军与网道之门单位的部署时间。\n\n移除网道集结点范围外建筑的额外部署时间。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "提升下列单位的护甲：\n• <indent=3%>游侠</indent>\n• <indent=3%>守护者防卫队</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "提升下列单位的无敌豁免效果：\n• <indent=3%>幽冥领主</indent>\n• <indent=3%>猎鹰坦克与火焰棱镜坦克</indent>\n• <indent=3%>波蛇运输艇</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "提升下列单位的最大生命值：\n• <indent=3%>游侠</indent>\n• <indent=3%>黑暗死神</indent>\n• <indent=3%>战争行者</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "增加监听神龛与载具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "支派传送门与瓦尔传送门生产的所有单位初始老兵等级为 1。\n\n不适用于：\n• <indent=3%>幽冥领主</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "支援传送门生产的所有单位初始老兵等级为 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "提升下列单位的最大生命值：\n• <indent=3%>战争行者</indent>\n• <indent=3%>幽冥领主</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "凌空跃击"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "聚变过充"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "聚变过充"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "心灵战争"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "导弹发射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "星辰炮过充"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "提升灵能之力获得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "游侠通讯网络"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "聚变过充"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "导弹发射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "提升所有灵族单位造成的伤害，并降低其受到的伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "提升灵能之力获得量和所有单位造成的所有伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "聚变枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "聚变枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>朝目标敌人发射聚焦光束</indent>\n• <indent=3%>无视掩体</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "死神射击"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "导弹发射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "星辰炮过充"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "一架夜翼轰炸目标位置，对范围内的一切事物造成伤害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "将幽冥守卫部署至目标位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "单位可从战斗中获得经验值。达到特定经验值门槛即可提升老兵等级。\n\n每个老兵等级都会提升单位的最大生命值。\n\n每个老兵等级还会提升灵族单位造成的伤害。"
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "灵族老兵等级"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "嚎哭女妖"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "嚎哭女妖"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "突击天蝎"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "战巫"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "先知"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "幽冥领主"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "幽冥领主"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>装备手里剑炮</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "网道传送门"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "黑暗死神"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "黑暗死神"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "火龙"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "猎鹰坦克"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "火焰棱镜坦克"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "游侠"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "守护者防卫队"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "守护者防卫队"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "战争行者"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "战争行者"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "喷气摩托中队"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "司战"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "波蛇运输艇"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "波蛇运输艇"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "凯恩化身"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "凯恩化身"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "凯恩化身"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "幽冥守卫"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>聚变过充</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>升级单位装备</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>凌空跃击</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>聚变过充</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "心灵战争"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "将<b>心灵战争</b>能力升级为<b>异能闪电</b>。扩大效果范围。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "导弹发射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>导弹发射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>星辰炮过充</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "提升灵能之力获得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "游侠通讯网络"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>聚变过充</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "导弹发射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "监听神龛 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "监听神龛 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "监听神龛 III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>朝目标敌人发射聚焦光束</indent>\n• <indent=3%>无视掩体</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "提升灵能之力获得量和所有单位造成的所有伤害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射程长</indent>\n\n获得能力：\n• <indent=3%><b>死神射击</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>对载具效果佳</indent>\n• <indent=3%>提升移动速度</indent>\n\n获得能力：\n• <indent=3%><b>聚变枪：过充</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "解锁黑暗死神、战争行者和额外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "解锁猎鹰坦克、波蛇运输艇和额外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "解锁幽冥守卫、幽冥领主和额外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "导弹发射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>对装甲单位效果佳</indent>\n• <indent=3%>造成范围伤害</indent>\n\n获得能力：\n• <indent=3%><b>星辰炮过充</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "星辰炮过充"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "手里剑炮/能量剑"
+  ]
+ }
+}

@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into pt-BR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "Eldar",
+  "Farseer": "Vidente",
+  "Seer of the craftworld, reading the skein of fate.": "Profeta do mundo-nave, lê os fios do destino.",
+  "Autarch": "Autarca",
+  "Master of every path of war, striking from the webway.": "Mestre de todas as sendas da guerra, ataca a partir da Teia.",
+  "Warlock": "Bruxo",
+  "Battle seer who walks beside the Guardians.": "Vidente de batalha que caminha ao lado dos Guardiões.",
+  "Avatar of Khaine": "Avatar de Khaine",
+  "The Bloody-Handed God made manifest in burning iron.": "O Deus das Mãos Sangrentas encarnado em ferro incandescente.",
+  "Phoenix Lord": "Lorde Fênix",
+  "First and greatest of her Aspect, a legend that walks again.": "Primeira e maior de seu Aspecto, uma lenda que caminha outra vez.",
+  "Psychic Might": "Poder Psíquico",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Reunido pelos videntes ao longo do tempo; Santuários das Almas e Portões da Teia o aceleram.",
+  "Short-Range Infantry": "Infantaria de Curto Alcance",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Move-se rápido</indent>",
+  "Plasma Grenades": "Granadas de Plasma",
+  "Mark Target": "Marcar Alvo",
+  "Redeployment Time": "Tempo de Remobilização",
+  "Commander": "Comandante",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga do Canhão-D</b></indent>",
+  "Fleet of Foot": "Pés Ligeiros",
+  "Moves much faster for a duration.": "Move-se muito mais rápido por um tempo.",
+  "Banshee Howl": "Uivo da Banshee",
+  "Enemies in range move slower and deal less damage for a duration.": "Inimigos ao alcance ficam mais lentos e causam menos dano por um tempo.",
+  "Missile Salvo": "Salva de Mísseis",
+  "Increases attack speed for a duration.": "Aumenta a velocidade de ataque por um tempo.",
+  "Hollow Armour": "Armadura Oca",
+  "Takes less damage for a duration.": "Sofre menos dano por um tempo.",
+  "Run Them Down": "Caçar os Fugitivos",
+  "Deals more damage to retreating enemies.": "Causa mais dano a inimigos que recuam.",
+  "Crushing Stride": "Passada Esmagadora",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Investe contra o local designado, causando dano aos inimigos atingidos e derrubando-os.",
+  "Hit and Run": "Atacar e Fugir",
+  "Moves much faster and takes less damage for a duration.": "Move-se muito mais rápido e sofre menos dano por um tempo.",
+  "Holo-fields": "Holocampos",
+  "Living Legend": "Lenda Viva",
+  "Eldar nearby deal more damage and move faster.": "Eldar próximos causam mais dano e movem-se mais rápido.",
+  "Serpent Shield": "Escudo da Serpente",
+  "Guide": "Guiar",
+  "Units in range attack faster for a duration.": "Unidades ao alcance atacam mais rápido por um tempo.",
+  "Skyleap": "Salto Celeste",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Salta até o local designado, ignorando obstáculos e causando dano em área ao pousar. Antes, desanexa-se da unidade.",
+  "Destructor": "Destruidor",
+  "Launch psychic fire at target location, dealing area damage.": "Lança fogo psíquico no local designado, causando dano em área.",
+  "Khaine's Onslaught": "Ofensiva de Khaine",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Investe contra o local designado, causando dano aos inimigos atingidos e derrubando-os. Antes, desanexa-se da unidade.",
+  "Burning Aura": "Aura Ardente",
+  "Enemies close to the Commander take damage and lose Armour.": "Inimigos próximos ao Comandante sofrem dano e perdem Armadura.",
+  "Missile Launcher": "Lança-mísseis",
+  "Launch missiles at target enemy, dealing area damage.": "Lança mísseis contra o inimigo designado, causando dano em área.",
+  "Increases damage dealt by units in range for a duration.": "Aumenta o dano causado por unidades ao alcance por um tempo.",
+  "Increases damage dealt by the Commander.": "Aumenta o dano causado pelo Comandante.",
+  "Wraithbone Mending": "Reparo de Osso Espectral",
+  "Guiding Runes": "Runas Orientadoras",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Uma tempestade de relâmpagos psíquicos cai sobre o local designado, causando grande dano em área a tudo dentro do alcance por um tempo.",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Transforma a unidade em Gaviões Mergulhadores</indent>\n• <indent=3%>Aumenta os PV máximos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Salto Celeste</b></indent>",
+  "Missile Infantry": "Infantaria com Mísseis",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Atira em salvas</indent>\n• <indent=3%>Não é possível atirar em movimento</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Muito eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Invisível a certa distância</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>\n• <indent=3%>Letal contra inimigos em fuga</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Uivo enfraquece inimigos</indent>\n• <indent=3%>Podem se tornar Gaviões</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Muito eficaz contra todos os alvos</indent>\n• <indent=3%>Pode erguer um escudo</indent>\n• <indent=3%>Durabilidade muito alta</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Capaz de lançar mísseis</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparável em combate corpo a corpo</indent>\n• <indent=3%>Fortalece Eldar próximos</indent>\n• <indent=3%>Durabilidade muito alta</indent>",
+  "Wraithguard Awakening": "Despertar da Guarda Espectral",
+  "D-Cannon Overcharge": "Sobrecarga do Canhão-D",
+  "Master Strategist": "Mestre Estrategista",
+  "Fusion Overcharge": "Sobrecarga de Fusão",
+  "Autarch's Command": "Comando do Autarca",
+  "Starcannon Overcharge": "Sobrecarga do Canhão Estelar",
+  "Missile Launchers": "Lança-mísseis",
+  "Veiled Command": "Comando Velado",
+  "Khaine's Presence": "Presença de Khaine",
+  "Khaine's Presence: Molten Hide": "Presença de Khaine: Pele Incandescente",
+  "Reaper Shot": "Tiro do Ceifador",
+  "Plasma Charge": "Carga de Plasma",
+  "Spear of Khaine": "Lança de Khaine",
+  "Exarch: Chainsabre and Fusion Pistol": "Exarca: Sabre-serra/Pistola de Fusão",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "Exarca Gavião: Sabre-serra/Pistola de Fusão",
+  "Exarch: Shuriken Cannon": "Exarca: Canhão Shuriken",
+  "Reaper Shot: Honed": "Tiro do Ceifador: Aprimorado",
+  "Fusion Gun: Overcharge": "Arma de Fusão: Sobrecarga",
+  "Seer Staff": "Cajado do Vidente",
+  "Jinx": "Azar",
+  "Seer's Guidance: Fury": "Orientação do Vidente: Fúria",
+  "Warlock's Escort": "Escolta do Bruxo",
+  "Runes of Life": "Runas da Vida",
+  "Long-range Catapults": "Catapultas de Longo Alcance",
+  "Reaper Launcher": "Lançador Ceifador",
+  "Seer's Guidance": "Orientação do Vidente",
+  "Healing Stones": "Pedras de Cura",
+  "Eldritch Lightning": "Relâmpago Sobrenatural",
+  "Witchblade": "Lâmina Bruxa",
+  "Molten Iron Skin": "Pele de Ferro Derretido",
+  "Avenger Catapult": "Catapulta Vingadora",
+  "Fusion Gun": "Arma de Fusão",
+  "Protect": "Proteger",
+  "Embolden": "Encorajar",
+  "Molten Body": "Corpo Incandescente",
+  "Exarch: Executioner and Fusion Pistol": "Exarca: Executora/Pistola de Fusão",
+  "Hawk Exarch: Executioner and Fusion Pistol": "Exarca Gavião: Executora/Pistola de Fusão",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "Exarca Gavião: Lâmina de Energia/Pistola de Fusão",
+  "Wailing Doom": "Perdição Uivante",
+  "Blade of Khaine": "Lâmina de Khaine",
+  "Searing Flames": "Chamas Abrasadoras",
+  "Dread of Khaine": "Pavor de Khaine",
+  "Exarch: Power Blade and Flame Pistol": "Exarca: Lâmina de Energia/Pistola de Chamas",
+  "Hawk Exarch: Power Blade and Flame Pistol": "Exarca Gavião: Lâmina de Energia/Pistola de Chamas",
+  "Avenger Catapults": "Catapultas Vingadoras",
+  "Shuriken Cannon": "Canhão Shuriken",
+  "D-Cannon": "Canhão-D",
+  "Twin Bright Lances": "Lanças Brilhantes Duplas",
+  "Mind War": "Guerra Mental",
+  "Quicken": "Acelerar",
+  "Axe of Khaine": "Machado de Khaine",
+  "Khaine's Wrath": "Ira de Khaine",
+  "Bloody-Handed": "Mãos Sangrentas",
+  "Iron and Blood": "Ferro e Sangue",
+  "Empower": "Empoderar",
+  "Brightlance Platform": "Plataforma de Lança Brilhante",
+  "Exarch: Executioner and Shuriken Pistol": "Exarca: Executora/Pistola Shuriken",
+  "Exarch: Power Blade and Shuriken Pistol": "Exarca: Lâmina de Energia/Pistola Shuriken",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "Exarca Gavião: Executora/Pistola Shuriken",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "Exarca Gavião: Lâmina de Energia/Pistola Shuriken",
+  "Leader: Executioner and Fusion Pistol": "Líder: Executora/Pistola de Fusão",
+  "Heavy Wraithcannon": "Canhão Espectral Pesado",
+  "Bright Lance": "Lança Brilhante",
+  "Aspect Armour": "Armadura de Aspecto",
+  "Flamers": "Lança-chamas",
+  "Leader: Power Blade and Flame Pistol": "Líder: Lâmina de Energia/Pistola de Chamas",
+  "Twin Starcannons": "Canhões Estelares Duplos",
+  "Webway Reinforcement": "Reforço pela Teia",
+  "Dragon's Breath Flamer": "Lança-chamas Sopro do Dragão",
+  "Defiant Spirit": "Espírito Desafiador",
+  "Platform Shielding I": "Blindagem das Plataformas I",
+  "Platform Shielding II": "Blindagem das Plataformas II",
+  "Shrine Wards I": "Proteções dos Santuários I",
+  "Shrine Wards II": "Proteções dos Santuários II",
+  "Shrine Wards III": "Proteções dos Santuários III",
+  "Veteran Pilots": "Pilotos Veteranos",
+  "Psychic Storm": "Tempestade Psíquica",
+  "Dark Reapers Reinforcements": "Reforços de Ceifadores Sombrios",
+  "Wraithguard from the Webway": "Guarda Espectral da Teia",
+  "Call the Swooping Hawks": "Chamar os Gaviões Mergulhadores",
+  "Plasma Grenade Launchers": "Lança-granadas de Plasma",
+  "Firepikes": "Piques de Fogo",
+  "Shrine Bastion": "Bastião do Santuário",
+  "Shrine Stronghold": "Fortaleza do Santuário",
+  "Psychic Scream": "Grito Psíquico",
+  "Wraithbone Reinforcement": "Reforço de Osso Espectral",
+  "Mesh Armour I": "Armadura de Malha I",
+  "Mesh Armour II": "Armadura de Malha II",
+  "Mesh Armour III": "Armadura de Malha III",
+  "Laser Lances": "Lanças Laser",
+  "Doom": "Perdição",
+  "Shadow Cloak": "Capa das Sombras",
+  "Aspect Mastery": "Maestria do Aspecto",
+  "Aspect Mastery II": "Maestria do Aspecto II",
+  "Aspect Mastery III": "Maestria do Aspecto III",
+  "Ancestral Memory": "Memória Ancestral",
+  "Aspect Portal Attunement": "Sintonia do Portal dos Aspectos",
+  "Aspect Mesh": "Malha dos Aspectos",
+  "Runes of Battle": "Runas de Batalha",
+  "Eldritch Storm": "Tempestade Sobrenatural",
+  "Runes of Warding": "Runas de Proteção",
+  "Jetbike Squadron Reinforcements": "Reforços de Esquadrão de Motojatos",
+  "D-Scythes": "Foices-D",
+  "Greater Aspect Portal": "Portal dos Aspectos Maior",
+  "Greater Support Portal": "Portal de Apoio Maior",
+  "Greater Vaul Portal": "Portal de Vaul Maior",
+  "Webway Gate Capacity": "Capacidade dos Portões da Teia",
+  "Webway Portal": "Portal da Teia",
+  "Nightwing Strike": "Ataque de Asa Noturna",
+  "Farsight": "Visão Distante",
+  "Starshot Missiles": "Mísseis Starshot",
+  "Fire Prism": "Prisma de Fogo",
+  "Fortune": "Fortuna",
+  "Twin Shuriken Cannons": "Canhões Shuriken Duplos",
+  "Webway Portal Wards": "Proteções dos Portais da Teia",
+  "Cameleoline Cloaks": "Capas de Cameleolina",
+  "Paths of War": "Sendas da Guerra",
+  "Wraithbone Lattice": "Treliça de Osso Espectral",
+  "Falcon": "Falcão",
+  "Prism Cannon": "Canhão de Prisma",
+  "Webway Portal Weapons": "Armas dos Portais da Teia",
+  "Falcon Holo-fields I": "Holocampos do Falcão I",
+  "Falcon Holo-fields II": "Holocampos do Falcão II",
+  "Path of the Warrior": "Senda do Guerreiro",
+  "Scatter Laser": "Laser Difusor",
+  "Battle Focus": "Foco de Batalha",
+  "Spirit Stones": "Pedras Espirituais",
+  "Pathfinder Wards": "Proteções dos Desbravadores",
+  "Pathfinder Wards II": "Proteções dos Desbravadores II",
+  "Wraithbone Plating I": "Blindagem de Osso Espectral I",
+  "Wraithbone Plating II": "Blindagem de Osso Espectral II",
+  "Wraithlord": "Lorde Espectral",
+  "Plasma Output I": "Produção de Plasma I",
+  "Plasma Output II": "Produção de Plasma II",
+  "Plasma Output III": "Produção de Plasma III",
+  "Webway Reserves": "Reservas da Teia",
+  "Howling Banshees": "Banshees Uivantes",
+  "Swooping Hawks": "Gaviões Mergulhadores",
+  "Soul Shrine": "Santuário das Almas",
+  "Plasma Generator": "Gerador de Plasma",
+  "War Shout": "Brado de Guerra",
+  "Restorative Runes": "Runas Restauradoras",
+  "Swift Claim": "Tomada Veloz",
+  "Swift Claim II": "Tomada Veloz II",
+  "Plasma Conduits I": "Conduítes de Plasma I",
+  "Plasma Conduits II": "Conduítes de Plasma II",
+  "Plasma Conduits III": "Conduítes de Plasma III",
+  "Swift Reserves": "Reservas Velozes",
+  "Wave Serpent": "Serpente das Ondas",
+  "Listening Shrine": "Santuário de Escuta",
+  "Guardian Defenders": "Guardiões Defensores",
+  "Webway Gate": "Portão da Teia",
+  "Striking Scorpions": "Escorpiões Atacantes",
+  "Dark Reapers": "Ceifadores Sombrios",
+  "Wraithguard": "Guarda Espectral",
+  "Aspect Portal": "Portal dos Aspectos",
+  "Support Portal": "Portal de Apoio",
+  "Vaul Portal": "Portal de Vaul",
+  "Shuriken Platform": "Plataforma Shuriken",
+  "Heavy Brightlance Platform": "Plataforma de Lança Brilhante Pesada",
+  "Phoenix Charge": "Investida da Fênix",
+  "Warrior Focus": "Foco do Guerreiro",
+  "Rangers": "Patrulheiros",
+  "Storm Guardians": "Guardiões Tempesta",
+  "Jetbike Squadron": "Esquadrão de Motojatos",
+  "War Walker": "Caminhante de Guerra",
+  "Power Node": "Nodo Elétrico",
+  "Exarchs": "Exarcas",
+  "Fire Dragons": "Dragões de Fogo",
+  "Webway Assembly": "Complexo da Teia",
+  "Ulthwe": "Ulthwé",
+  "Alaitoc": "Alaitoc",
+  "Ava-Nile": "Ava-Nile",
+  "Biel-Tan": "Biel-Tan",
+  "Il-Kaithe": "Il-Kaithe",
+  "Iyanden": "Iyanden",
+  "Menaan": "Menaan",
+  "Saim-Hann": "Saim-Hann",
+  "Ranger": "Patrulheiro",
+  "Guardian": "Guardião",
+  "Storm Guardian": "Guardião Tempesta",
+  "Banshee": "Banshee",
+  "Banshee Exarch": "Exarca Banshee",
+  "Swooping Hawk": "Gavião Mergulhador",
+  "Hawk Exarch": "Exarca Gavião",
+  "Scorpion": "Escorpião",
+  "Dark Reaper": "Ceifador Sombrio",
+  "Reaper Exarch": "Exarca Ceifador",
+  "Reaper Exarch Cannon": "Exarca Ceifador com Canhão",
+  "Fire Dragon": "Dragão de Fogo",
+  "Jetbike": "Motojato",
+  "Wraithlord Dcannon": "Lorde Espectral com Canhão-D",
+  "War Walker Lance": "Caminhante de Guerra com Lança",
+  "Wave Serpent Lance": "Serpente das Ondas com Lança",
+  "Autarch Catapult": "Autarca com Catapulta",
+  "Autarch Fusion": "Autarca com Arma de Fusão",
+  "Avatar": "Avatar",
+  "Headquarters": "Quartel-general",
+  "Aspect Portal 2": "Portal dos Aspectos 2",
+  "Support Portal 2": "Portal de Apoio 2",
+  "Listening Post": "Posto de Escuta",
+  "Listening Post 2": "Posto de Escuta 2",
+  "Listening Post 3": "Posto de Escuta 3",
+  "Generator": "Gerador",
+  "Platform": "Plataforma",
+  "Platform Lance": "Plataforma com Lança",
+  "Platform Heavy": "Plataforma Pesada"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>Armada com um Canhão Shuriken</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "Portal da Teia"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "Complexo da Teia"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "Santuário de Escuta I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Canhão Estelar</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "Santuário de Escuta II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com uma Lança Brilhante</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "Santuário de Escuta III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "Portal dos Aspectos"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "Portal dos Aspectos"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "Portal de Apoio"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "Portal de Apoio"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "Portal de Vaul"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "Portal de Vaul"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "Portão da Teia"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "Santuário das Almas"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "Plataforma de Lança Brilhante Pesada"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "Plataforma de Lança Brilhante Pesada"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "Plataforma Shuriken"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "Plataforma Shuriken"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "Requer estrutura melhorada: Portal de Vaul"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "Construa um Portal dos Aspectos"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "Construa um Portal de Apoio"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "Construa um Portal de Vaul"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "Construa para produzir a elite do Mundo-nave"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "Construa um Portão da Teia"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "Construa um Santuário das Almas"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "Pesquisa disponível: Portal dos Aspectos"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "Pesquisa disponível: Portal dos Aspectos"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "Pesquisa disponível: Portal de Apoio"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "Pesquisa disponível: Portal de Apoio"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "Pesquisa disponível: Portal de Vaul"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "Pesquisa disponível: Portal de Vaul"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "Pesquisa disponível: Santuário das Almas"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "Melhoria disponível: Portal dos Aspectos"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "Melhoria disponível: Portal de Apoio"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "Melhoria disponível: Portal de Vaul"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "Aumenta o dano causado por unidades dos Portais de Vaul."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "Aumenta o dano corpo a corpo causado por Esquadrões de Motojatos."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "Reduz consideravelmente o tempo de produção e de produção na Reserva da Guarda Espectral."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "Aumenta o ganho de EXP de unidades dos Portais de Vaul."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "Heróis do Mundo-nave"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "Reduz o tempo de produção das unidades dos Portais dos Aspectos."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "Aumenta a capacidade máxima dos Portões da Teia."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "Reduz o tempo de mobilização de unidades da Reserva e dos Portões da Teia.\n\nRemove o tempo de mobilização adicional de estruturas fora do alcance de um Complexo da Teia."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Patrulheiros</indent>\n• <indent=3%>Guardiões Defensores</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "Aumenta a Guarda Invulnerável das seguintes unidades:\n• <indent=3%>Lorde Espectral</indent>\n• <indent=3%>Falcão e Prisma de Fogo</indent>\n• <indent=3%>Serpente das Ondas</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "Aumenta os PV máximos das seguintes unidades:\n• <indent=3%>Patrulheiros</indent>\n• <indent=3%>Ceifadores Sombrios</indent>\n• <indent=3%>Caminhante de Guerra</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "Aumenta os PV máximos de Santuários de Escuta e veículos."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "Todas as unidades produzidas em Portais dos Aspectos e Portais de Vaul começam com Nível de Veteranice 1.\n\nNão se aplica a:\n• <indent=3%>Lorde Espectral</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "Todas as unidades produzidas em Portais de Apoio começam com Nível de Veteranice 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "Aumenta os PV máximos das seguintes unidades:\n• <indent=3%>Caminhante de Guerra</indent>\n• <indent=3%>Lorde Espectral</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "Salto Celeste"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Sobrecarga de Fusão"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "Sobrecarga de Fusão"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "Guerra Mental"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "Lança-mísseis"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "Sobrecarga do Canhão Estelar"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "Aumenta o ganho de Poder Psíquico."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "Sistema de Comunicação de Patrulheiros"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Sobrecarga de Fusão"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "Lança-mísseis"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "Aumenta o dano causado e reduz o dano sofrido por todas as unidades Eldar."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "Aumenta o ganho de Poder Psíquico e todo o dano causado por todas as unidades."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "Arma de Fusão: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "Arma de Fusão: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>Dispara um feixe concentrado contra o inimigo designado</indent>\n• <indent=3%>Ignora cobertura</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "Tiro do Ceifador"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "Lança-mísseis"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "Sobrecarga do Canhão Estelar"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "Uma Asa Noturna bombardeia o local designado, causando dano a tudo dentro do alcance."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "Mobiliza a Guarda Espectral no local designado."
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "Unidades ganham EXP em combate. A Veteranice é obtida ao atingir certos limites de EXP.\n\nCada Nível de Veteranice aumenta os PV máximos da unidade.\n\nUnidades Eldar também causam mais dano a cada Nível de Veteranice."
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "Veteranice - Eldar"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "Banshees Uivantes"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "Banshees Uivantes"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "Escorpiões Atacantes"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "Bruxo"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "Vidente"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "Lorde Espectral"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "Lorde Espectral"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>Armada com um Canhão Shuriken</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "Portal da Teia"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "Ceifadores Sombrios"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "Ceifadores Sombrios"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "Dragões de Fogo"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "Falcão"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "Prisma de Fogo"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "Patrulheiros"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "Guardiões Defensores"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "Guardiões Defensores"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "Caminhante de Guerra"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "Caminhante de Guerra"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "Esquadrão de Motojatos"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "Autarca"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "Serpente das Ondas"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "Serpente das Ondas"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "Avatar de Khaine"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "Avatar de Khaine"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "Avatar de Khaine"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "Guarda Espectral"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Fusão</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>Melhora o equipamento da unidade</indent>\n• <indent=3%>Aumenta os PV máximos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Salto Celeste</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Fusão</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "Guerra Mental"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "Melhora a habilidade <b>Guerra Mental</b> para <b>Relâmpago Sobrenatural</b>. Aumenta a área de efeito."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Lança-mísseis"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lança-mísseis</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga do Canhão Estelar</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "Aumenta o ganho de Poder Psíquico."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "Sistema de Comunicação de Patrulheiros"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Fusão</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Lança-mísseis"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "Santuário de Escuta I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "Santuário de Escuta II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "Santuário de Escuta III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>Dispara um feixe concentrado contra o inimigo designado</indent>\n• <indent=3%>Ignora cobertura</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "Aumenta o ganho de Poder Psíquico e todo o dano causado por todas as unidades."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro do Ceifador</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Aumenta a velocidade de movimento</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Arma de Fusão: Sobrecarga</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "Desbloqueia Ceifadores Sombrios, Caminhantes de Guerra e mais pesquisas."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "Desbloqueia Falcões, Serpentes das Ondas e mais pesquisas."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "Desbloqueia a Guarda Espectral, Lordes Espectrais e mais pesquisas."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Lança-mísseis"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>Eficaz contra armadura</indent>\n• <indent=3%>Causa dano em área</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga do Canhão Estelar</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "Sobrecarga do Canhão Estelar"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "Canhão Shuriken/Espada de Energia"
+  ]
+ }
+}

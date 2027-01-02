@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "Eldarlar",
+  "Farseer": "Uzakgören",
+  "Seer of the craftworld, reading the skein of fate.": "Kaderin ipliklerini okuyan zanaatdünya kâhini.",
+  "Autarch": "Otark",
+  "Master of every path of war, striking from the webway.": "Ağyolu'ndan vuran, savaşın her yolunun ustası.",
+  "Warlock": "Savaşkâhini",
+  "Battle seer who walks beside the Guardians.": "Koruyucuların yanında yürüyen muharebe kâhini.",
+  "Avatar of Khaine": "Khaine'in Avatarı",
+  "The Bloody-Handed God made manifest in burning iron.": "Yanan demirde vücut bulan Eli Kanlı Tanrı.",
+  "Phoenix Lord": "Anka Lordu",
+  "First and greatest of her Aspect, a legend that walks again.": "Veçhesinin ilki ve en büyüğü, yeniden yürüyen bir efsane.",
+  "Psychic Might": "Ruhsezi Kudreti",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Kâhinler tarafından zamanla toplanır; Ruh Mabetleri ve Ağyolu Geçitleri bunu hızlandırır.",
+  "Short-Range Infantry": "Kısa Menzilli Piyade",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Hızlı hareket eder</indent>",
+  "Plasma Grenades": "Plazma El Bombaları",
+  "Mark Target": "Hedefi İşaretle",
+  "Redeployment Time": "Yeniden Konuşlandırma Süresi",
+  "Commander": "Komutan",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>D-Topu Aşırı Yüklemesi</b></indent>",
+  "Fleet of Foot": "Tez Ayak",
+  "Moves much faster for a duration.": "Bir süreliğine çok daha hızlı hareket eder.",
+  "Banshee Howl": "Banşi Uluması",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Missile Salvo": "Füze Salvosu",
+  "Increases attack speed for a duration.": "Bir süreliğine saldırı hızını artırır.",
+  "Hollow Armour": "İçi Boş Zırh",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Run Them Down": "Peşlerini Bırakma",
+  "Deals more damage to retreating enemies.": "Geri çekilen düşmanlara daha fazla hasar verir.",
+  "Crushing Stride": "Ezen Adımlar",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Hit and Run": "Vur Kaç",
+  "Moves much faster and takes less damage for a duration.": "Bir süreliğine çok daha hızlı hareket eder ve daha az hasar alır.",
+  "Holo-fields": "Holo Alanları",
+  "Living Legend": "Yaşayan Efsane",
+  "Eldar nearby deal more damage and move faster.": "Yakındaki Eldarlar daha fazla hasar verir ve daha hızlı hareket eder.",
+  "Serpent Shield": "Yılan Kalkanı",
+  "Guide": "Yol Göster",
+  "Units in range attack faster for a duration.": "Menzildeki birimler bir süreliğine daha hızlı saldırır.",
+  "Skyleap": "Göğe Sıçrayış",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Hedef konuma sıçrar, engelleri görmezden gelir ve indiğinde alan hasarı verir. Önce birimden ayrılır.",
+  "Destructor": "Yıkıcı",
+  "Launch psychic fire at target location, dealing area damage.": "Hedef konuma alan hasarı veren ruhsezi ateşi fırlatır.",
+  "Khaine's Onslaught": "Khaine'in Akını",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer. Önce birimden ayrılır.",
+  "Burning Aura": "Yanan Aura",
+  "Enemies close to the Commander take damage and lose Armour.": "Komutan'ın yakınındaki düşmanlar hasar alır ve zırh kaybeder.",
+  "Missile Launcher": "Füzeatar",
+  "Launch missiles at target enemy, dealing area damage.": "Hedef düşmana alan hasarı veren füzeler fırlatır.",
+  "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
+  "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
+  "Wraithbone Mending": "Tayfkemiği Onarımı",
+  "Guiding Runes": "Yol Gösteren Runlar",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Hedef konumda bir ruhsezi yıldırımı fırtınası kopar, menzildeki her şeye bir süreliğine ağır alan hasarı verir.",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Birimi Dalan Şahinlere dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Göğe Sıçrayış</b></indent>",
+  "Missile Infantry": "Füzeli Piyade",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Çok uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Salvolar hâlinde ateş eder</indent>\n• <indent=3%>Hareket ederken ateşlenemez</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Uzaktan görülemez</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi çok yüksektir</indent>\n• <indent=3%>Kaçan düşmanlar için ölümcüldür</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Uluması düşmanları zayıflatır</indent>\n• <indent=3%>Şahinlere dönüşebilir</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Tüm hedeflere karşı son derece etkilidir</indent>\n• <indent=3%>Kalkan kaldırabilir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Füze fırlatabilir</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte durdurulamaz</indent>\n• <indent=3%>Yakındaki Eldarları güçlendirir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "Wraithguard Awakening": "Tayf Muhafızı Uyanışı",
+  "D-Cannon Overcharge": "D-Topu Aşırı Yüklemesi",
+  "Master Strategist": "Usta Stratejist",
+  "Fusion Overcharge": "Füzyon Aşırı Yüklemesi",
+  "Autarch's Command": "Otark'ın Emri",
+  "Starcannon Overcharge": "Yıldız Topu Aşırı Yüklemesi",
+  "Missile Launchers": "Füzeatarlar",
+  "Veiled Command": "Örtülü Komuta",
+  "Khaine's Presence": "Khaine'in Varlığı",
+  "Khaine's Presence: Molten Hide": "Khaine'in Varlığı: Erimiş Deri",
+  "Reaper Shot": "Biçen Atışı",
+  "Plasma Charge": "Plazma Patlayıcısı",
+  "Spear of Khaine": "Khaine'in Mızrağı",
+  "Exarch: Chainsabre and Fusion Pistol": "Eksark: Testere Pala ve Füzyon Tabancası",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "Şahin Eksarkı: Testere Pala ve Füzyon Tabancası",
+  "Exarch: Shuriken Cannon": "Eksark: Şuriken Topu",
+  "Reaper Shot: Honed": "Biçen Atışı: Bilenmiş",
+  "Fusion Gun: Overcharge": "Füzyon Silahı: Aşırı Yükleme",
+  "Seer Staff": "Kâhin Asası",
+  "Jinx": "Uğursuzluk",
+  "Seer's Guidance: Fury": "Kâhinin Rehberliği: Hiddet",
+  "Warlock's Escort": "Savaşkâhininin Refakati",
+  "Runes of Life": "Yaşam Runları",
+  "Long-range Catapults": "Uzun Menzilli Mancınıklar",
+  "Reaper Launcher": "Biçen Füzeatarı",
+  "Seer's Guidance": "Kâhinin Rehberliği",
+  "Healing Stones": "Şifa Taşları",
+  "Eldritch Lightning": "Kadim Yıldırım",
+  "Witchblade": "Cadı Kılıcı",
+  "Molten Iron Skin": "Erimiş Demir Ten",
+  "Avenger Catapult": "İntikamcı Mancınığı",
+  "Fusion Gun": "Füzyon Silahı",
+  "Protect": "Koru",
+  "Embolden": "Yüreklendir",
+  "Molten Body": "Erimiş Beden",
+  "Exarch: Executioner and Fusion Pistol": "Eksark: Cellat Kılıcı ve Füzyon Tabancası",
+  "Hawk Exarch: Executioner and Fusion Pistol": "Şahin Eksarkı: Cellat Kılıcı ve Füzyon Tabancası",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "Şahin Eksarkı: Güç Kılıcı ve Füzyon Tabancası",
+  "Wailing Doom": "Feryat Eden Kıyamet",
+  "Blade of Khaine": "Khaine'in Kılıcı",
+  "Searing Flames": "Kavuran Alevler",
+  "Dread of Khaine": "Khaine'in Dehşeti",
+  "Exarch: Power Blade and Flame Pistol": "Eksark: Güç Kılıcı ve Alev Tabancası",
+  "Hawk Exarch: Power Blade and Flame Pistol": "Şahin Eksarkı: Güç Kılıcı ve Alev Tabancası",
+  "Avenger Catapults": "İntikamcı Mancınıkları",
+  "Shuriken Cannon": "Şuriken Topu",
+  "D-Cannon": "D-Topu",
+  "Twin Bright Lances": "İkiz Parlak Mızrak",
+  "Mind War": "Zihin Savaşı",
+  "Quicken": "Hızlandır",
+  "Axe of Khaine": "Khaine'in Baltası",
+  "Khaine's Wrath": "Khaine'in Gazabı",
+  "Bloody-Handed": "Eli Kanlı",
+  "Iron and Blood": "Demir ve Kan",
+  "Empower": "Güçlendir",
+  "Brightlance Platform": "Parlak Mızrak Platformu",
+  "Exarch: Executioner and Shuriken Pistol": "Eksark: Cellat Kılıcı ve Şuriken Tabancası",
+  "Exarch: Power Blade and Shuriken Pistol": "Eksark: Güç Kılıcı ve Şuriken Tabancası",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "Şahin Eksarkı: Cellat Kılıcı ve Şuriken Tabancası",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "Şahin Eksarkı: Güç Kılıcı ve Şuriken Tabancası",
+  "Leader: Executioner and Fusion Pistol": "Lider: Cellat Kılıcı ve Füzyon Tabancası",
+  "Heavy Wraithcannon": "Ağır Tayf Topu",
+  "Bright Lance": "Parlak Mızrak",
+  "Aspect Armour": "Veçhe Zırhı",
+  "Flamers": "Alevsaçanlar",
+  "Leader: Power Blade and Flame Pistol": "Lider: Güç Kılıcı ve Alev Tabancası",
+  "Twin Starcannons": "İkiz Yıldız Topu",
+  "Webway Reinforcement": "Ağyolu Takviyesi",
+  "Dragon's Breath Flamer": "Ejder Nefesi Alevsaçanı",
+  "Defiant Spirit": "Meydan Okuyan Ruh",
+  "Platform Shielding I": "Platform Kalkanı I",
+  "Platform Shielding II": "Platform Kalkanı II",
+  "Shrine Wards I": "Mabet Tılsımları I",
+  "Shrine Wards II": "Mabet Tılsımları II",
+  "Shrine Wards III": "Mabet Tılsımları III",
+  "Veteran Pilots": "Kıdemli Pilotlar",
+  "Psychic Storm": "Ruhsezi Fırtınası",
+  "Dark Reapers Reinforcements": "Kara Biçen Takviyeleri",
+  "Wraithguard from the Webway": "Ağyolu'ndan Gelen Tayf Muhafızları",
+  "Call the Swooping Hawks": "Dalan Şahinleri Çağır",
+  "Plasma Grenade Launchers": "Plazma Bomba Atarları",
+  "Firepikes": "Ateş Kargıları",
+  "Shrine Bastion": "Mabet Burcu",
+  "Shrine Stronghold": "Mabet Kalesi",
+  "Psychic Scream": "Ruhsezi Çığlığı",
+  "Wraithbone Reinforcement": "Tayfkemiği Takviyesi",
+  "Mesh Armour I": "Örgü Zırh I",
+  "Mesh Armour II": "Örgü Zırh II",
+  "Mesh Armour III": "Örgü Zırh III",
+  "Laser Lances": "Lazer Mızrakları",
+  "Doom": "Kıyamet",
+  "Shadow Cloak": "Gölge Pelerini",
+  "Aspect Mastery": "Veçhe Ustalığı",
+  "Aspect Mastery II": "Veçhe Ustalığı II",
+  "Aspect Mastery III": "Veçhe Ustalığı III",
+  "Ancestral Memory": "Ata Hafızası",
+  "Aspect Portal Attunement": "Veçhe Portalı Uyumlaması",
+  "Aspect Mesh": "Veçhe Örgüsü",
+  "Runes of Battle": "Savaş Runları",
+  "Eldritch Storm": "Kadim Fırtına",
+  "Runes of Warding": "Koruma Runları",
+  "Jetbike Squadron Reinforcements": "Jet Motosikleti Filosu Takviyeleri",
+  "D-Scythes": "D-Tırpanları",
+  "Greater Aspect Portal": "Büyük Veçhe Portalı",
+  "Greater Support Portal": "Büyük Destek Portalı",
+  "Greater Vaul Portal": "Büyük Vaul Portalı",
+  "Webway Gate Capacity": "Ağyolu Geçidi Kapasitesi",
+  "Webway Portal": "Ağyolu Portalı",
+  "Nightwing Strike": "Gecekanat Saldırısı",
+  "Farsight": "Uzakgörü",
+  "Starshot Missiles": "Yıldız Atımı Füzeleri",
+  "Fire Prism": "Ateş Prizması",
+  "Fortune": "Talih",
+  "Twin Shuriken Cannons": "İkiz Şuriken Topu",
+  "Webway Portal Wards": "Ağyolu Portalı Tılsımları",
+  "Cameleoline Cloaks": "Kameleolin Pelerinler",
+  "Paths of War": "Savaşın Yolları",
+  "Wraithbone Lattice": "Tayfkemiği Kafesi",
+  "Falcon": "Doğan",
+  "Prism Cannon": "Prizma Topu",
+  "Webway Portal Weapons": "Ağyolu Portalı Silahları",
+  "Falcon Holo-fields I": "Doğan Holo Alanları I",
+  "Falcon Holo-fields II": "Doğan Holo Alanları II",
+  "Path of the Warrior": "Savaşçının Yolu",
+  "Scatter Laser": "Saçılımlı Lazer",
+  "Battle Focus": "Savaş Odağı",
+  "Spirit Stones": "Ruh Taşları",
+  "Pathfinder Wards": "Yolbulan Tılsımları",
+  "Pathfinder Wards II": "Yolbulan Tılsımları II",
+  "Wraithbone Plating I": "Tayfkemiği Kaplaması I",
+  "Wraithbone Plating II": "Tayfkemiği Kaplaması II",
+  "Wraithlord": "Tayf Lordu",
+  "Plasma Output I": "Plazma Verimi I",
+  "Plasma Output II": "Plazma Verimi II",
+  "Plasma Output III": "Plazma Verimi III",
+  "Webway Reserves": "Ağyolu İhtiyat Kuvvetleri",
+  "Howling Banshees": "Uluyan Banşiler",
+  "Swooping Hawks": "Dalan Şahinler",
+  "Soul Shrine": "Ruh Mabedi",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "War Shout": "Savaş Haykırışı",
+  "Restorative Runes": "İyileştirici Runlar",
+  "Swift Claim": "Süratli Sahiplenme",
+  "Swift Claim II": "Süratli Sahiplenme II",
+  "Plasma Conduits I": "Plazma Kanalları I",
+  "Plasma Conduits II": "Plazma Kanalları II",
+  "Plasma Conduits III": "Plazma Kanalları III",
+  "Swift Reserves": "Süratli İhtiyat Kuvvetleri",
+  "Wave Serpent": "Dalga Yılanı",
+  "Listening Shrine": "Dinleme Mabedi",
+  "Guardian Defenders": "Savunma Koruyucuları",
+  "Webway Gate": "Ağyolu Geçidi",
+  "Striking Scorpions": "Saldıran Akrepler",
+  "Dark Reapers": "Kara Biçenler",
+  "Wraithguard": "Tayf Muhafızları",
+  "Aspect Portal": "Veçhe Portalı",
+  "Support Portal": "Destek Portalı",
+  "Vaul Portal": "Vaul Portalı",
+  "Shuriken Platform": "Şuriken Platformu",
+  "Heavy Brightlance Platform": "Ağır Parlak Mızrak Platformu",
+  "Phoenix Charge": "Anka Hücumu",
+  "Warrior Focus": "Savaşçı Odağı",
+  "Rangers": "Korucular",
+  "Storm Guardians": "Fırtına Koruyucuları",
+  "Jetbike Squadron": "Jet Motosikleti Filosu",
+  "War Walker": "Savaş Yürüyücüsü",
+  "Power Node": "Güç Nodu",
+  "Exarchs": "Eksarklar",
+  "Fire Dragons": "Ateş Ejderhaları",
+  "Webway Assembly": "Ağyolu Tertibatı",
+  "Ulthwe": "Ulthwé",
+  "Alaitoc": "Alaitoc",
+  "Ava-Nile": "Ava-Nile",
+  "Biel-Tan": "Biel-Tan",
+  "Il-Kaithe": "Il-Kaithe",
+  "Iyanden": "Iyanden",
+  "Menaan": "Menaan",
+  "Saim-Hann": "Saim-Hann",
+  "Ranger": "Korucu",
+  "Guardian": "Koruyucu",
+  "Storm Guardian": "Fırtına Koruyucusu",
+  "Banshee": "Banşi",
+  "Banshee Exarch": "Banşi Eksarkı",
+  "Swooping Hawk": "Dalan Şahin",
+  "Hawk Exarch": "Şahin Eksarkı",
+  "Scorpion": "Akrep",
+  "Dark Reaper": "Kara Biçen",
+  "Reaper Exarch": "Biçen Eksarkı",
+  "Reaper Exarch Cannon": "Şuriken Toplu Biçen Eksarkı",
+  "Fire Dragon": "Ateş Ejderhası",
+  "Jetbike": "Jet Motosikleti",
+  "Wraithlord Dcannon": "D-Toplu Tayf Lordu",
+  "War Walker Lance": "Mızraklı Savaş Yürüyücüsü",
+  "Wave Serpent Lance": "Mızraklı Dalga Yılanı",
+  "Autarch Catapult": "Mancınıklı Otark",
+  "Autarch Fusion": "Füzyonlu Otark",
+  "Avatar": "Avatar",
+  "Headquarters": "Karargâh",
+  "Aspect Portal 2": "Veçhe Portalı 2",
+  "Support Portal 2": "Destek Portalı 2",
+  "Listening Post": "Dinleme Karakolu",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Generator": "Jeneratör",
+  "Platform": "Platform",
+  "Platform Lance": "Mızraklı Platform",
+  "Platform Heavy": "Ağır Platform"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>Şuriken Topu kullanır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "Ağyolu Portalı"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "Ağyolu Tertibatı"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "Dinleme Mabedi I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Yıldız Topu kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "Dinleme Mabedi II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Parlak Mızrak kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "Dinleme Mabedi III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "Veçhe Portalı"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "Veçhe Portalı"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "Destek Portalı"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "Destek Portalı"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "Vaul Portalı"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "Vaul Portalı"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "Ağyolu Geçidi"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "Ruh Mabedi"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "Ağır Parlak Mızrak Platformu"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "Ağır Parlak Mızrak Platformu"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "Şuriken Platformu"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "Şuriken Platformu"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "Geliştirilmiş yapı gerektirir: Vaul Portalı"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "Veçhe Portalı İnşa Et"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "Destek Portalı İnşa Et"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "Vaul Portalı İnşa Et"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "Zanaatdünya seçkinlerini üretmek için inşa et"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "Ağyolu Geçidi İnşa Et"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "Ruh Mabedi İnşa Et"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "Araştırma Mevcut: Veçhe Portalı"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "Araştırma Mevcut: Veçhe Portalı"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "Araştırma Mevcut: Destek Portalı"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "Araştırma Mevcut: Destek Portalı"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "Araştırma Mevcut: Vaul Portalı"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "Araştırma Mevcut: Vaul Portalı"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "Araştırma Mevcut: Ruh Mabedi"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "Geliştirme Mevcut: Veçhe Portalı"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "Geliştirme Mevcut: Destek Portalı"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "Geliştirme Mevcut: Vaul Portalı"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "Vaul Portallarında üretilen birimlerin verdiği hasarı artırır."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "Jet Motosikleti Filolarının verdiği yakın dövüş hasarını artırır."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "Tayf Muhafızlarının üretim süresini ve İhtiyat Kuvvetleri üretim süresini önemli ölçüde kısaltır."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "Vaul Portallarında üretilen birimlerin tecrübe kazancını artırır."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "Zanaatdünya Kahramanları"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "Veçhe Portalında üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "Ağyolu Geçitlerinin maksimum kapasitesini artırır."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "İhtiyat Kuvvetleri'nden ve Ağyolu Geçidinden gelen birimlerin konuşlandırma süresini kısaltır.\n\nAğyolu Tertibatı menzili dışındaki yapıların ek konuşlandırma süresini kaldırır."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Korucular</indent>\n• <indent=3%>Savunma Koruyucuları</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "Şu birimlerin Korunmasız Kurtarışını artırır:\n• <indent=3%>Tayf Lordu</indent>\n• <indent=3%>Doğan ve Ateş Prizması</indent>\n• <indent=3%>Dalga Yılanı</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Korucular</indent>\n• <indent=3%>Kara Biçenler</indent>\n• <indent=3%>Savaş Yürüyücüsü</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "Dinleme Mabetlerinin ve araçların maksimum canını artırır."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "Veçhe Portalında ve Vaul Portallarında üretilen tüm birimler 1. seviye Kıdemle başlar.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Tayf Lordu</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "Destek Portallarında üretilen tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Savaş Yürüyücüsü</indent>\n• <indent=3%>Tayf Lordu</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "Göğe Sıçrayış"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Füzyon Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "Füzyon Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "Zihin Savaşı"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "Füzeatar"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "Yıldız Topu Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "Ruhsezi Kudreti kazancını artırır."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "Korucu İletişim Ağı"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Füzyon Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "Füzeatar"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "Tüm Eldar birimlerinin verdiği hasarı artırır ve aldığı hasarı azaltır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "Ruhsezi Kudreti kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "Füzyon Silahı: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "Füzyon Silahı: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>Hedef düşmana odaklanmış bir ışın ateşler</indent>\n• <indent=3%>Siperleri yadsır</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "Biçen Atışı"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "Füzeatar"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "Yıldız Topu Aşırı Yüklemesi"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "Bir Gecekanat, hedef konumu bombalar ve menzildeki her şeye hasar verir."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "Hedef konuma Tayf Muhafızları konuşlandır."
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "Birimler çatışmadan tecrübe kazanır. Belirli tecrübe eşiklerinde Kıdem elde edilir.\n\nHer Kıdem seviyesi, birimin maksimum canını artırır.\n\nEldar birimlerinin verdiği hasar da her Kıdem seviyesiyle artar."
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "Eldar Kıdemi"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "Uluyan Banşiler"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "Uluyan Banşiler"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "Saldıran Akrepler"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "Savaşkâhini"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "Uzakgören"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "Tayf Lordu"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "Tayf Lordu"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>Şuriken Topu kullanır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "Ağyolu Portalı"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "Kara Biçenler"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "Kara Biçenler"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "Ateş Ejderhaları"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "Doğan"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "Ateş Prizması"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "Korucular"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "Savunma Koruyucuları"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "Savunma Koruyucuları"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "Savaş Yürüyücüsü"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "Savaş Yürüyücüsü"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "Jet Motosikleti Filosu"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "Otark"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "Dalga Yılanı"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "Dalga Yılanı"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "Khaine'in Avatarı"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "Khaine'in Avatarı"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "Khaine'in Avatarı"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "Tayf Muhafızları"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>Birimin ekipmanını geliştirir</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Göğe Sıçrayış</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "Zihin Savaşı"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "<b>Zihin Savaşı</b> kabiliyetini <b>Kadim Yıldırım</b> olarak geliştirir. Etki alanını genişletir."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Füzeatar"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzeatar</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Yıldız Topu Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "Ruhsezi Kudreti kazancını artırır."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "Korucu İletişim Ağı"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Füzeatar"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "Dinleme Mabedi I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "Dinleme Mabedi II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "Dinleme Mabedi III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>Hedef düşmana odaklanmış bir ışın ateşler</indent>\n• <indent=3%>Siperleri yadsır</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "Ruhsezi Kudreti kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Biçen Atışı</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Füzyon Silahı: Aşırı Yükleme</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "Kara Biçenleri, Savaş Yürüyücülerini ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "Doğanları, Dalga Yılanlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "Tayf Muhafızlarını, Tayf Lortlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Füzeatar"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>Zırhlara karşı etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Yıldız Topu Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "Yıldız Topu Aşırı Yüklemesi"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "Şuriken Topu/Güç Kılıcı"
+  ]
+ }
+}

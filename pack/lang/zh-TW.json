@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "靈族",
+  "Farseer": "先知",
+  "Seer of the craftworld, reading the skein of fate.": "方舟世界的先知，解讀命運的絲線。",
+  "Autarch": "司戰",
+  "Master of every path of war, striking from the webway.": "精通所有戰爭之道，自網道發動打擊。",
+  "Warlock": "戰巫",
+  "Battle seer who walks beside the Guardians.": "與守護者並肩同行的戰鬥先知。",
+  "Avatar of Khaine": "凱恩化身",
+  "The Bloody-Handed God made manifest in burning iron.": "血手之神以熾熱鋼鐵之軀顯現於世。",
+  "Phoenix Lord": "鳳凰領主",
+  "First and greatest of her Aspect, a legend that walks again.": "其支派最初也最偉大的戰士，再度行走於世的傳奇。",
+  "Psychic Might": "靈能之力",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "由先知隨時間積聚；靈魂神龕與網道之門可加快積聚。",
+  "Short-Range Infantry": "短射程步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚燒整個小隊</indent>\n• <indent=3%>移動迅速</indent>",
+  "Plasma Grenades": "電漿手榴彈",
+  "Mark Target": "標記目標",
+  "Redeployment Time": "重新部署時間",
+  "Commander": "指揮官",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>畸變砲超載</b></indent>",
+  "Fleet of Foot": "健步如飛",
+  "Moves much faster for a duration.": "一段時間內大幅提升移動速度。",
+  "Banshee Howl": "女妖嚎叫",
+  "Enemies in range move slower and deal less damage for a duration.": "一段時間內，範圍內的敵人移動速度減慢，造成的傷害降低。",
+  "Missile Salvo": "飛彈齊射",
+  "Increases attack speed for a duration.": "一段時間內提升攻擊速度。",
+  "Hollow Armour": "空洞護甲",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Run Them Down": "窮追猛打",
+  "Deals more damage to retreating enemies.": "對撤退中的敵人造成更多傷害。",
+  "Crushing Stride": "碾壓步伐",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。",
+  "Hit and Run": "打帶跑",
+  "Moves much faster and takes less damage for a duration.": "一段時間內大幅提升移動速度，並降低受到的傷害。",
+  "Holo-fields": "全像力場",
+  "Living Legend": "活傳奇",
+  "Eldar nearby deal more damage and move faster.": "提升附近靈族造成的傷害與移動速度。",
+  "Serpent Shield": "波蛇護盾",
+  "Guide": "引導",
+  "Units in range attack faster for a duration.": "一段時間內提升範圍內單位的攻擊速度。",
+  "Skyleap": "凌空躍升",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "躍向目標位置，無視障礙物，並在落地時造成範圍傷害。會先與單位分離。",
+  "Destructor": "毀滅術",
+  "Launch psychic fire at target location, dealing area damage.": "朝目標位置發射靈能之火，造成範圍傷害。",
+  "Khaine's Onslaught": "凱恩猛攻",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。會先與單位分離。",
+  "Burning Aura": "燃燒氣場",
+  "Enemies close to the Commander take damage and lose Armour.": "靠近指揮官的敵人會受到傷害並失去護甲。",
+  "Missile Launcher": "飛彈發射器",
+  "Launch missiles at target enemy, dealing area damage.": "朝目標敵人發射飛彈，造成範圍傷害。",
+  "Increases damage dealt by units in range for a duration.": "一段時間內提升範圍內單位造成的傷害。",
+  "Increases damage dealt by the Commander.": "提升指揮官造成的傷害。",
+  "Wraithbone Mending": "靈骨癒合",
+  "Guiding Runes": "引導符文",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "靈能閃電風暴在目標位置爆發，一段時間內對範圍內的一切事物造成大量範圍傷害。",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>將此單位轉變為俯衝之鷹</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>凌空躍升</b></indent>",
+  "Missile Infantry": "飛彈步兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>長射程效果佳</indent>\n• <indent=3%>以齊射開火</indent>\n• <indent=3%>移動時無法發射</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>遠距離無法被偵測</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>機動性極高</indent>\n• <indent=3%>對逃跑的敵人極為致命</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>嚎叫可削弱敵人</indent>\n• <indent=3%>可轉變為俯衝之鷹</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>對所有目標效果極佳</indent>\n• <indent=3%>可展開護盾</indent>\n• <indent=3%>耐力極高</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>遠近程效果皆佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可發射飛彈</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近戰中銳不可當</indent>\n• <indent=3%>強化附近靈族</indent>\n• <indent=3%>耐力極高</indent>",
+  "Wraithguard Awakening": "冥靈衛士甦醒",
+  "D-Cannon Overcharge": "畸變砲超載",
+  "Master Strategist": "戰略大師",
+  "Fusion Overcharge": "聚變超載",
+  "Autarch's Command": "司戰號令",
+  "Starcannon Overcharge": "星辰砲超載",
+  "Missile Launchers": "飛彈發射器",
+  "Veiled Command": "隱匿號令",
+  "Khaine's Presence": "凱恩威儀",
+  "Khaine's Presence: Molten Hide": "凱恩威儀：熔岩外皮",
+  "Reaper Shot": "死神射擊",
+  "Plasma Charge": "電漿炸藥",
+  "Spear of Khaine": "凱恩之矛",
+  "Exarch: Chainsabre and Fusion Pistol": "主祭：鏈軍刀與聚變手槍",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "俯衝之鷹主祭：鏈軍刀與聚變手槍",
+  "Exarch: Shuriken Cannon": "主祭：星鏢砲",
+  "Reaper Shot: Honed": "死神射擊：精進",
+  "Fusion Gun: Overcharge": "聚變槍：超載",
+  "Seer Staff": "先知法杖",
+  "Jinx": "厄咒",
+  "Seer's Guidance: Fury": "先知引導：狂怒",
+  "Warlock's Escort": "戰巫護衛隊",
+  "Runes of Life": "生命符文",
+  "Long-range Catapults": "長射程星鏢槍",
+  "Reaper Launcher": "死神發射器",
+  "Seer's Guidance": "先知引導",
+  "Healing Stones": "治療之石",
+  "Eldritch Lightning": "祕能閃電",
+  "Witchblade": "巫刃",
+  "Molten Iron Skin": "熔鐵肌膚",
+  "Avenger Catapult": "復仇者星鏢槍",
+  "Fusion Gun": "聚變槍",
+  "Protect": "保護",
+  "Embolden": "激勵",
+  "Molten Body": "熔岩之軀",
+  "Exarch: Executioner and Fusion Pistol": "主祭：處決者之刃與聚變手槍",
+  "Hawk Exarch: Executioner and Fusion Pistol": "俯衝之鷹主祭：處決者之刃與聚變手槍",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "俯衝之鷹主祭：動力刃與聚變手槍",
+  "Wailing Doom": "哀嚎末日",
+  "Blade of Khaine": "凱恩之刃",
+  "Searing Flames": "灼熱烈焰",
+  "Dread of Khaine": "凱恩之懼",
+  "Exarch: Power Blade and Flame Pistol": "主祭：動力刃與火焰手槍",
+  "Hawk Exarch: Power Blade and Flame Pistol": "俯衝之鷹主祭：動力刃與火焰手槍",
+  "Avenger Catapults": "復仇者星鏢槍",
+  "Shuriken Cannon": "星鏢砲",
+  "D-Cannon": "畸變砲",
+  "Twin Bright Lances": "雙聯明亮光矛",
+  "Mind War": "心靈戰爭",
+  "Quicken": "加速",
+  "Axe of Khaine": "凱恩之斧",
+  "Khaine's Wrath": "凱恩之怒",
+  "Bloody-Handed": "血手",
+  "Iron and Blood": "鐵與血",
+  "Empower": "賦能",
+  "Brightlance Platform": "明亮光矛平台",
+  "Exarch: Executioner and Shuriken Pistol": "主祭：處決者之刃與星鏢手槍",
+  "Exarch: Power Blade and Shuriken Pistol": "主祭：動力刃與星鏢手槍",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "俯衝之鷹主祭：處決者之刃與星鏢手槍",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "俯衝之鷹主祭：動力刃與星鏢手槍",
+  "Leader: Executioner and Fusion Pistol": "隊長：處決者之刃與聚變手槍",
+  "Heavy Wraithcannon": "重型冥靈砲",
+  "Bright Lance": "明亮光矛",
+  "Aspect Armour": "支派護甲",
+  "Flamers": "噴火器",
+  "Leader: Power Blade and Flame Pistol": "隊長：動力刃與火焰手槍",
+  "Twin Starcannons": "雙聯星辰砲",
+  "Webway Reinforcement": "網道強化",
+  "Dragon's Breath Flamer": "龍息噴火器",
+  "Defiant Spirit": "不屈之魂",
+  "Platform Shielding I": "平台護盾 I",
+  "Platform Shielding II": "平台護盾 II",
+  "Shrine Wards I": "神龕結界 I",
+  "Shrine Wards II": "神龕結界 II",
+  "Shrine Wards III": "神龕結界 III",
+  "Veteran Pilots": "老練駕駛員",
+  "Psychic Storm": "靈能風暴",
+  "Dark Reapers Reinforcements": "黑暗死神援軍",
+  "Wraithguard from the Webway": "網道冥靈衛士",
+  "Call the Swooping Hawks": "召喚俯衝之鷹",
+  "Plasma Grenade Launchers": "電漿榴彈發射器",
+  "Firepikes": "烈焰長槍",
+  "Shrine Bastion": "神龕堡壘",
+  "Shrine Stronghold": "神龕要塞",
+  "Psychic Scream": "靈能尖嘯",
+  "Wraithbone Reinforcement": "靈骨強化",
+  "Mesh Armour I": "網織護甲 I",
+  "Mesh Armour II": "網織護甲 II",
+  "Mesh Armour III": "網織護甲 III",
+  "Laser Lances": "雷射長槍",
+  "Doom": "厄運",
+  "Shadow Cloak": "暗影斗篷",
+  "Aspect Mastery": "支派精通",
+  "Aspect Mastery II": "支派精通 II",
+  "Aspect Mastery III": "支派精通 III",
+  "Ancestral Memory": "先祖記憶",
+  "Aspect Portal Attunement": "支派傳送門調諧",
+  "Aspect Mesh": "支派網甲",
+  "Runes of Battle": "戰鬥符文",
+  "Eldritch Storm": "祕能風暴",
+  "Runes of Warding": "守護符文",
+  "Jetbike Squadron Reinforcements": "噴射機車中隊援軍",
+  "D-Scythes": "畸變鐮刀",
+  "Greater Aspect Portal": "大型支派傳送門",
+  "Greater Support Portal": "大型支援傳送門",
+  "Greater Vaul Portal": "大型瓦爾傳送門",
+  "Webway Gate Capacity": "網道之門容量",
+  "Webway Portal": "網道傳送門",
+  "Nightwing Strike": "夜翼空襲",
+  "Farsight": "遠見",
+  "Starshot Missiles": "星擊飛彈",
+  "Fire Prism": "火焰稜鏡戰車",
+  "Fortune": "幸運",
+  "Twin Shuriken Cannons": "雙聯星鏢砲",
+  "Webway Portal Wards": "網道傳送門結界",
+  "Cameleoline Cloaks": "變色斗篷",
+  "Paths of War": "戰爭之道",
+  "Wraithbone Lattice": "靈骨晶格",
+  "Falcon": "獵鷹戰車",
+  "Prism Cannon": "稜鏡砲",
+  "Webway Portal Weapons": "網道傳送門武器",
+  "Falcon Holo-fields I": "獵鷹戰車全像力場 I",
+  "Falcon Holo-fields II": "獵鷹戰車全像力場 II",
+  "Path of the Warrior": "戰士之道",
+  "Scatter Laser": "散射雷射砲",
+  "Battle Focus": "戰鬥專注",
+  "Spirit Stones": "靈魂石",
+  "Pathfinder Wards": "探路者結界",
+  "Pathfinder Wards II": "探路者結界 II",
+  "Wraithbone Plating I": "靈骨裝甲 I",
+  "Wraithbone Plating II": "靈骨裝甲 II",
+  "Wraithlord": "冥靈領主",
+  "Plasma Output I": "電漿輸出 I",
+  "Plasma Output II": "電漿輸出 II",
+  "Plasma Output III": "電漿輸出 III",
+  "Webway Reserves": "網道後備軍",
+  "Howling Banshees": "嚎哭女妖",
+  "Swooping Hawks": "俯衝之鷹",
+  "Soul Shrine": "靈魂神龕",
+  "Plasma Generator": "電漿發電機",
+  "War Shout": "戰爭吶喊",
+  "Restorative Runes": "復原符文",
+  "Swift Claim": "迅捷佔據",
+  "Swift Claim II": "迅捷佔據 II",
+  "Plasma Conduits I": "電漿導管 I",
+  "Plasma Conduits II": "電漿導管 II",
+  "Plasma Conduits III": "電漿導管 III",
+  "Swift Reserves": "迅捷後備軍",
+  "Wave Serpent": "波蛇運兵車",
+  "Listening Shrine": "監聽神龕",
+  "Guardian Defenders": "守護者防衛兵",
+  "Webway Gate": "網道之門",
+  "Striking Scorpions": "突擊天蠍",
+  "Dark Reapers": "黑暗死神",
+  "Wraithguard": "冥靈衛士",
+  "Aspect Portal": "支派傳送門",
+  "Support Portal": "支援傳送門",
+  "Vaul Portal": "瓦爾傳送門",
+  "Shuriken Platform": "星鏢平台",
+  "Heavy Brightlance Platform": "重型明亮光矛平台",
+  "Phoenix Charge": "鳳凰衝鋒",
+  "Warrior Focus": "戰士專注",
+  "Rangers": "遊俠",
+  "Storm Guardians": "風暴守護者",
+  "Jetbike Squadron": "噴射機車中隊",
+  "War Walker": "戰鬥行者",
+  "Power Node": "電力節點",
+  "Exarchs": "主祭",
+  "Fire Dragons": "火龍",
+  "Webway Assembly": "網道集會所",
+  "Ulthwe": "烏斯維",
+  "Alaitoc": "阿萊托克",
+  "Ava-Nile": "阿瓦尼爾",
+  "Biel-Tan": "比耶坦",
+  "Il-Kaithe": "伊凱斯",
+  "Iyanden": "伊揚登",
+  "Menaan": "梅納安",
+  "Saim-Hann": "賽恩漢",
+  "Ranger": "遊俠",
+  "Guardian": "守護者",
+  "Storm Guardian": "風暴守護者",
+  "Banshee": "嚎哭女妖",
+  "Banshee Exarch": "女妖主祭",
+  "Swooping Hawk": "俯衝之鷹",
+  "Hawk Exarch": "俯衝之鷹主祭",
+  "Scorpion": "突擊天蠍",
+  "Dark Reaper": "黑暗死神",
+  "Reaper Exarch": "死神主祭",
+  "Reaper Exarch Cannon": "死神主祭星鏢砲",
+  "Fire Dragon": "火龍",
+  "Jetbike": "噴射機車",
+  "Wraithlord Dcannon": "冥靈領主畸變砲",
+  "War Walker Lance": "戰鬥行者光矛",
+  "Wave Serpent Lance": "波蛇運兵車光矛",
+  "Autarch Catapult": "司戰星鏢槍",
+  "Autarch Fusion": "司戰聚變手槍",
+  "Avatar": "化身",
+  "Headquarters": "總部",
+  "Aspect Portal 2": "支派傳送門 2",
+  "Support Portal 2": "支援傳送門 2",
+  "Listening Post": "監聽站",
+  "Listening Post 2": "監聽站 2",
+  "Listening Post 3": "監聽站 3",
+  "Generator": "發電機",
+  "Platform": "平台",
+  "Platform Lance": "平台光矛",
+  "Platform Heavy": "重型平台"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>裝備星鏢砲</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "網道傳送門"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "網道集會所"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "監聽神龕 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備星辰砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "監聽神龕 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備明亮光矛</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "監聽神龕 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "支派傳送門"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "支派傳送門"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "支援傳送門"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "支援傳送門"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "瓦爾傳送門"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "瓦爾傳送門"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "網道之門"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "靈魂神龕"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "重型明亮光矛平台"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "重型明亮光矛平台"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "星鏢平台"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "星鏢平台"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "需要升級建築：瓦爾傳送門"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "建造支派傳送門"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "建造支援傳送門"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "建造瓦爾傳送門"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "建造以生產方舟世界精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "建造網道之門"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "建造靈魂神龕"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "可進行研究：支派傳送門"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "可進行研究：支派傳送門"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "可進行研究：支援傳送門"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "可進行研究：支援傳送門"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "可進行研究：瓦爾傳送門"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "可進行研究：瓦爾傳送門"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "可進行研究：靈魂神龕"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "可升級：支派傳送門"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "可升級：支援傳送門"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "可升級：瓦爾傳送門"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "提升瓦爾傳送門單位造成的傷害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "提升噴射機車中隊造成的近戰傷害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "大幅縮短冥靈衛士的生產時間與後備軍生產時間。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "提升瓦爾傳送門單位的經驗值獲得量。"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "方舟世界英雄"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "縮短支派傳送門單位的生產時間。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "提升網道之門的最大儲備量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "縮短後備軍與網道之門單位的部署時間。\n\n移除網道集會所範圍外建築的額外部署時間。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "提升下列單位的護甲：\n• <indent=3%>遊俠</indent>\n• <indent=3%>守護者防衛兵</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "提升下列單位的無敵豁免效果：\n• <indent=3%>冥靈領主</indent>\n• <indent=3%>獵鷹戰車與火焰稜鏡戰車</indent>\n• <indent=3%>波蛇運兵車</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "提升下列單位的最大生命值：\n• <indent=3%>遊俠</indent>\n• <indent=3%>黑暗死神</indent>\n• <indent=3%>戰鬥行者</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "增加監聽神龕與載具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "支派傳送門與瓦爾傳送門生產的所有單位初始即為老兵等級 1。\n\n不適用於：\n• <indent=3%>冥靈領主</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "支援傳送門生產的所有單位初始即為老兵等級 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "提升下列單位的最大生命值：\n• <indent=3%>戰鬥行者</indent>\n• <indent=3%>冥靈領主</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "凌空躍升"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "聚變超載"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "聚變超載"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "心靈戰爭"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "飛彈發射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "星辰砲超載"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "提升靈能之力獲得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "遊俠通訊陣列"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "聚變超載"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "飛彈發射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "提升所有靈族單位造成的傷害，並降低其受到的傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "提升靈能之力獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "聚變槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "聚變槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>朝目標敵人發射集中光束</indent>\n• <indent=3%>無視掩體</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "死神射擊"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "飛彈發射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "星辰砲超載"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "夜翼對目標位置進行轟炸，對範圍內的一切事物造成傷害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "將冥靈衛士部署至目標位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "單位可透過戰鬥獲得經驗值。達到特定經驗值門檻時會提升老兵等級。\n\n每提升一個老兵等級，單位的最大生命值都會增加。\n\n靈族單位每提升一個老兵等級，造成的傷害也會提升。"
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "靈族老兵等級"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "嚎哭女妖"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "嚎哭女妖"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "突擊天蠍"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "戰巫"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "先知"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "冥靈領主"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "冥靈領主"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>裝備星鏢砲</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "網道傳送門"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "黑暗死神"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "黑暗死神"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "火龍"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "獵鷹戰車"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "火焰稜鏡戰車"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "遊俠"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "守護者防衛兵"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "守護者防衛兵"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "戰鬥行者"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "戰鬥行者"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "噴射機車中隊"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "司戰"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "波蛇運兵車"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "波蛇運兵車"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "凱恩化身"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "凱恩化身"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "凱恩化身"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "冥靈衛士"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>聚變超載</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>升級單位裝備</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>凌空躍升</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>聚變超載</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "心靈戰爭"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "將<b>心靈戰爭</b>能力升級為<b>祕能閃電</b>。增加效果範圍。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "飛彈發射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>飛彈發射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>星辰砲超載</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "提升靈能之力獲得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "遊俠通訊陣列"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>聚變超載</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "飛彈發射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "監聽神龕 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "監聽神龕 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "監聽神龕 III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>朝目標敵人發射集中光束</indent>\n• <indent=3%>無視掩體</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "提升靈能之力獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射程長</indent>\n\n賦予能力：\n• <indent=3%><b>死神射擊</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>對載具效果佳</indent>\n• <indent=3%>提升移動速度</indent>\n\n賦予能力：\n• <indent=3%><b>聚變槍：超載</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "解鎖黑暗死神、戰鬥行者和額外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "解鎖獵鷹戰車、波蛇運兵車和額外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "解鎖冥靈衛士、冥靈領主和額外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "飛彈發射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>對裝甲單位效果佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n\n賦予能力：\n• <indent=3%><b>星辰砲超載</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "星辰砲超載"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "星鏢砲/動力劍"
+  ]
+ }
+}

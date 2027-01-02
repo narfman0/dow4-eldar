@@ -191,6 +191,13 @@ wings, the Farseer is Macha and the Phoenix Lord is Jain Zar.
 Nothing of Dawn of War III is in this repository. Its licence ([section 6(e)](https://store.steampowered.com/eula/285190_eula_1))
 does not allow copying, modifying or derivative works, so using this is your decision; do not pass the converted models on.
 
+## Languages
+
+After version 0.9.1 the faction follows the language of the game's texts: English, German, French, Italian,
+Spanish, Polish, Brazilian Portuguese, Russian, Turkish, Japanese, Korean, Simplified and Traditional Chinese. Voices are English. The translations (`pack/lang/`) are machine-made.
+Corrections are welcome, as an issue or a pull request:
+[how to change one](https://github.com/narfman0/dow4-factions/blob/main/docs/pack-authoring.md#other-languages).
+
 ## What is in this repository
 
 Data tables (identifiers, donor links, names and numbers, `pack/*.json`) and one script, MIT licence. Models, pictures and audio are in

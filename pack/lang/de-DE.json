@@ -1,0 +1,802 @@
+{
+ "_comment": "Translation into de-DE, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Eldar": "Eldar",
+  "Farseer": "Runenprophet",
+  "Seer of the craftworld, reading the skein of fate.": "Seher des Weltenschiffs, der die Stränge des Schicksals liest.",
+  "Autarch": "Autarch",
+  "Master of every path of war, striking from the webway.": "Meister aller Pfade des Krieges, der aus dem Netz der Tausend Tore zuschlägt.",
+  "Warlock": "Runenleser",
+  "Battle seer who walks beside the Guardians.": "Kampfseher, der an der Seite der Gardisten schreitet.",
+  "Avatar of Khaine": "Avatar des Khaine",
+  "The Bloody-Handed God made manifest in burning iron.": "Der Gott mit den Blutigen Händen, in glühendem Eisen Gestalt geworden.",
+  "Phoenix Lord": "Phönixkönigin",
+  "First and greatest of her Aspect, a legend that walks again.": "Erste und Größte ihres Aspekts, eine Legende, die wieder wandelt.",
+  "Psychic Might": "Psionische Macht",
+  "Gathered by the seers over time; Soul Shrines and Webway Gates quicken it.": "Von den Sehern mit der Zeit gesammelt; Seelenschreine und Netztore lassen sie schneller wachsen.",
+  "Short-Range Infantry": "Kurzstrecken-Infanterie",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Moves fast</indent>": "• <indent=3%>Effektiv auf kurze Distanz</indent>\n• <indent=3%>Verbrennt ganze Trupps</indent>\n• <indent=3%>Bewegt sich schnell</indent>",
+  "Plasma Grenades": "Plasmagranaten",
+  "Mark Target": "Ziel markieren",
+  "Redeployment Time": "Neuaufstellungszeit",
+  "Commander": "Kommandant",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>D-Cannon Overcharge</b></indent>": "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Warpkanonen-Überladung</b></indent>",
+  "Fleet of Foot": "Leichtfüßig",
+  "Moves much faster for a duration.": "Bewegt sich für kurze Zeit viel schneller.",
+  "Banshee Howl": "Bansheeschrei",
+  "Enemies in range move slower and deal less damage for a duration.": "Feinde in Reichweite bewegen sich für kurze Zeit langsamer und verursachen weniger Schaden.",
+  "Missile Salvo": "Raketensalve",
+  "Increases attack speed for a duration.": "Erhöht für kurze Zeit die Angriffsgeschwindigkeit.",
+  "Hollow Armour": "Hohle Rüstung",
+  "Takes less damage for a duration.": "Erleidet für kurze Zeit weniger Schaden.",
+  "Run Them Down": "Macht sie nieder",
+  "Deals more damage to retreating enemies.": "Verursacht mehr Schaden gegen Feinde auf dem Rückzug.",
+  "Crushing Stride": "Zermalmender Schritt",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Stürmt auf den Zielort zu, fügt getroffenen Feinden Schaden zu und stößt sie zu Boden.",
+  "Hit and Run": "Blitzüberfall",
+  "Moves much faster and takes less damage for a duration.": "Bewegt sich für kurze Zeit viel schneller und erleidet weniger Schaden.",
+  "Holo-fields": "Holofelder",
+  "Living Legend": "Lebende Legende",
+  "Eldar nearby deal more damage and move faster.": "Eldar in der Nähe verursachen mehr Schaden und bewegen sich schneller.",
+  "Serpent Shield": "Serpentschild",
+  "Guide": "Lenkung",
+  "Units in range attack faster for a duration.": "Einheiten in Reichweite greifen für kurze Zeit schneller an.",
+  "Skyleap": "Himmelssprung",
+  "Leap to target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Springt zum Zielort, ignoriert Hindernisse und verursacht bei der Landung Flächenschaden. Trennt zuerst die Einheit.",
+  "Destructor": "Zerstörer",
+  "Launch psychic fire at target location, dealing area damage.": "Schleudert psionisches Feuer auf den Zielort und verursacht Flächenschaden.",
+  "Khaine's Onslaught": "Khaines Ansturm",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Stürmt auf den Zielort zu, fügt getroffenen Feinden Schaden zu und stößt sie zu Boden. Trennt zuerst die Einheit.",
+  "Burning Aura": "Brennende Aura",
+  "Enemies close to the Commander take damage and lose Armour.": "Feinde nahe beim Kommandanten erleiden Schaden und verlieren Rüstung.",
+  "Missile Launcher": "Raketenwerfer",
+  "Launch missiles at target enemy, dealing area damage.": "Feuert Raketen auf das feindliche Ziel und verursacht Flächenschaden.",
+  "Increases damage dealt by units in range for a duration.": "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden.",
+  "Increases damage dealt by the Commander.": "Erhöht den vom Kommandanten verursachten Schaden.",
+  "Wraithbone Mending": "Phantomkristall-Heilung",
+  "Guiding Runes": "Leitende Runen",
+  "A storm of psychic lightning breaks over target location, dealing heavy area damage to everything in range for a duration.": "Ein Sturm psionischer Blitze bricht über den Zielort herein und fügt allem in Reichweite für kurze Zeit schweren Flächenschaden zu.",
+  "• <indent=3%>Turns the unit into Swooping Hawks</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Skyleap</b></indent>": "• <indent=3%>Verwandelt die Einheit in Kriegsfalken</indent>\n• <indent=3%>Erhöht die maximalen LP</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Himmelssprung</b></indent>",
+  "Missile Infantry": "Raketen-Infanterie",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Effektiv auf große Distanz</indent>\n• <indent=3%>Feuert in Salven</indent>\n• <indent=3%>Kein Feuern während der Bewegung möglich</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Invisible at a distance</indent>": "• <indent=3%>Hervorragend im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Aus der Ferne unsichtbar</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Sehr hohe Mobilität</indent>\n• <indent=3%>Tödlich für fliehende Feinde</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Howl weakens enemies</indent>\n• <indent=3%>Can become Hawks</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Schrei schwächt Feinde</indent>\n• <indent=3%>Kann zu Kriegsfalken werden</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Hervorragend gegen alle Ziele</indent>\n• <indent=3%>Kann einen Schild errichten</indent>\n• <indent=3%>Sehr hohe Widerstandskraft</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can launch missiles</indent>": "• <indent=3%>Effektiv auf jede Distanz</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Kann Raketen abfeuern</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Eldar nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Unaufhaltsam im Nahkampf</indent>\n• <indent=3%>Stärkt Eldar in der Nähe</indent>\n• <indent=3%>Sehr hohe Widerstandskraft</indent>",
+  "Wraithguard Awakening": "Erwachen der Phantomdroiden",
+  "D-Cannon Overcharge": "Warpkanonen-Überladung",
+  "Master Strategist": "Meisterstratege",
+  "Fusion Overcharge": "Fusions-Überladung",
+  "Autarch's Command": "Befehl des Autarchen",
+  "Starcannon Overcharge": "Sternenkanonen-Überladung",
+  "Missile Launchers": "Raketenwerfer",
+  "Veiled Command": "Verschleierter Befehl",
+  "Khaine's Presence": "Khaines Gegenwart",
+  "Khaine's Presence: Molten Hide": "Khaines Gegenwart: Glühende Hülle",
+  "Reaper Shot": "Khaindar-Schuss",
+  "Plasma Charge": "Plasmaladung",
+  "Spear of Khaine": "Speer des Khaine",
+  "Exarch: Chainsabre and Fusion Pistol": "Exarch: Kettensäbel und Fusionspistole",
+  "Hawk Exarch: Chainsabre and Fusion Pistol": "Falken-Exarch: Kettensäbel und Fusionspistole",
+  "Exarch: Shuriken Cannon": "Exarch: Shurikenkanone",
+  "Reaper Shot: Honed": "Khaindar-Schuss: Geschärft",
+  "Fusion Gun: Overcharge": "Fusionsstrahler: Überladen",
+  "Seer Staff": "Seherstab",
+  "Jinx": "Unglück",
+  "Seer's Guidance: Fury": "Geleit des Sehers: Furie",
+  "Warlock's Escort": "Eskorte des Runenlesers",
+  "Runes of Life": "Runen des Lebens",
+  "Long-range Catapults": "Langstreckenkatapulte",
+  "Reaper Launcher": "Khaindar-Raketenwerfer",
+  "Seer's Guidance": "Geleit des Sehers",
+  "Healing Stones": "Heilende Steine",
+  "Eldritch Lightning": "Arkaner Blitz",
+  "Witchblade": "Runenschwert",
+  "Molten Iron Skin": "Glühende Eisenhaut",
+  "Avenger Catapult": "Jägerkatapult",
+  "Fusion Gun": "Fusionsstrahler",
+  "Protect": "Schützen",
+  "Embolden": "Ermutigen",
+  "Molten Body": "Glühender Leib",
+  "Exarch: Executioner and Fusion Pistol": "Exarch: Scharfrichter und Fusionspistole",
+  "Hawk Exarch: Executioner and Fusion Pistol": "Falken-Exarch: Scharfrichter und Fusionspistole",
+  "Hawk Exarch: Power Blade and Fusion Pistol": "Falken-Exarch: Energieklinge und Fusionspistole",
+  "Wailing Doom": "Klagender Untergang",
+  "Blade of Khaine": "Klinge des Khaine",
+  "Searing Flames": "Sengende Flammen",
+  "Dread of Khaine": "Furcht vor Khaine",
+  "Exarch: Power Blade and Flame Pistol": "Exarch: Energieklinge und Flammenpistole",
+  "Hawk Exarch: Power Blade and Flame Pistol": "Falken-Exarch: Energieklinge und Flammenpistole",
+  "Avenger Catapults": "Jägerkatapulte",
+  "Shuriken Cannon": "Shurikenkanone",
+  "D-Cannon": "Warpkanone",
+  "Twin Bright Lances": "Zwillingslaserlanzen",
+  "Mind War": "Gedankenkrieg",
+  "Quicken": "Beschleunigen",
+  "Axe of Khaine": "Axt des Khaine",
+  "Khaine's Wrath": "Khaines Zorn",
+  "Bloody-Handed": "Blutige Hände",
+  "Iron and Blood": "Eisen und Blut",
+  "Empower": "Bestärken",
+  "Brightlance Platform": "Laserlanzen-Plattform",
+  "Exarch: Executioner and Shuriken Pistol": "Exarch: Scharfrichter und Shurikenpistole",
+  "Exarch: Power Blade and Shuriken Pistol": "Exarch: Energieklinge und Shurikenpistole",
+  "Hawk Exarch: Executioner and Shuriken Pistol": "Falken-Exarch: Scharfrichter und Shurikenpistole",
+  "Hawk Exarch: Power Blade and Shuriken Pistol": "Falken-Exarch: Energieklinge und Shurikenpistole",
+  "Leader: Executioner and Fusion Pistol": "Anführer: Scharfrichter und Fusionspistole",
+  "Heavy Wraithcannon": "Schwerer Phantomstrahler",
+  "Bright Lance": "Laserlanze",
+  "Aspect Armour": "Aspektrüstung",
+  "Flamers": "Flammenwerfer",
+  "Leader: Power Blade and Flame Pistol": "Anführer: Energieklinge und Flammenpistole",
+  "Twin Starcannons": "Zwillingssternenkanonen",
+  "Webway Reinforcement": "Netzverstärkung",
+  "Dragon's Breath Flamer": "Drachenodem-Flammenwerfer",
+  "Defiant Spirit": "Trotziger Geist",
+  "Platform Shielding I": "Plattform-Abschirmung I",
+  "Platform Shielding II": "Plattform-Abschirmung II",
+  "Shrine Wards I": "Schreinschutz I",
+  "Shrine Wards II": "Schreinschutz II",
+  "Shrine Wards III": "Schreinschutz III",
+  "Veteran Pilots": "Veteranenpiloten",
+  "Psychic Storm": "Psionischer Sturm",
+  "Dark Reapers Reinforcements": "Verstärkung: Schwarze Khaindar",
+  "Wraithguard from the Webway": "Phantomdroiden aus dem Netz",
+  "Call the Swooping Hawks": "Ruf der Kriegsfalken",
+  "Plasma Grenade Launchers": "Plasmagranatwerfer",
+  "Firepikes": "Feuerpiken",
+  "Shrine Bastion": "Schreinbastion",
+  "Shrine Stronghold": "Schreinfestung",
+  "Psychic Scream": "Psionischer Schrei",
+  "Wraithbone Reinforcement": "Phantomkristall-Verstärkung",
+  "Mesh Armour I": "Netzrüstung I",
+  "Mesh Armour II": "Netzrüstung II",
+  "Mesh Armour III": "Netzrüstung III",
+  "Laser Lances": "Impulslanzen",
+  "Doom": "Verdammnis",
+  "Shadow Cloak": "Schattenumhang",
+  "Aspect Mastery": "Aspektmeisterschaft",
+  "Aspect Mastery II": "Aspektmeisterschaft II",
+  "Aspect Mastery III": "Aspektmeisterschaft III",
+  "Ancestral Memory": "Ahnengedächtnis",
+  "Aspect Portal Attunement": "Einstimmung des Aspektportals",
+  "Aspect Mesh": "Aspektgewebe",
+  "Runes of Battle": "Runen der Schlacht",
+  "Eldritch Storm": "Arkaner Sturm",
+  "Runes of Warding": "Runen des Schutzes",
+  "Jetbike Squadron Reinforcements": "Verstärkung: Jetbike-Schwadron",
+  "D-Scythes": "Warpsensen",
+  "Greater Aspect Portal": "Großes Aspektportal",
+  "Greater Support Portal": "Großes Unterstützungsportal",
+  "Greater Vaul Portal": "Großes Vaul-Portal",
+  "Webway Gate Capacity": "Netztor-Kapazität",
+  "Webway Portal": "Netzportal",
+  "Nightwing Strike": "Nightwing-Angriff",
+  "Farsight": "Weitsicht",
+  "Starshot Missiles": "Sternenschuss-Raketen",
+  "Fire Prism": "Illum Zar",
+  "Fortune": "Gunst des Schicksals",
+  "Twin Shuriken Cannons": "Zwillingsshurikenkanonen",
+  "Webway Portal Wards": "Netzportal-Schutz",
+  "Cameleoline Cloaks": "Chamäolin-Umhänge",
+  "Paths of War": "Pfade des Krieges",
+  "Wraithbone Lattice": "Phantomkristall-Gitter",
+  "Falcon": "Falcon",
+  "Prism Cannon": "Prismenkanone",
+  "Webway Portal Weapons": "Netzportal-Waffen",
+  "Falcon Holo-fields I": "Falcon-Holofelder I",
+  "Falcon Holo-fields II": "Falcon-Holofelder II",
+  "Path of the Warrior": "Pfad des Kriegers",
+  "Scatter Laser": "Impulslaser",
+  "Battle Focus": "Kampffokus",
+  "Spirit Stones": "Seelensteine",
+  "Pathfinder Wards": "Wanderer-Schutz",
+  "Pathfinder Wards II": "Wanderer-Schutz II",
+  "Wraithbone Plating I": "Phantomkristall-Panzerung I",
+  "Wraithbone Plating II": "Phantomkristall-Panzerung II",
+  "Wraithlord": "Phantomlord",
+  "Plasma Output I": "Plasmaleistung I",
+  "Plasma Output II": "Plasmaleistung II",
+  "Plasma Output III": "Plasmaleistung III",
+  "Webway Reserves": "Netzreserven",
+  "Howling Banshees": "Banshees",
+  "Swooping Hawks": "Kriegsfalken",
+  "Soul Shrine": "Seelenschrein",
+  "Plasma Generator": "Plasmagenerator",
+  "War Shout": "Kriegsschrei",
+  "Restorative Runes": "Heilende Runen",
+  "Swift Claim": "Schnelle Inbesitznahme",
+  "Swift Claim II": "Schnelle Inbesitznahme II",
+  "Plasma Conduits I": "Plasmaleitungen I",
+  "Plasma Conduits II": "Plasmaleitungen II",
+  "Plasma Conduits III": "Plasmaleitungen III",
+  "Swift Reserves": "Schnelle Reserven",
+  "Wave Serpent": "Serpent",
+  "Listening Shrine": "Horchschrein",
+  "Guardian Defenders": "Schützengardisten",
+  "Webway Gate": "Netztor",
+  "Striking Scorpions": "Skorpionkrieger",
+  "Dark Reapers": "Schwarze Khaindar",
+  "Wraithguard": "Phantomdroiden",
+  "Aspect Portal": "Aspektportal",
+  "Support Portal": "Unterstützungsportal",
+  "Vaul Portal": "Vaul-Portal",
+  "Shuriken Platform": "Shurikenplattform",
+  "Heavy Brightlance Platform": "Schwere Laserlanzen-Plattform",
+  "Phoenix Charge": "Phönix-Ansturm",
+  "Warrior Focus": "Kriegerfokus",
+  "Rangers": "Weltenwanderer",
+  "Storm Guardians": "Sturmgardisten",
+  "Jetbike Squadron": "Jetbike-Schwadron",
+  "War Walker": "Kampfläufer",
+  "Power Node": "Energieknoten",
+  "Exarchs": "Exarchen",
+  "Fire Dragons": "Feuerdrachen",
+  "Webway Assembly": "Netzenklave",
+  "Ulthwe": "Ulthwé",
+  "Alaitoc": "Alaitoc",
+  "Ava-Nile": "Ava-Nile",
+  "Biel-Tan": "Biel-Tan",
+  "Il-Kaithe": "Il-Kaithe",
+  "Iyanden": "Iyanden",
+  "Menaan": "Menaan",
+  "Saim-Hann": "Saim-Hann",
+  "Ranger": "Weltenwanderer",
+  "Guardian": "Gardist",
+  "Storm Guardian": "Sturmgardist",
+  "Banshee": "Banshee",
+  "Banshee Exarch": "Banshee-Exarch",
+  "Swooping Hawk": "Kriegsfalke",
+  "Hawk Exarch": "Falken-Exarch",
+  "Scorpion": "Skorpionkrieger",
+  "Dark Reaper": "Schwarzer Khaindar",
+  "Reaper Exarch": "Khaindar-Exarch",
+  "Reaper Exarch Cannon": "Khaindar-Exarch (Kanone)",
+  "Fire Dragon": "Feuerdrache",
+  "Jetbike": "Jetbike",
+  "Wraithlord Dcannon": "Phantomlord (Warpkanone)",
+  "War Walker Lance": "Kampfläufer (Lanze)",
+  "Wave Serpent Lance": "Serpent (Lanze)",
+  "Autarch Catapult": "Autarch (Katapult)",
+  "Autarch Fusion": "Autarch (Fusion)",
+  "Avatar": "Avatar",
+  "Headquarters": "Hauptquartier",
+  "Aspect Portal 2": "Aspektportal 2",
+  "Support Portal 2": "Unterstützungsportal 2",
+  "Listening Post": "Horchposten",
+  "Listening Post 2": "Horchposten 2",
+  "Listening Post 3": "Horchposten 3",
+  "Generator": "Generator",
+  "Platform": "Plattform",
+  "Platform Lance": "Plattform (Lanze)",
+  "Platform Heavy": "Plattform (Schwer)"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "1aefe537",
+   "• <indent=3%>Mit Shurikenkanone bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "109b3886",
+   "Netzportal"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "f7d23d6c",
+   "Netzenklave"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "95d10237",
+   "Horchschrein I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "8999a3b8",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Sternenkanone bewaffnet</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "204c90ea",
+   "Horchschrein II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f80c48f2",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Laserlanze bewaffnet</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "5ff7a594",
+   "Horchschrein III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "da3ad7da",
+   "Aspektportal"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "da3ad7da",
+   "Aspektportal"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "cb028f2e",
+   "Unterstützungsportal"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "cb028f2e",
+   "Unterstützungsportal"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "1daa3f8c",
+   "Vaul-Portal"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "1daa3f8c",
+   "Vaul-Portal"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "95554c18",
+   "Netztor"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "26192523",
+   "Seelenschrein"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "967e9922",
+   "Schwere Laserlanzen-Plattform"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "967e9922",
+   "Schwere Laserlanzen-Plattform"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "b69a9e8e",
+   "Shurikenplattform"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "b69a9e8e",
+   "Shurikenplattform"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fab19c01",
+   "Benötigt verbessertes Gebäude: Vaul-Portal"
+  ],
+  "rec_spm_build_production1": [
+   "a38abee9",
+   "Aspektportal errichten"
+  ],
+  "rec_spm_build_production2": [
+   "3c0665da",
+   "Unterstützungsportal errichten"
+  ],
+  "rec_spm_build_production3": [
+   "dc88cbf3",
+   "Vaul-Portal errichten"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c4a70423",
+   "Baue dieses Gebäude, um die Elite des Weltenschiffs zu produzieren."
+  ],
+  "rec_spm_build_redeployment": [
+   "9f57b341",
+   "Netztor errichten"
+  ],
+  "rec_spm_build_researchcenter": [
+   "ab73582a",
+   "Seelenschrein errichten"
+  ],
+  "rec_spm_research_production1_s1": [
+   "e4e31302",
+   "Forschung verfügbar: Aspektportal"
+  ],
+  "rec_spm_research_production1_s2": [
+   "e4e31302",
+   "Forschung verfügbar: Aspektportal"
+  ],
+  "rec_spm_research_production2_s1": [
+   "958e3b0c",
+   "Forschung verfügbar: Unterstützungsportal"
+  ],
+  "rec_spm_research_production2_s2": [
+   "958e3b0c",
+   "Forschung verfügbar: Unterstützungsportal"
+  ],
+  "rec_spm_research_production3_s1": [
+   "6987dfa4",
+   "Forschung verfügbar: Vaul-Portal"
+  ],
+  "rec_spm_research_production3_s2": [
+   "6987dfa4",
+   "Forschung verfügbar: Vaul-Portal"
+  ],
+  "rec_spm_research_researchcenter": [
+   "3cca6920",
+   "Forschung verfügbar: Seelenschrein"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d9150b77",
+   "Verbesserung verfügbar: Aspektportal"
+  ],
+  "rec_spm_upgrade_production2": [
+   "a032a843",
+   "Verbesserung verfügbar: Unterstützungsportal"
+  ],
+  "rec_spm_upgrade_production3": [
+   "377e20d2",
+   "Verbesserung verfügbar: Vaul-Portal"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "1307d725",
+   "Erhöht den von Einheiten aus Vaul-Portalen verursachten Schaden."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "9d690873",
+   "Erhöht den von Jetbike-Schwadronen verursachten Nahkampfschaden."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "b38dbc1a",
+   "Verringert die Produktionszeit und die Reserve-Produktionszeit für Phantomdroiden erheblich."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "906e678a",
+   "Erhöht den EP-Gewinn für Einheiten aus Vaul-Portalen."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "5f71297a",
+   "Helden des Weltenschiffs"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "9fa6f445",
+   "Verringert die Produktionszeit für Einheiten aus dem Aspektportal."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "82406440",
+   "Erhöht die maximale Kapazität von Netztoren."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "9fba6702",
+   "Verringert die Aufstellungszeit für Einheiten aus der Reserve und dem Netztor.\n\nEntfernt die zusätzliche Aufstellungszeit für Gebäude außerhalb der Reichweite einer Netzenklave."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "0995e927",
+   "Erhöht die Rüstung der folgenden Einheiten:\n• <indent=3%>Weltenwanderer</indent>\n• <indent=3%>Schützengardisten</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b8d2027f",
+   "Erhöht den Rettungswurf der folgenden Einheiten:\n• <indent=3%>Phantomlord</indent>\n• <indent=3%>Falcon und Illum Zar</indent>\n• <indent=3%>Serpent</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "68ff4f5d",
+   "Erhöht die maximalen LP der folgenden Einheiten:\n• <indent=3%>Weltenwanderer</indent>\n• <indent=3%>Schwarze Khaindar</indent>\n• <indent=3%>Kampfläufer</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "4451def3",
+   "Erhöht die maximalen LP für Horchschreine und Fahrzeuge."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "36e53a72",
+   "Alle Einheiten aus Aspektportal und Vaul-Portalen beginnen mit Veteranenrang 1.\n\nGilt nicht für:\n• <indent=3%>Phantomlord</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "8ee3c524",
+   "Alle Einheiten aus Unterstützungsportalen beginnen mit Veteranenrang 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "cfe24e08",
+   "Erhöht die maximalen LP der folgenden Einheiten:\n• <indent=3%>Kampfläufer</indent>\n• <indent=3%>Phantomlord</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "bd4af94e",
+   "Himmelssprung"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Fusions-Überladung"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "247c5433",
+   "Fusions-Überladung"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "76b04e8c",
+   "Gedankenkrieg"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "d1806d34",
+   "Raketenwerfer"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9e4ae96e",
+   "Sternenkanonen-Überladung"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "bffc10da",
+   "Erhöht den Zugewinn an Psionischer Macht."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "878cb047",
+   "Weltenwanderer-Voxanlage"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "247c5433",
+   "Fusions-Überladung"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "d1806d34",
+   "Raketenwerfer"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bd4a860b",
+   "Erhöht den verursachten Schaden und verringert den erlittenen Schaden aller Eldar-Einheiten."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "b39c0d54",
+   "Erhöht den Zugewinn an Psionischer Macht und den gesamten verursachten Schaden aller Einheiten."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "ed98238e",
+   "Fusionsstrahler: Überladen"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "ed98238e",
+   "Fusionsstrahler: Überladen"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_content": [
+   "fae51b76",
+   "• <indent=3%>Feuert einen gebündelten Strahl auf das feindliche Ziel</indent>\n• <indent=3%>Ignoriert Deckung</indent>"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "2927a561",
+   "Khaindar-Schuss"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "d1806d34",
+   "Raketenwerfer"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9e4ae96e",
+   "Sternenkanonen-Überladung"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "fc31c30b",
+   "Ein Nightwing bombardiert den Zielort und fügt allem in Reichweite Schaden zu."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "5dc50427",
+   "Stellt Phantomdroiden am Zielort auf."
+  ],
+  "tooltip_vet_spm_content": [
+   "3956be5e",
+   "Einheiten erhalten EP durch Kämpfe. Veteranenränge werden ab bestimmten EP-Werten erreicht.\n\nJeder Veteranenrang erhöht die maximalen LP der Einheit.\n\nEldar-Einheiten verursachen zudem mit jedem Veteranenrang mehr Schaden."
+  ],
+  "tooltip_vet_spm_title": [
+   "13d8d278",
+   "Veteranenrang der Eldar"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "949890d9",
+   "Banshees"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "949890d9",
+   "Banshees"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "78f2df40",
+   "Skorpionkrieger"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "063f3423",
+   "Runenleser"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "c84c1835",
+   "Runenprophet"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "0fe08b8d",
+   "Phantomlord"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "0fe08b8d",
+   "Phantomlord"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "1aefe537",
+   "• <indent=3%>Mit Shurikenkanone bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "109b3886",
+   "Netzportal"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "3639e0c4",
+   "Schwarze Khaindar"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "3639e0c4",
+   "Schwarze Khaindar"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "7fac7d63",
+   "Feuerdrachen"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "63f5c347",
+   "Falcon"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "24e845dd",
+   "Illum Zar"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "88888080",
+   "Weltenwanderer"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "9d69b4b4",
+   "Schützengardisten"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "9d69b4b4",
+   "Schützengardisten"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "be979284",
+   "Kampfläufer"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "be979284",
+   "Kampfläufer"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "a28fa224",
+   "Jetbike-Schwadron"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "54bee509",
+   "Autarch"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "41efffab",
+   "Serpent"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "41efffab",
+   "Serpent"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "36b3814d",
+   "Avatar des Khaine"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "36b3814d",
+   "Avatar des Khaine"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "36b3814d",
+   "Avatar des Khaine"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "63b20060",
+   "Phantomdroiden"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Fusions-Überladung</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "99d22925",
+   "• <indent=3%>Verbessert die Ausrüstung der Einheit</indent>\n• <indent=3%>Erhöht die maximalen LP</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Himmelssprung</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Fusions-Überladung</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "76b04e8c",
+   "Gedankenkrieg"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "44418c0f",
+   "Verbessert die Fähigkeit <b>Gedankenkrieg</b> zu <b>Arkaner Blitz</b>. Vergrößert den Wirkungsbereich."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Raketenwerfer"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "4b3d5b6b",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Ignoriert Deckung und Garnisonen</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Raketenwerfer</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3743fa44",
+   "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Sternenkanonen-Überladung</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "bffc10da",
+   "Erhöht den Zugewinn an Psionischer Macht."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "878cb047",
+   "Weltenwanderer-Voxanlage"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "b5bd7dae",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Fusions-Überladung</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Raketenwerfer"
+  ],
+  "upg_spm_listeningpost_name": [
+   "95d10237",
+   "Horchschrein I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "204c90ea",
+   "Horchschrein II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "5ff7a594",
+   "Horchschrein III"
+  ],
+  "upg_spm_phoboscptuniq_snipershot_ability_description": [
+   "fae51b76",
+   "• <indent=3%>Feuert einen gebündelten Strahl auf das feindliche Ziel</indent>\n• <indent=3%>Ignoriert Deckung</indent>"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "b39c0d54",
+   "Erhöht den Zugewinn an Psionischer Macht und den gesamten verursachten Schaden aller Einheiten."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "0e31cbe8",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Große Reichweite</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Khaindar-Schuss</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "86a7bf53",
+   "• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Erhöht die Bewegungsgeschwindigkeit</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Fusionsstrahler: Überladen</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "eb776703",
+   "Schaltet Schwarze Khaindar, Kampfläufer und weitere Forschung frei."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "52f6f609",
+   "Schaltet Falcons, Serpents und weitere Forschung frei."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "84395cde",
+   "Schaltet Phantomdroiden, Phantomlords und weitere Forschung frei."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "d1806d34",
+   "Raketenwerfer"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "d54a5f3e",
+   "• <indent=3%>Gut gegen gepanzerte Einheiten</indent>\n• <indent=3%>Verursacht Flächenschaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Sternenkanonen-Überladung</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9e4ae96e",
+   "Sternenkanonen-Überladung"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "b56ccd53",
+   "Shurikenkanone / Energieschwert"
+  ]
+ }
+}
