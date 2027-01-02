@@ -871,7 +871,7 @@
         "IDLE_1"
       ],
       "fit": 0.7,
-      "drop": {"ground": true, "at": [[0.1, 0], [0.75, 1]]}
+      "drop": {"clip": "build", "ground": true, "at": [[0.1, 0], [0.75, 1]]}
     },
     "bld_listening_post": {
       "stages": {"build": "build", "study": "study", "pace": [1, 1]},
